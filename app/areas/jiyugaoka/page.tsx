@@ -21,13 +21,13 @@ export const metadata: Metadata = {
 const gyms = [
   {
     name: 'UNDEUX SUPERBODY 自由が丘スタジオ',
-    officialUrl: 'https://www.diet-undeux.jp/',
+    officialUrl: 'https://www.diet-undeux.jp/studio/jiyugaoka/',
     price: 'スタンダードプラン月2回 21,300円〜（税込）',
     trial: '体験レッスン0円',
     features: ['女性専用', '駅徒歩1分', '初月宅配食30食無料（コミット）', '管理栄養士監修', '目標達成率96%'],
     description: '自由が丘駅徒歩1分の好立地です。集中コース終了後の目標体重達成率96%を誇る女性専用パーソナルジムです。コミットプランでは初月に宅配食30食が無料で付きます。',
-    access: '東急「自由が丘駅」徒歩1分',
-    address: '東京都目黒区自由が丘（自由が丘駅徒歩1分）',
+    access: '各線「自由が丘駅」徒歩1分',
+    address: '東京都目黒区自由が丘1-8-20 自由が丘第一ビル4F',
     popularPlan: { name: 'コミットプラン', description: 'トレーニング月6回と栄養士による毎日の食事管理を組み合わせた月額制プランです（全店共通価格）。', price: '月額79,200円' },
     options: ['コミットプランは初月宅配食30食無料（スタンダードは会員優待価格のオプション）', 'ウェア・タオルレンタル無料', 'シャワー・パウダールーム完備', '基礎化粧品完備'],
     userProfile: { ageRange: '20代〜40代が中心', genderRatio: '女性100%', purpose: ['ダイエット', '脚痩せ', '産後ダイエット', 'ボディメイク'] },
@@ -97,7 +97,7 @@ export default function JiyugaokaPage() {
       <main data-reveal className="pt-16 bg-white">
         <section className="bg-gradient-to-br from-ivory via-ivory to-sand py-12 md:py-16">
           <div className="max-w-4xl mx-auto px-6 lg:px-8">
-            <p className="text-accent text-xs mb-2">更新日 2026年04月13日</p>
+            <p className="text-accent text-xs mb-2">更新日 2026年11月29日</p>
             <h1 className="text-2xl md:text-3xl lg:text-4xl font-bold text-brand-text mb-4">
               自由が丘の女性専用パーソナルジム<br className="hidden md:block" />おすすめ{gyms.length}選・料金比較
             </h1>

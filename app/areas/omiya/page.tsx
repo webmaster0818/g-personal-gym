@@ -35,13 +35,13 @@ const gyms = [
   },
   {
     name: 'UNDEUX SUPERBODY 大宮スタジオ',
-    officialUrl: 'https://www.diet-undeux.jp/',
+    officialUrl: 'https://www.diet-undeux.jp/studio/omiya/',
     price: 'スタンダードプラン月2回 20,500円〜（税込）',
     trial: '体験レッスン0円',
     features: ['女性専用', '初月宅配食30食無料（コミット）', 'パウダールーム完備', '手ぶらOK', '大宮駅近'],
     description: '女性専用パーソナルジムです。コミットプランでは初月に宅配食30食を無料で提供しています。パウダールーム・基礎化粧品を完備しており、手ぶらで通えます。埼玉エリアの女性に高品質なサービスを提供しています。',
-    access: 'JR「大宮駅」徒歩4分',
-    address: '埼玉県さいたま市大宮区（大宮駅徒歩4分）',
+    access: '各線「大宮駅」より徒歩7分',
+    address: '埼玉県さいたま市大宮区大門町3-61 第二GSビル2F',
     popularPlan: { name: 'コミットプラン', description: 'トレーニング月6回と栄養士による毎日の食事管理を組み合わせた月額制プランです（全店共通価格）。', price: '月額79,200円' },
     options: ['コミットプランは初月宅配食30食無料（スタンダードは会員優待価格のオプション）', 'ウェア・タオルレンタル無料', 'シャワー・パウダールーム完備', '基礎化粧品完備'],
     userProfile: { ageRange: '20代〜40代が中心', genderRatio: '女性100%', purpose: ['ダイエット', '脚痩せ', '産後ダイエット', 'ボディメイク'] },
@@ -52,7 +52,7 @@ const gyms = [
 const faqs = [
   { question: '大宮で女性専用のパーソナルジムはどこがおすすめですか？', answer: 'ビーコンセプト、UNDEUX SUPERBODYが大宮で人気です。脚やせならビーコンセプト、食事管理ならUNDEUXがおすすめです。ただしビーコンセプト大宮店は公式に「新規会員様募集停止中」と表示されています（2026年11月23日確認）。' },
   { question: '大宮のパーソナルジムの料金相場はいくらですか？', answer: '大宮の2ヶ月コースは約18万〜22万円です。都心部より若干リーズナブルな傾向があります。' },
-  { question: '大宮駅から最も近いジムはどこですか？', answer: 'UNDEUX SUPERBODYが徒歩4分で最寄りです。ビーコンセプトは東口から徒歩6分です。' },
+  { question: '大宮駅から最も近いジムはどこですか？', answer: 'ビーコンセプト大宮店が徒歩6分で最寄りです（新規会員様募集停止中）。UNDEUX SUPERBODY 大宮スタジオは徒歩7分です。' },
   { question: '子連れで通えるジムはどこですか？', answer: 'ビーコンセプトには託児所費用の補助制度があります。大宮はファミリー層も多いエリアです。' },
   { question: '体験は無料ですか？', answer: 'UNDEUX SUPERBODYは体験レッスン0円です。ビーコンセプト大宮店は公式の店舗一覧・店舗ページに「新規会員様募集停止中」と表示されています（2026年11月23日確認）。' },
   { question: '大宮と浦和、どちらがおすすめですか？', answer: '大宮のほうが女性専用パーソナルジムの選択肢が豊富です。JR各線・東武線・ニューシャトルが交差するターミナル駅でアクセスも良好です。' },
@@ -66,7 +66,7 @@ export default function OmiyaPage() {
       <FAQSchema faqs={faqs} />
       <Navigation />
       <main data-reveal className="pt-16 bg-white">
-        <section className="bg-gradient-to-br from-ivory via-ivory to-sand py-12 md:py-16"><div className="max-w-4xl mx-auto px-6 lg:px-8"><p className="text-accent text-xs mb-2">更新日 2026年11月22日</p><h1 className="text-2xl md:text-3xl lg:text-4xl font-bold text-brand-text mb-4">大宮の女性専用パーソナルジム<br className="hidden md:block" />おすすめ{gyms.length}選・料金比較</h1></div></section>
+        <section className="bg-gradient-to-br from-ivory via-ivory to-sand py-12 md:py-16"><div className="max-w-4xl mx-auto px-6 lg:px-8"><p className="text-accent text-xs mb-2">更新日 2026年11月29日</p><h1 className="text-2xl md:text-3xl lg:text-4xl font-bold text-brand-text mb-4">大宮の女性専用パーソナルジム<br className="hidden md:block" />おすすめ{gyms.length}選・料金比較</h1></div></section>
         <section className="bg-white py-3 border-b border-line"><div className="max-w-6xl mx-auto px-6 lg:px-8"><nav className="text-sm text-brand-light"><Link href="/" className="hover:text-accent transition">ホーム</Link>{' > '}<span className="text-brand-muted">大宮</span></nav></div></section>
         <section className="py-12 bg-white"><div className="max-w-4xl mx-auto px-6 lg:px-8"><p className="text-brand-muted leading-relaxed mb-6">本ページはG-PersonalGym編集部が作成しています。</p><p className="text-brand-muted leading-relaxed mb-6">「大宮・埼玉エリアで女性専用のパーソナルジムを探している」「都心まで行かずに地元で通いたい」という方のために、大宮エリアでおすすめの女性向けパーソナルジム{gyms.length}選をまとめました。</p><div className="bg-ivory border-l-4 border-accent p-6 mb-8"><h2 className="text-lg font-bold text-brand-text mb-4">こんな人におすすめ</h2><ul className="space-y-2 text-brand-muted"><li className="flex items-start"><span className="text-accent mr-2">✓</span><span>大宮・埼玉エリアで女性専用ジムを探している</span></li><li className="flex items-start"><span className="text-accent mr-2">✓</span><span>都心まで行かずに通いたい</span></li><li className="flex items-start"><span className="text-accent mr-2">✓</span><span>料金を比較して選びたい</span></li><li className="flex items-start"><span className="text-accent mr-2">✓</span><span>下半身痩せしたい</span></li><li className="flex items-start"><span className="text-accent mr-2">✓</span><span>子連れで通いたい</span></li></ul></div></div></section>
         <AreaContext slug="omiya" />

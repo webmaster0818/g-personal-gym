@@ -21,13 +21,13 @@ export const metadata: Metadata = {
 const gyms = [
   {
     name: 'UNDEUX SUPERBODY 二子玉川スタジオ',
-    officialUrl: 'https://www.diet-undeux.jp/',
+    officialUrl: 'https://www.diet-undeux.jp/studio/futakotamagawa/',
     price: 'スタンダードプラン月2回 21,300円〜（税込）',
     trial: '体験レッスン0円',
     features: ['女性専用', '駅徒歩3分', '初月宅配食30食無料（コミット）', '管理栄養士指導', 'パウダールーム完備'],
     description: '二子玉川駅徒歩3分の女性専用パーソナルジムです。スタンダードプラン（食事指導と簡易相談）とコミットプラン（栄養士による毎日の食事管理・初月は宅配食30食無料）から選べます。女性ダイエットのプロ集団が在籍しています。',
-    access: '東急「二子玉川駅」徒歩3分',
-    address: '東京都世田谷区玉川（二子玉川駅徒歩3分）',
+    access: '東急電鉄「二子玉川駅」徒歩3分',
+    address: '東京都世田谷区玉川三丁目8番2号 タイガービル2階',
     popularPlan: { name: 'コミットプラン', description: 'トレーニング月6回と栄養士による毎日の食事管理を組み合わせた月額制プランです（全店共通価格）。', price: '月額79,200円' },
     options: ['コミットプランは初月宅配食30食無料（スタンダードは会員優待価格のオプション）', '管理栄養士の毎食指導', 'シャワー・パウダールーム完備', '基礎化粧品完備'],
     userProfile: { ageRange: '20代〜40代が中心', genderRatio: '女性100%', purpose: ['ダイエット', '脚痩せ', '産後ダイエット', 'ボディメイク'] },
@@ -53,7 +53,7 @@ export default function FutakotamagawaPage() {
       <main data-reveal className="pt-16 bg-white">
         <section className="bg-gradient-to-br from-ivory via-ivory to-sand py-12 md:py-16">
           <div className="max-w-4xl mx-auto px-6 lg:px-8">
-            <p className="text-accent text-xs mb-2">更新日 2026年04月13日</p>
+            <p className="text-accent text-xs mb-2">更新日 2026年11月29日</p>
             <h1 className="text-2xl md:text-3xl lg:text-4xl font-bold text-brand-text mb-4">
               二子玉川の女性専用パーソナルジム<br className="hidden md:block" />おすすめ{gyms.length}選・料金比較
             </h1>

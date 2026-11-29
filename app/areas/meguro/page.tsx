@@ -34,13 +34,13 @@ const gyms = [
   },
   {
     name: 'UNDEUX SUPERBODY 目黒スタジオ',
-    officialUrl: 'https://www.diet-undeux.jp/',
+    officialUrl: 'https://www.diet-undeux.jp/studio/meguro/',
     price: 'スタンダードプラン月2回 21,300円〜（税込）',
     trial: '体験レッスン0円',
     features: ['女性専用', '食事管理付き', '初月宅配食30食無料（コミット）', 'パウダールーム完備', '目黒駅近'],
     description: '栄養士による食事管理を組み合わせた女性専用パーソナルジムです（コミットプランは初月に宅配食30食を無料提供）。トレーニングと食事の両面から総合的にサポートしています。パウダールーム・基礎化粧品を完備しており、手ぶらで通えます。',
-    access: 'JR「目黒駅」徒歩5分',
-    address: '東京都品川区上大崎（目黒駅徒歩5分）',
+    access: '「目黒駅」徒歩1分',
+    address: '東京都品川区上大崎2丁目12-1 野田ビル 3階',
     popularPlan: { name: 'コミットプラン', description: 'トレーニング月6回と栄養士による毎日の食事管理を組み合わせた月額制プランです（全店共通価格）。', price: '月額79,200円' },
     options: ['コミットプランは初月宅配食30食無料（スタンダードは会員優待価格のオプション）', 'ウェア・タオルレンタル無料', 'シャワー・パウダールーム完備', '基礎化粧品完備'],
     userProfile: { ageRange: '20代〜40代が中心', genderRatio: '女性100%', purpose: ['ダイエット', '脚痩せ', '産後ダイエット', 'ボディメイク'] },
@@ -62,7 +62,7 @@ export default function MeguroPage() {
       <main data-reveal className="pt-16 bg-white">
         <section className="bg-gradient-to-br from-ivory via-ivory to-sand py-12 md:py-16">
           <div className="max-w-4xl mx-auto px-6 lg:px-8">
-            <p className="text-accent text-xs mb-2">更新日 2026年04月29日</p>
+            <p className="text-accent text-xs mb-2">更新日 2026年11月29日</p>
             <h1 className="text-2xl md:text-3xl lg:text-4xl font-bold text-brand-text mb-4">
               目黒の女性専用パーソナルジム<br className="hidden md:block" />おすすめ{gyms.length}選・料金比較
             </h1>

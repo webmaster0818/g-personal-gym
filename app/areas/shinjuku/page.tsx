@@ -35,13 +35,13 @@ const gyms = [
   },
   {
     name: 'UNDEUX SUPERBODY 新宿スタジオ',
-    officialUrl: 'https://www.diet-undeux.jp/',
+    officialUrl: 'https://www.diet-undeux.jp/studio/shinjuku/',
     price: 'スタンダードプラン月2回 21,300円〜（税込）',
     trial: '体験レッスン0円',
     features: ['女性専用', '食事管理付き', '初月宅配食30食無料（コミット）', 'パウダールーム完備'],
     description: '栄養士による食事管理を組み合わせた女性専用パーソナルジムです（コミットプランは初月に宅配食30食を無料提供）。食事とトレーニングを総合的にサポートしています。',
-    access: 'JR「新宿駅」徒歩5分',
-    address: 'JR「新宿駅」徒歩5分',
+    access: '「新宿駅」徒歩4分',
+    address: '東京都新宿区西新宿7-10-18 小滝橋パシフィカビル7F',
     popularPlan: { name: 'コミットプラン', description: 'トレーニング月6回と栄養士による毎日の食事管理を組み合わせた月額制プランです（全店共通価格）。', price: '月額79,200円' },
     options: ['ウェアレンタル無料', 'タオル完備', '食事指導あり'],
     userProfile: { ageRange: '20代〜40代が中心', genderRatio: '女性100%', purpose: ['ダイエット', 'ボディメイク', '姿勢改善'] },
@@ -112,7 +112,7 @@ export default function ShinjukuPage() {
       <main data-reveal className="pt-16 bg-white">
         <section className="bg-gradient-to-br from-ivory via-ivory to-sand py-12 md:py-16">
           <div className="max-w-4xl mx-auto px-6 lg:px-8">
-            <p className="text-accent text-xs mb-2">更新日 2026年11月28日</p>
+            <p className="text-accent text-xs mb-2">更新日 2026年11月29日</p>
             <h1 className="text-2xl md:text-3xl lg:text-4xl font-bold text-brand-text mb-4">
               新宿の女性専用パーソナルジム<br className="hidden md:block" />おすすめ{gyms.length}選・料金比較
             </h1>

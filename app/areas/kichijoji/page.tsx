@@ -35,13 +35,13 @@ const gyms = [
   },
   {
     name: 'UNDEUX SUPERBODY 吉祥寺スタジオ',
-    officialUrl: 'https://www.diet-undeux.jp/',
+    officialUrl: 'https://www.diet-undeux.jp/studio/kichijoji/',
     price: 'スタンダードプラン月2回 21,300円〜（税込）',
     trial: '体験レッスン0円',
     features: ['女性専用', '初月宅配食30食無料（コミット）', 'パウダールーム完備', '目的別トレーニング', '手ぶらOK'],
     description: '女性専用パーソナルジムです。美尻・脚痩せ・産後ダイエットなど目的に合わせたトレーニングが可能です。コミットプランでは初月に宅配食30食が無料で付きます。',
-    access: 'JR「吉祥寺駅」徒歩4分',
-    address: '東京都武蔵野市吉祥寺（吉祥寺駅徒歩4分）',
+    access: '「吉祥寺駅」徒歩3分',
+    address: '東京都武蔵野市吉祥寺本町1-13-9 小谷ビルB1F',
     popularPlan: { name: 'コミットプラン', description: 'トレーニング月6回と栄養士による毎日の食事管理を組み合わせた月額制プランです（全店共通価格）。', price: '月額79,200円' },
     options: ['コミットプランは初月宅配食30食無料（スタンダードは会員優待価格のオプション）', 'ウェア・タオルレンタル無料', 'シャワー・パウダールーム完備', '基礎化粧品完備'],
     userProfile: { ageRange: '20代〜40代が中心', genderRatio: '女性100%', purpose: ['ダイエット', '美尻', '脚痩せ', '産後ダイエット'] },
@@ -66,7 +66,7 @@ const gyms = [
 const faqs = [
   { question: '吉祥寺で女性専用のパーソナルジムはどこがおすすめですか？', answer: 'ビーコンセプト、UNDEUX SUPERBODY、リボーンマイセルフが吉祥寺で人気の女性専用パーソナルジムです。駅近ならビーコンセプト（徒歩1分）、食事管理ならUNDEUXがおすすめです。' },
   { question: '吉祥寺のパーソナルジムの料金相場はいくらですか？', answer: '吉祥寺の女性向けパーソナルジムの2ヶ月コースは約18万〜22万円です。ビーコンセプトが179,685円〜と最安です。都心部より若干リーズナブルな傾向があります。' },
-  { question: '吉祥寺駅から最も近いジムはどこですか？', answer: 'ビーコンセプト吉祥寺店が徒歩1分で最も駅近です。UNDEUX SUPERBODYは徒歩4分、リボーンマイセルフは徒歩5分です。' },
+  { question: '吉祥寺駅から最も近いジムはどこですか？', answer: 'ビーコンセプト吉祥寺店が徒歩1分で最も駅近です。UNDEUX SUPERBODYは徒歩3分、リボーンマイセルフは徒歩5分です。' },
   { question: '子連れで通えるジムはどこですか？', answer: 'ビーコンセプトは託児所費用を最大1,000円/回補助してくれます。' },
   { question: '体験は無料ですか？', answer: 'UNDEUX SUPERBODYは体験レッスン0円です。ビーコンセプト、リボーンマイセルフは無料カウンセリングを実施しています。' },
   { question: '初心者でも大丈夫ですか？', answer: 'はい、全ジムで初心者歓迎です。マンツーマン指導なので運動経験がなくても安心です。吉祥寺には、アットホームな雰囲気のジムが多くあります。' },
@@ -83,7 +83,7 @@ export default function KichijojiPage() {
       <main data-reveal className="pt-16 bg-white">
         <section className="bg-gradient-to-br from-ivory via-ivory to-sand py-12 md:py-16">
           <div className="max-w-4xl mx-auto px-6 lg:px-8">
-            <p className="text-accent text-xs mb-2">更新日 2026年04月13日</p>
+            <p className="text-accent text-xs mb-2">更新日 2026年11月29日</p>
             <h1 className="text-2xl md:text-3xl lg:text-4xl font-bold text-brand-text mb-4">
               吉祥寺の女性専用パーソナルジム<br className="hidden md:block" />おすすめ{gyms.length}選・料金比較
             </h1>
