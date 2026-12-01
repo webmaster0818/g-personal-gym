@@ -63,7 +63,6 @@ const allAreas = [
   { name: '船橋', slug: 'funabashi' },
   { name: '柏', slug: 'kashiwa' },
   { name: '京橋（大阪）', slug: 'kyobashi' },
-  { name: '岡山', slug: 'okayama' },
   { name: '静岡', slug: 'shizuoka' },
   { name: '浜松', slug: 'hamamatsu' },
   { name: '新潟', slug: 'niigata' },
