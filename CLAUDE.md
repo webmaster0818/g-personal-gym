@@ -873,3 +873,9 @@ goレイヤー（ブランド指名クエリ）の受け皿をゼロから構築
 - 変更: TOP・/faq/「ビーコンセプト、リボーンマイセルフ、UNDEUX…が産後ダイエットコースを用意」→リボーンを外す、/ranking/「リボーンマイセルフ（産後ダイエットコース）」を外す、/faq/「リボーンマイセルフやビーコンセプトなど、ブライダルダイエット専用コース」→「ビーコンセプトなど」。他ブランド（ビーコンセプト・UNDEUX・OUTLINE）の記述は未照合・未変更。sitemap lastmod 3URL 11/30。
 - 検証: build EXIT0・precheck（out／deploy）全項目OK（167頁）・計測リンク deploy HTML 前後とも2（全体3）。本番 ?cb=（push 09:18→反映 09:23）: 3頁で旧記述0・新記述あり、sitemap lastmod 11/30、robots 200。Indexing 枠 0/55 → sitemap 再送（成功1）。
 - ビーコンセプト大宮（11/30 /clublist/omiya/）: 見出し「大宮駅から徒歩6分」・住所欄「JR大宮駅→徒歩5分」の食い違いは継続。【新規会員様募集停止中】も継続。当サイトの6分は据え置き。
+
+### 2026-12-01 朝：岡山（女性向けの根拠の無い1店だけのエリア頁）を外して /areas/ へ301（11/30 宣言 1576753680940802201 の既定案・回答なし）✅本番（source 2af1485 / deploy 8819a00d ※deploy のコミット文の src 表記 cbb5308 は誤り・正しくは 2af1485）
+- 外した: app/areas/okayama/page.tsx、/areas/ 一覧（中国・四国）・RelatedAreas・AREA_CONTEXT・gen-areas-batch2-202606.py の okayama 定義（再生成で復活しないように）・sitemap。public/_redirects に /areas/okayama/ と /areas/okayama → /areas/ 301（上位のエリア一覧。上野→秋葉原の前例と同じ方式）。/areas/ lastmod 12/1。
+- before/after: エリア 104→103（prebuild pages=AREA_CONTEXT=sitemap=103）・out HTML 170→169・sitemap 167→166 URL・「全国104エリア」→「全国103エリア」（AREA_COUNT から自動）・out で areas/okayama へのリンク 105ファイル→0（_redirects のみ）。
+- 検証: build EXIT0・precheck（out／deploy）全項目OK（166頁）・計測リンク px.a8.net deploy HTML 前後とも2。本番（push→反映 約20分）: /areas/okayama/・/areas/okayama とも 301 → /areas/、/areas/ 200 で岡山リンク0、sitemap 166・okayama 0、robots 200、上野 301 維持。
+- 未変更（参考）: /guide/・/ranking/ 等の「独自調査（全国102エリア・のべ546ジム）」は集計時点の出典表記で今回の対象外。
