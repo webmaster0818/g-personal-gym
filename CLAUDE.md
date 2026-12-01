@@ -879,3 +879,8 @@ goレイヤー（ブランド指名クエリ）の受け皿をゼロから構築
 - before/after: エリア 104→103（prebuild pages=AREA_CONTEXT=sitemap=103）・out HTML 170→169・sitemap 167→166 URL・「全国104エリア」→「全国103エリア」（AREA_COUNT から自動）・out で areas/okayama へのリンク 105ファイル→0（_redirects のみ）。
 - 検証: build EXIT0・precheck（out／deploy）全項目OK（166頁）・計測リンク px.a8.net deploy HTML 前後とも2。本番（push→反映 約20分）: /areas/okayama/・/areas/okayama とも 301 → /areas/、/areas/ 200 で岡山リンク0、sitemap 166・okayama 0、robots 200、上野 301 維持。
 - 未変更（参考）: /guide/・/ranking/ 等の「独自調査（全国102エリア・のべ546ジム）」は集計時点の出典表記で今回の対象外。
+
+### 2026-12-01 20:00 kwexp（競合 lyftoff.jp・personalgym.co.jp＝12/1 深夜の棚卸し・作成初日）：新設0本（作れる語なし）
+- 公式店舗一覧（12/1 生HTML）を queue のエリア語と突き合わせ: かたぎり塾 /gyms の女性専門店14・TOKIEL「女性専用」4・UNDEUX /studio/・OUTLINE /gym/・ビーコンセプト /clublist/・リボーン /store/・FURDI /studio_list/（三重は鈴鹿のみ）・ShapesGirl（渋谷・那覇・うるま・浦添・津）・WOMGYM・Amazones。かたぎり塾の該当は大半が男女可の店。WebSearch 13回。→ 女性専用パーソナルを2店以上確かめられた新エリア0。
+- skip（queue に理由・30語）: 重複＝西新宿・大久保（/areas/shinjuku/）・堀江（shinsaibashi）・矢場町（sakae）・有楽町（ginza）・アウトラインジム（/brands/outline/）・UNDEUX SUPERBODY LIFE（/brands/undeux/）／女性専用パーソナル無し＝東中野・センター北・幡ヶ谷・初台・白金高輪・外苑前・香里園／男女共用＝グッドライフジム・ビヨンド・エレメントジム・トキエル・ライム（LiME）／要確認＝1店のみ（津市 ShapesGirl・手稲 ビーコンセプト・荏原町 かたぎり塾女性専門店・本所吾妻橋 TOKIEL）・県ハブ（沖縄〔/areas/naha/ あり〕・愛媛・岩手・石川）・女性専用24時間ジムで範囲か（アマゾネス・ワムジム）／北区は区まとめ判断待ち。
+- 未評価で空欄のまま137（エリア語は小さい駅が中心、ブランド語はチキンジム・ジムズ・エクスパ・エビジム・サスティナ・ハコジム等＝公式で女性専用か未確認）。ビルド・デプロイなし。
