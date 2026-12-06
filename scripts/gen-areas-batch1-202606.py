@@ -801,6 +801,7 @@ def main():
             # 2026-12-02: umeda（batch1）も 4店を公式照合し FAQ・更新日・目的別を手修正したため frozen。
             # 2026-12-03: tennoji（batch1）も 2店を公式照合し FAQ・更新日を手修正したため frozen。
             # 2026-12-05: shinsaibashi（batch1）も 2店を公式照合し FAQ・更新日・料金一覧を手修正したため frozen。
+            # 2026-12-06: kyobashi（batch2）も 2店を公式照合し FAQ・更新日・料金一覧・目的別を手修正したため frozen。
             # 2026-11-15 16時: nagano（batch4）も description・更新日・冒頭・体験FAQを手修正したため frozen。
             # カードのデータはこのスクリプトと一致させておくこと（2026-11-12 確認：差分は手修正部分のみ）
             print(f"page: {a['slug']} (frozen・上書きしない)")
