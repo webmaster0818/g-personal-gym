@@ -22,35 +22,37 @@ const gyms = [
   {
     name: 'Amazones（アマゾネス）阪神尼崎店',
     officialUrl: 'https://amazones.fit/storelist/hanshinamagasaki/',
-    price: 'スタンダード会員 月額9,900円（税込）',
-    trial: '無料体験・無料見学あり（入会時パーソナル4回無料）',
-    features: ['女性専用', '24時間営業', 'トレーナー全員女性', 'キッズルームあり'],
-    description: '女性専用の24時間ジムです（年中無休）。トレーナーは全員女性で、キッズルームがあり下半身マシンが充実しています。提携パーキングもあります。',
-    access: '阪神尼崎駅北口から徒歩6分',
-    options: ['学生・シニア月7,700円', 'おさんぽ会員月4,400円', 'ビジター2,200円'],
+    price: 'スタンダード会員 月額9,900円／パーソナルプラン（ライト・月4回）月額22,000円',
+    trial: '無料体験（AI姿勢診断）・無料見学あり（入会時にパーソナル4回無料）',
+    features: ['女性専用', '24時間営業', 'トレーナー全員女性'],
+    description: '女性専用の24時間ジムです（年中無休）。トレーナーは全員女性で、下半身のトレーニングマシンを多くそろえています。セルフ利用にパーソナルトレーニングを組み合わせられます（マンツーマン専門型ではなく24hジム＋パーソナル型）。',
+    access: '阪神 尼崎駅 北口から徒歩6分（450m）',
+    address: '兵庫県尼崎市神田中通4-116',
+    options: ['パーソナルトレーニング1回（30分）4,400円', '学生会員・シニア会員（満60歳以上）月額7,700円／おさんぽ会員月額4,400円', 'ビジター利用（1回3時間まで）2,200円', '入会金・事務手数料11,000円／セキュリティ登録料5,500円（割引キャンペーンあり）'],
     userProfile: { ageRange: '公式サイトでご確認ください', genderRatio: '女性100%（女性専用）', purpose: ['運動習慣', 'ダイエット', '下半身痩せ'] },
-    basicInfo: { hours: '24時間（スタッフ在籍：月・火・木・金・土 11:00〜20:00）', closed: '年中無休', facilities: ['キッズルームあり'] },
+    basicInfo: { hours: '24時間（スタッフ在籍：月・火・木・金・土 11:00〜20:00）', closed: '年中無休', facilities: ['プロテインサーバー', '水素水サーバー', 'ロッカー（無料鍵つき）', 'レンタル（ウェア・シューズ・タオル）'] },
   },
   {
     name: 'パーソナルジムLiFT 阪神尼崎店',
     officialUrl: 'https://personal-gym-lift.jp/lp02/',
-    price: '30分×月4回 17,200円／60分×月4回 26,000円（税込）',
-    trial: '初回体験 OPEN記念で無料（体験当日入会で入会金無料）',
+    price: 'パーソナル（60分）月4回 26,000円／セミパーソナル（40分・最大6名）月4回 9,800円（税込）',
+    trial: '体験 60分2,000円・90分3,000円（OPEN記念キャンペーンで無料・体験当日入会で入会金無料）',
     features: ['完全個室', '子連れOK', '食事指導あり'],
-    description: '駅徒歩1分の完全個室パーソナルジムです。「運動が苦手だけど痩せたい女性」向けの訴求が中心で、子連れOK・食事指導付き（キャンペーン適用条件あり）です。',
-    access: '阪神尼崎駅北口 徒歩1分',
-    options: ['90分×月4回41,000円', '回数券1回8,000円・5回37,500円'],
-    userProfile: { ageRange: '公式サイトでご確認ください', genderRatio: '男女共用（女性向け訴求中心）', purpose: ['ダイエット', 'ボディメイク'] },
-    basicInfo: { hours: '公式サイトでご確認ください', closed: '公式サイトでご確認ください', facilities: ['完全個室'] },
+    description: '駅徒歩1分のパーソナルジムです。姿勢改善とダイエットを軸に、最初の4回のパーソナルで基礎を身につけたあと、最大6名の少人数制セミパーソナルに移る流れです（マンツーマンの継続も可）。公式FAQでは、完全個室のため子ども連れでも利用でき、ベビーカーやマット敷きのスペースがあると案内しています。',
+    access: '阪神 尼崎駅 北口 徒歩1分',
+    address: '兵庫県尼崎市神田中通2丁目27-47 阪神ONOビル 902',
+    options: ['パーソナル（60分）月6回37,500円・月8回48,000円', 'セミパーソナル 通い放題 月14,800円', '入会金10,000円（体験当日入会で無料）'],
+    userProfile: { ageRange: '20代〜60代（公式FAQ）', genderRatio: '男女共用（女性向け訴求中心）', purpose: ['ダイエット', 'ボディメイク', '姿勢改善'] },
+    basicInfo: { hours: '月〜日 9:00〜22:00', closed: '不定休', facilities: ['完全個室', 'ベビーカー可・マット敷きスペース'] },
   },
 ]
 
 const faqs = [
-  { question: '尼崎で女性専用のパーソナルジムはどこですか？', answer: '公式サイトで女性専用（または女性専門）と確認できたのは、Amazones（アマゾネス）阪神尼崎店です（2026年6月調査時点）。' },
-  { question: '尼崎のパーソナルジムの料金の目安はいくらですか？', answer: '公式サイト掲載の料金では、Amazones（アマゾネス）阪神尼崎店はスタンダード会員 月額9,900円です（税込）。パーソナルジムLiFT 阪神尼崎店は30分×月4回 17,200円／60分×月4回 26,000円です（税込）。キャンペーン等で変動するため最新は各公式サイトでご確認ください。' },
+  { question: '尼崎で女性専用のパーソナルジムはどこですか？', answer: '公式サイトで女性専用（または女性専門）と確認できたのは、Amazones（アマゾネス）阪神尼崎店です（2026年12月8日 公式サイトで確認）。' },
+  { question: '尼崎のパーソナルジムの料金の目安はいくらですか？', answer: '公式サイト掲載の料金では、Amazones（アマゾネス）阪神尼崎店はスタンダード会員 月額9,900円、パーソナルプラン（ライト・月4回）月額22,000円、パーソナル1回（30分）4,400円で、別途入会金・事務手数料11,000円とセキュリティ登録料5,500円がかかります（割引キャンペーンあり）。パーソナルジムLiFT 阪神尼崎店はパーソナル（60分）月4回26,000円、セミパーソナル（40分）月4回9,800円です（いずれも税込・2026年12月8日確認）。キャンペーン等で変動するため最新は各公式サイトでご確認ください。' },
   { question: '尼崎駅から近いジムはどこですか？', answer: '駅徒歩3分以内・直結では、パーソナルジムLiFT 阪神尼崎店（阪神尼崎駅北口 徒歩1分）があります。' },
-  { question: '体験やカウンセリングは無料で受けられますか？', answer: 'Amazones（アマゾネス）阪神尼崎店、パーソナルジムLiFT 阪神尼崎店は無料の体験またはカウンセリングを実施しています（公式サイト記載・2026年6月時点）。有料体験でも当日入会で無料になるジムがあります。' },
-  { question: '子連れで通えるジムはありますか？', answer: 'Amazones（アマゾネス）阪神尼崎店、パーソナルジムLiFT 阪神尼崎店が子連れ対応（キッズスペース・ベビーサークル・託児補助など）を公式に案内しています。条件は各公式サイトでご確認ください。' },
+  { question: '体験やカウンセリングは無料で受けられますか？', answer: 'Amazones（アマゾネス）阪神尼崎店は無料体験（AI姿勢診断）と無料見学を実施しています。パーソナルジムLiFT 阪神尼崎店の体験は60分2,000円・90分3,000円で、OPEN記念キャンペーンとして無料と案内しています（いずれも公式サイト記載・2026年12月8日確認）。' },
+  { question: '子連れで通えるジムはありますか？', answer: 'パーソナルジムLiFT 阪神尼崎店が、公式FAQで「完全個室なのでお子さま連れでも安心」と案内しています（ベビーカー可・マット敷きのスペースあり）。Amazones（アマゾネス）阪神尼崎店の公式店舗ページには、子連れ利用やキッズスペースの記載はありません（2026年12月8日確認）。' },
   { question: '初心者でも大丈夫ですか？', answer: 'はい。パーソナルジムはマンツーマン指導が基本のため、運動経験がなくても一人ひとりのレベルに合わせてメニューを組んでもらえます。不安な場合は体験時に運動歴を伝えてご相談ください。' },
 ]
 
@@ -62,7 +64,7 @@ export default function AmagasakiPage() {
       <main data-reveal className="pt-16 bg-white">
         <section className="bg-gradient-to-br from-ivory via-ivory to-sand py-12 md:py-16">
           <div className="max-w-4xl mx-auto px-6 lg:px-8">
-            <p className="text-accent text-xs mb-2">更新日 2026年06月12日</p>
+            <p className="text-accent text-xs mb-2">更新日 2026年12月08日</p>
             <h1 className="text-2xl md:text-3xl lg:text-4xl font-bold text-brand-text mb-4">
               尼崎の女性向けパーソナルジム<br className="hidden md:block" />おすすめ{gyms.length}選・料金比較
             </h1>
@@ -81,7 +83,7 @@ export default function AmagasakiPage() {
         <section className="py-12 bg-white">
           <div className="max-w-4xl mx-auto px-6 lg:px-8">
             <p className="text-brand-muted leading-relaxed mb-6">本ページはG-PersonalGym編集部が作成しています。</p>
-            <p className="text-brand-muted leading-relaxed mb-6">「尼崎で女性が通いやすいパーソナルジムを探している」「駅近で通いやすいジムが知りたい」という方のために、尼崎エリアの女性向けパーソナルジム{gyms.length}選をまとめました。掲載情報はすべて各ジムの公式サイトで確認したものです（2026年6月時点）。</p>
+            <p className="text-brand-muted leading-relaxed mb-6">「尼崎で女性が通いやすいパーソナルジムを探している」「駅近で通いやすいジムが知りたい」という方のために、尼崎エリアの女性向けパーソナルジム{gyms.length}選をまとめました。掲載情報はすべて各ジムの公式サイトで確認したものです（2026年12月8日時点）。</p>
             <div className="bg-ivory border-l-4 border-accent p-6 mb-8">
               <h2 className="text-lg font-bold text-brand-text mb-4">こんな人におすすめ</h2>
               <ul className="space-y-2 text-brand-muted">
@@ -129,11 +131,11 @@ export default function AmagasakiPage() {
 
         <section className="py-16 bg-ivory">
           <div className="max-w-4xl mx-auto px-6 lg:px-8">
-            <h2 className="text-2xl md:text-3xl font-bold text-brand-text mb-4 text-center">尼崎の料金一覧【2026年6月・公式サイト調べ】</h2>
+            <h2 className="text-2xl md:text-3xl font-bold text-brand-text mb-4 text-center">尼崎の料金一覧【2026年12月・公式サイト調べ】</h2>
             <p className="text-brand-light text-xs text-center mb-8">キャンペーン等により変動します。最新の料金は必ず各公式サイトでご確認ください。</p>
             <ul className="bg-white rounded-xl p-6 md:p-8 border border-line space-y-3">
-              <li className="flex flex-col md:flex-row md:items-baseline md:gap-3 border-b border-line pb-3"><span className="font-bold text-brand-text text-sm">Amazones（アマゾネス）阪神尼崎店</span><span className="text-brand-muted text-sm">スタンダード会員 月額9,900円（税込）</span></li>
-              <li className="flex flex-col md:flex-row md:items-baseline md:gap-3 border-b border-line pb-3"><span className="font-bold text-brand-text text-sm">パーソナルジムLiFT 阪神尼崎店</span><span className="text-brand-muted text-sm">30分×月4回 17,200円／60分×月4回 26,000円（税込）</span></li>
+              <li className="flex flex-col md:flex-row md:items-baseline md:gap-3 border-b border-line pb-3"><span className="font-bold text-brand-text text-sm">Amazones（アマゾネス）阪神尼崎店</span><span className="text-brand-muted text-sm">スタンダード会員 月額9,900円／パーソナルプラン（ライト・月4回）月額22,000円</span></li>
+              <li className="flex flex-col md:flex-row md:items-baseline md:gap-3 border-b border-line pb-3"><span className="font-bold text-brand-text text-sm">パーソナルジムLiFT 阪神尼崎店</span><span className="text-brand-muted text-sm">パーソナル（60分）月4回 26,000円／セミパーソナル（40分・最大6名）月4回 9,800円（税込）</span></li>
             </ul>
           </div>
         </section>
@@ -203,7 +205,7 @@ export default function AmagasakiPage() {
         <section className="py-16 bg-white">
           <div className="max-w-4xl mx-auto px-6 lg:px-8">
             <h2 className="text-2xl font-bold text-brand-text mb-6 text-center">まとめ</h2>
-            <p className="text-brand-muted leading-relaxed mb-4">尼崎エリアの女性向けパーソナルジム{gyms.length}選をご紹介しました。掲載内容はすべて各ジムの公式サイトで確認した情報です（2026年6月時点）。</p>
+            <p className="text-brand-muted leading-relaxed mb-4">尼崎エリアの女性向けパーソナルジム{gyms.length}選をご紹介しました。掲載内容はすべて各ジムの公式サイトで確認した情報です（2026年12月8日時点）。</p>
             <p className="text-brand-muted leading-relaxed">料金やキャンペーンは変動するため、気になるジムが見つかったら公式サイトで最新情報を確認し、まずは体験・カウンセリングを受けてみてください。</p>
           </div>
         </section>
