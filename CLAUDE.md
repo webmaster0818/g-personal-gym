@@ -936,3 +936,9 @@ goレイヤー（ブランド指名クエリ）の受け皿をゼロから構築
 - 生成スクリプト: gen-areas-batch4-202606.py の amagasaki を frozen にし、カードのデータも同じ値に。sitemap lastmod 12-08（この頁のみ）。
 - 検証: ビルドは共有ロック取得後・build EXIT0・precheck 全項目OK（166頁）・計測リンク px.a8.net deploy 2→2（md5 一致）。本番（push 09:35 → CF 完了 09:49）?cb= で新値あり・旧記述（キッズルーム／17,200／41,000／06月12日／2026年6月）0・sitemap lastmod 12-08・robots 200。Indexing 枠 0/55 → sitemap 再送（成功）。
 - trust-audit 12/8: woman-gym.com 指摘0。
+
+### 2026-12-09 朝ルーチン：エクササイズコーチ 池袋東口店の閉店（afb 12/8 連絡）を公式で確認 → 池袋西口店の公式情報に ✅本番（source 37874c7 / deploy bfbf3ad3）
+- 公式 12/9（exercisecoach.co.jp /store/ 生HTML）: 店舗一覧の池袋は「池袋西口店」（西池袋1-38-5 セイコービル7階・西口より徒歩3分）のみ。旧 /store/ikebukuro/ は 404。/store/nishiikebukuro/: 平日10:00〜22:00・土日祝8:00〜20:00・年中無休・スタンダード月4/6/8回 17,600/25,080/31,680円・デイプラン（平日10〜17時）14,960/21,120/26,400円・店舗FAQ 10代〜70代・女性6：男性4くらい・個室更衣室。閉店の告知はお知らせ欄・店舗ページとも無し（一覧から消えただけ）。
+- 変更: /areas/ikebukuro/ のカード（店名・公式URL・住所・アクセス・土日祝の営業時間・年齢層/男女比）・FAQ「池袋駅から近いジム」・料金早見表の行（店名・sourceUrl・東口店の住所を外す）・更新日 12/9。brandStores.json は aggregate-brands.py 再生成（池袋の1行のみ差分・exercise-coach 9店のまま）。sitemap lastmod /areas/ikebukuro/・/brands/exercise-coach/ を 12-09。
+- 横浜店（felmat：1月末閉店）: 公式の店舗一覧・/store/yokohama/・お知らせに閉店の記載なし（12/9）→ 変更なし。公式に出たら「2027年1月末閉店予定」の注記を入れる。
+- 検証: 共有ロック取得後 build EXIT0・precheck 全項目OK（166頁）・計測リンク deploy 2→2。本番 ?cb= で「池袋西口店」11件・旧記述（エクササイズコーチ 池袋店／東口店・西口店／南池袋3-13-10／東口店9:00）0。Indexing 429 → sitemap 再送。
