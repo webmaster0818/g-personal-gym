@@ -76,18 +76,18 @@ const gyms = [
     basicInfo: { hours: '平日9:00〜22:30／土日祝10:00〜20:30', closed: '公式サイトでご確認ください', facilities: ['完全個室', 'シャワールーム', 'メイクスペース'] },
   },
   {
-    name: 'エクササイズコーチ 池袋店',
-    officialUrl: 'https://exercisecoach.co.jp/store/',
+    name: 'エクササイズコーチ 池袋西口店',
+    officialUrl: 'https://exercisecoach.co.jp/store/nishiikebukuro/',
     price: '月4回 17,600円（税込・スタンダード）／平日10〜17時のデイプランは14,960円',
     trial: '無料体験あり',
     features: ['AI主導', '1回20分', '低価格'],
-    description: 'AI主導20分トレーニングです。池袋駅から徒歩3分です（池袋東口店・池袋西口店）。',
-    access: 'JR「池袋駅」徒歩3分',
-    address: 'JR「池袋駅」徒歩3分',
-    popularPlan: { name: '人気プラン', description: 'AI主導20分トレーニングです。池袋駅から徒歩3分です（池袋東口店・池袋西口店）。', price: '月4回 17,600円（税込・スタンダード）／平日10〜17時のデイプランは14,960円' },
+    description: 'AI主導20分トレーニングです。池袋駅西口から徒歩3分です（公式の店舗一覧・2026年12月9日確認。池袋の店舗は西口店のみ掲載）。',
+    access: 'JR・東京メトロ・東武「池袋駅」西口から徒歩3分',
+    address: '東京都豊島区西池袋1-38-5 セイコービル7階',
+    popularPlan: { name: '人気プラン', description: 'AI主導20分トレーニングです。池袋駅西口から徒歩3分です。', price: '月4回 17,600円（税込・スタンダード）／平日10〜17時のデイプランは14,960円' },
     options: ['ウェアレンタル無料', 'タオル完備', '食事指導あり'],
-    userProfile: { ageRange: '20代〜40代が中心', genderRatio: '男女利用可（比率は公式サイトでご確認ください）', purpose: ['ダイエット', 'ボディメイク', '姿勢改善'] },
-    basicInfo: { hours: '平日10:00〜22:00／土日祝は東口店9:00〜20:00・西口店8:00〜20:00', closed: '年中無休', facilities: ['個室更衣室', 'シャワーなし（公式FAQ）', 'ウェア・タオル無料レンタル'] },
+    userProfile: { ageRange: '10代〜70代（店舗FAQ）', genderRatio: '男女利用可（店舗FAQ：女性6・男性4くらい）', purpose: ['ダイエット', 'ボディメイク', '姿勢改善'] },
+    basicInfo: { hours: '平日10:00〜22:00／土日祝8:00〜20:00', closed: '年中無休', facilities: ['個室更衣室', 'シャワーなし（公式FAQ）', 'ウェア・タオル無料レンタル'] },
   }
 ]
 
@@ -99,7 +99,7 @@ const faqs = [
   { question: 'どのくらいで効果が出ますか？', answer: '個人差はありますが、2ヶ月（16回）で平均5〜8kgの減量効果が期待できます。見た目の変化は、1ヶ月目から感じ始める方が多い傾向にあります。' },
   { question: '食事指導はありますか？', answer: 'ほとんどのパーソナルジムで食事指導が含まれています。LINEでの日々のサポートが一般的です。' },
   { question: 'ウェアは必要ですか？', answer: 'ほとんどのジムでウェア・タオルの無料レンタルがあります。手ぶらで通えるジムが大半を占めます。' },
-  { question: '池袋駅から近いジムはどこですか？', answer: 'UNDEUX SUPERBODY 池袋スタジオとエクササイズコーチ（東口店・西口店）が徒歩3分、OUTLINE 池袋店とビーコンセプト 池袋店が徒歩4分、Lastyle 池袋東口本店が徒歩6分です（各公式サイト・2026年11月5日確認）。' },
+  { question: '池袋駅から近いジムはどこですか？', answer: 'UNDEUX SUPERBODY 池袋スタジオとエクササイズコーチ 池袋西口店が徒歩3分、OUTLINE 池袋店とビーコンセプト 池袋店が徒歩4分、Lastyle 池袋東口本店が徒歩6分です（各公式サイト・2026年11月5日確認。エクササイズコーチは2026年12月9日確認）。' },
   { question: 'リバウンドを防ぐサポートはありますか？', answer: 'OUTLINEは卒業後の「生涯サポート」（無料・コース修了後もLINEで相談可）を公式に案内しています。多くのジムでは卒業後のフォロープログラムが含まれています。' },
   { question: '子連れで通えるジムはどこですか？', answer: 'OUTLINEは公式で「お子さま連れOK」（ベビーサークルなどを準備）、ビーコンセプトは託児所費用補助があります。事前に各ジムにお問い合わせください。' },
 ]
@@ -112,7 +112,7 @@ export default function IkebukuroPage() {
       <main data-reveal className="pt-16 bg-white">
         <section className="bg-gradient-to-br from-ivory via-ivory to-sand py-12 md:py-16">
           <div className="max-w-4xl mx-auto px-6 lg:px-8">
-            <p className="text-accent text-xs mb-2">更新日 2026年11月28日</p>
+            <p className="text-accent text-xs mb-2">更新日 2026年12月9日</p>
             <h1 className="text-2xl md:text-3xl lg:text-4xl font-bold text-brand-text mb-4">
               池袋の女性専用パーソナルジム<br className="hidden md:block" />おすすめ{gyms.length}選・料金比較
             </h1>

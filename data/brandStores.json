@@ -1858,14 +1858,14 @@
    ]
   },
   {
-   "name": "エクササイズコーチ 池袋店",
+   "name": "エクササイズコーチ 池袋西口店",
    "areaSlug": "ikebukuro",
    "areaName": "池袋",
-   "officialUrl": "https://exercisecoach.co.jp/store/",
+   "officialUrl": "https://exercisecoach.co.jp/store/nishiikebukuro/",
    "price": "月4回 17,600円（税込・スタンダード）／平日10〜17時のデイプランは14,960円",
    "trial": "無料体験あり",
-   "access": "JR「池袋駅」徒歩3分",
-   "address": "JR「池袋駅」徒歩3分",
+   "access": "JR・東京メトロ・東武「池袋駅」西口から徒歩3分",
+   "address": "東京都豊島区西池袋1-38-5 セイコービル7階",
    "features": [
     "AI主導",
     "1回20分",
