@@ -22,48 +22,50 @@ const gyms = [
   {
     name: 'UNDEUX SUPERBODY 江坂スタジオ',
     officialUrl: 'https://www.diet-undeux.jp/studio/esaka/',
-    price: 'スタンダードプラン月2回 20,500円〜（税込）',
-    trial: '無料体験トレーニング約60分 0円（WEB/LINE/電話）',
+    price: 'スタンダードプラン月2回 20,500円〜（税込・ALL会員。DAY会員は月4回から）',
+    trial: '体験トレーニング（約60分）0円（初めての方）・カウンセリング（約30分）無料',
     features: ['女性専用', '手ぶらOK', '食事相談無料', 'マシンピラティス対応'],
-    description: '駅徒歩1分の女性専用パーソナルジムです。栄養士による食事相談が無料で、ウェア・シューズ・タオルも無料のため手ぶらで通えます。マシンピラティスにも対応します。',
+    description: '江坂駅徒歩1分の女性専用パーソナルジムです。月額制のスタンダードプランは食事相談が含まれ、ウェア・シューズ・タオルを無料で借りられるため手ぶらで通えます。予約時にパーソナルトレーニングとマシンピラティスのどちらかを選べます。',
     access: '江坂駅 徒歩1分',
-    address: '吹田市江坂町1-23-34 第二梓ビル9F',
-    options: ['月8回66,800円', 'コミットプラン月6回79,200円', '継続割最大10%'],
+    address: '大阪府吹田市江坂町1丁目23-34 第二梓ビル9階',
+    options: ['月4回 DAY会員（平日9〜18時）29,100円・ALL会員 33,400円', '月8回 DAY会員 58,200円・ALL会員 66,800円', 'コミットプラン月6回79,200円（栄養士サポート・宅配食30食つき・宅配食送料別途）', '継続割（2ヶ月目から・最大10%）'],
     userProfile: { ageRange: '公式サイトでご確認ください', genderRatio: '女性100%（女性専用）', purpose: ['ダイエット', 'ボディメイク', 'ピラティス'] },
-    basicInfo: { hours: '公式サイトでご確認ください', closed: '公式サイトでご確認ください', facilities: ['公式サイトでご確認ください'] },
+    basicInfo: { hours: '8:00〜22:00', closed: '不定休', facilities: ['シャワールーム', 'パウダールーム', 'ウォーターサーバー'] },
   },
   {
     name: 'fis.lady\'s 江坂店',
     officialUrl: 'https://fis-ladys.com/shop-list/esaka/',
-    price: '回数券8回 65,800円〜／月額制 月2回 16,400円〜（税込）',
-    trial: '当日入会30,000円OFFキャンペーンあり',
+    price: '月額制 月2回 18,900円〜／回数券8回 73,600円〜（税込）',
+    trial: '初回体験 3,000円（税込・通常10,000円・公式店舗ページからの申込限定）。体験当日の入会で体験料0円・入会金50,000円→20,000円',
     features: ['女性専用', 'トレーナー全員女性', '完全個室', 'マシンピラティス＋パーソナル', '子連れ可'],
-    description: '女性専用・トレーナーも全員女性の完全個室ジムです。マシンピラティス＋パーソナルで、手ぶらOK・子連れ可・ペアセッションにも対応します。',
-    access: '江坂駅8番出口 徒歩4分',
-    address: '吹田市江の木町7-23 中路ビル3F',
-    options: ['回数券32回236,800円', 'ペアセッション対応'],
+    description: '女性専用・トレーナーも全員女性の完全個室ジムです。マシンピラティスとパーソナルトレーニングを組み合わせ、ウェア・シューズ・タオルは無料で用意されています。ベビーカーのまま入室でき、2名で通えるペアプランもあります。',
+    access: '御堂筋線・北大阪急行 江坂駅 8番出口 徒歩4分',
+    address: '大阪府吹田市江の木町7-23 中路ビル3階',
+    options: ['月額制 月4回34,800円・月8回62,800円（税込）', '回数券16回140,800円・32回265,600円（税込）', 'ペアプラン（月額制・回数券とも）'],
     userProfile: { ageRange: '公式サイトでご確認ください', genderRatio: '女性100%（女性専用）', purpose: ['ダイエット', 'ピラティス', 'ボディメイク'] },
-    basicInfo: { hours: '公式サイトでご確認ください', closed: '公式サイトでご確認ください', facilities: ['完全個室'] },
+    basicInfo: { hours: '10:00〜22:00（日〜土）', closed: '公式サイトでご確認ください', facilities: ['完全個室', 'ベビーベッド・バウンサー', '駐輪スペース'] },
   },
   {
     name: 'BOOTY FITNESS 江坂店',
-    officialUrl: 'https://www.booty.fitness/',
-    price: '料金は公式サイトでご確認ください',
-    trial: '無料カウンセリング＋体験トレーニングあり（メール/LINE）',
+    officialUrl: 'https://www.booty.fitness/studio/esaka/',
+    price: '太もも痩せ＆美尻ダイエット 12回（60分）93,500円〜（税込）',
+    trial: '体験料 通常5,500円（税込）。12th Anniversary 特別キャンペーン（2026年12月末まで・新規入会の方）で体験料・入会金0円',
     features: ['女性専用', '美尻・くびれ・太もも痩せ特化', '60分集中トレーニング'],
-    description: '女性専用のボディメイクジムです。美尻・くびれ・太もも痩せに特化し、IFBB Pro監修メソッドの60分集中トレーニングを行います。',
-    access: '江坂駅周辺（吹田市江坂町1-18-18・徒歩分数は公式サイトでご確認ください）',
+    description: '女性専用のボディメイクジムです。美尻・くびれ・太もも痩せに特化し、IFBB PRO 野田真奈氏が開発したBOOTY METHODによる60分のトレーニングを行います。',
+    access: '江坂駅 徒歩2分',
+    address: '大阪府吹田市江坂町1-18-18 江坂パークビル302号',
+    options: ['太もも痩せ＆美尻ダイエット 16回121,000円・24回178,200円・32回232,000円（税込）', 'くびれ＆美ボディ 12回99,000円〜（税込）', '入会登録料11,000円（税込）', '12th Anniversary 特別キャンペーン：美ボディコース16回 128,700円→99,000円（2026年12月末まで）'],
     userProfile: { ageRange: '公式サイトでご確認ください', genderRatio: '女性100%（女性専用）', purpose: ['美尻', 'くびれづくり', '太もも痩せ'] },
-    basicInfo: { hours: '公式サイトでご確認ください', closed: '公式サイトでご確認ください', facilities: ['公式サイトでご確認ください'] },
+    basicInfo: { hours: '平日 9:00〜22:00／土・日・祝 10:00〜19:00', closed: '第3日曜', facilities: ['公式サイトでご確認ください'] },
   },
 ]
 
 const faqs = [
-  { question: '江坂で女性専用のパーソナルジムはどこですか？', answer: '公式サイトで女性専用（または女性専門）と確認できたのは、UNDEUX SUPERBODY 江坂スタジオ、fis.lady\'s 江坂店、BOOTY FITNESS 江坂店です（2026年6月調査時点）。' },
-  { question: '江坂のパーソナルジムの料金の目安はいくらですか？', answer: '公式サイト掲載の料金では、UNDEUX SUPERBODY 江坂スタジオはスタンダードプラン月2回 20,500円〜です（税込）。fis.lady\'s 江坂店は回数券8回 65,800円〜／月額制 月2回 16,400円〜です（税込）。キャンペーン等で変動するため最新は各公式サイトでご確認ください。' },
-  { question: '江坂駅から近いジムはどこですか？', answer: '駅徒歩3分以内・直結では、UNDEUX SUPERBODY 江坂スタジオ（江坂駅 徒歩1分）があります。' },
-  { question: '体験やカウンセリングは無料で受けられますか？', answer: 'UNDEUX SUPERBODY 江坂スタジオ、BOOTY FITNESS 江坂店は無料の体験またはカウンセリングを実施しています（公式サイト記載・2026年6月時点）。有料体験でも当日入会で無料になるジムがあります。' },
-  { question: '子連れで通えるジムはありますか？', answer: 'fis.lady\'s 江坂店が子連れ対応（キッズスペース・ベビーサークル・託児補助など）を公式に案内しています。条件は各公式サイトでご確認ください。' },
+  { question: '江坂で女性専用のパーソナルジムはどこですか？', answer: '公式サイトで女性専用（または女性専門）と確認できたのは、UNDEUX SUPERBODY 江坂スタジオ、fis.lady\'s 江坂店、BOOTY FITNESS 江坂店です（2026年12月11日 公式サイトで確認）。' },
+  { question: '江坂のパーソナルジムの料金の目安はいくらですか？', answer: '公式サイト掲載の料金では、UNDEUX SUPERBODY 江坂スタジオはスタンダードプラン月2回 20,500円〜です（税込）。月2回はALL会員（全時間帯）の料金で、平日9〜18時のDAY会員は月4回29,100円からです。fis.lady\'s 江坂店は月額制 月2回 18,900円〜／回数券8回 73,600円〜です（税込）。BOOTY FITNESS 江坂店は太もも痩せ＆美尻ダイエット 12回93,500円〜です（税込・入会登録料11,000円）。キャンペーン等で変動するため最新は各公式サイトでご確認ください。' },
+  { question: '江坂駅から近いジムはどこですか？', answer: '駅徒歩3分以内では、UNDEUX SUPERBODY 江坂スタジオ（江坂駅 徒歩1分）、BOOTY FITNESS 江坂店（江坂駅 徒歩2分）があります。fis.lady\'s 江坂店は江坂駅8番出口から徒歩4分です。' },
+  { question: '体験やカウンセリングは無料で受けられますか？', answer: 'UNDEUX SUPERBODY 江坂スタジオは、初めての方の体験トレーニング（約60分）が0円で、カウンセリング（約30分）も無料です。fis.lady\'s 江坂店の初回体験は3,000円（通常10,000円・公式店舗ページからの申込限定）で、体験当日に入会すると体験料が0円になります。BOOTY FITNESS 江坂店の体験料は通常5,500円で、2026年12月末までのキャンペーンでは新規入会の方の体験料・入会金が0円です（いずれも公式サイト記載・2026年12月11日確認）。' },
+  { question: '子連れで通えるジムはありますか？', answer: 'fis.lady\'s 江坂店は完全個室で、赤ちゃんや小さなお子様と一緒に来店できると公式に案内しています（バウンサー・ベビーベッドあり、ベビーカーのまま入室可）。条件は公式サイトでご確認ください。' },
   { question: '初心者でも大丈夫ですか？', answer: 'はい。パーソナルジムはマンツーマン指導が基本のため、運動経験がなくても一人ひとりのレベルに合わせてメニューを組んでもらえます。不安な場合は体験時に運動歴を伝えてご相談ください。' },
 ]
 
@@ -75,7 +77,7 @@ export default function EsakaPage() {
       <main data-reveal className="pt-16 bg-white">
         <section className="bg-gradient-to-br from-ivory via-ivory to-sand py-12 md:py-16">
           <div className="max-w-4xl mx-auto px-6 lg:px-8">
-            <p className="text-accent text-xs mb-2">更新日 2026年06月12日</p>
+            <p className="text-accent text-xs mb-2">更新日 2026年12月11日</p>
             <h1 className="text-2xl md:text-3xl lg:text-4xl font-bold text-brand-text mb-4">
               江坂の女性向けパーソナルジム<br className="hidden md:block" />おすすめ{gyms.length}選・料金比較
             </h1>
@@ -94,7 +96,7 @@ export default function EsakaPage() {
         <section className="py-12 bg-white">
           <div className="max-w-4xl mx-auto px-6 lg:px-8">
             <p className="text-brand-muted leading-relaxed mb-6">本ページはG-PersonalGym編集部が作成しています。</p>
-            <p className="text-brand-muted leading-relaxed mb-6">「江坂で女性が通いやすいパーソナルジムを探している」「駅近で通いやすいジムが知りたい」という方のために、江坂エリアの女性向けパーソナルジム{gyms.length}選をまとめました。掲載情報はすべて各ジムの公式サイトで確認したものです（2026年6月時点）。</p>
+            <p className="text-brand-muted leading-relaxed mb-6">「江坂で女性が通いやすいパーソナルジムを探している」「駅近で通いやすいジムが知りたい」という方のために、江坂エリアの女性向けパーソナルジム{gyms.length}選をまとめました。掲載情報はすべて各ジムの公式サイトで確認したものです（2026年12月11日時点）。</p>
             <div className="bg-ivory border-l-4 border-accent p-6 mb-8">
               <h2 className="text-lg font-bold text-brand-text mb-4">こんな人におすすめ</h2>
               <ul className="space-y-2 text-brand-muted">
@@ -142,12 +144,12 @@ export default function EsakaPage() {
 
         <section className="py-16 bg-ivory">
           <div className="max-w-4xl mx-auto px-6 lg:px-8">
-            <h2 className="text-2xl md:text-3xl font-bold text-brand-text mb-4 text-center">江坂の料金一覧【2026年6月・公式サイト調べ】</h2>
+            <h2 className="text-2xl md:text-3xl font-bold text-brand-text mb-4 text-center">江坂の料金一覧【2026年12月・公式サイト調べ】</h2>
             <p className="text-brand-light text-xs text-center mb-8">キャンペーン等により変動します。最新の料金は必ず各公式サイトでご確認ください。</p>
             <ul className="bg-white rounded-xl p-6 md:p-8 border border-line space-y-3">
-              <li className="flex flex-col md:flex-row md:items-baseline md:gap-3 border-b border-line pb-3"><span className="font-bold text-brand-text text-sm">UNDEUX SUPERBODY 江坂スタジオ</span><span className="text-brand-muted text-sm">スタンダードプラン月2回 20,500円〜（税込）</span></li>
-              <li className="flex flex-col md:flex-row md:items-baseline md:gap-3 border-b border-line pb-3"><span className="font-bold text-brand-text text-sm">fis.lady's 江坂店</span><span className="text-brand-muted text-sm">回数券8回 65,800円〜／月額制 月2回 16,400円〜（税込）</span></li>
-              <li className="flex flex-col md:flex-row md:items-baseline md:gap-3 border-b border-line pb-3"><span className="font-bold text-brand-text text-sm">BOOTY FITNESS 江坂店</span><span className="text-brand-muted text-sm">料金は公式サイトでご確認ください</span></li>
+              <li className="flex flex-col md:flex-row md:items-baseline md:gap-3 border-b border-line pb-3"><span className="font-bold text-brand-text text-sm">UNDEUX SUPERBODY 江坂スタジオ</span><span className="text-brand-muted text-sm">スタンダードプラン月2回 20,500円〜（税込・ALL会員。DAY会員は月4回から）</span></li>
+              <li className="flex flex-col md:flex-row md:items-baseline md:gap-3 border-b border-line pb-3"><span className="font-bold text-brand-text text-sm">fis.lady's 江坂店</span><span className="text-brand-muted text-sm">月額制 月2回 18,900円〜／回数券8回 73,600円〜（税込）</span></li>
+              <li className="flex flex-col md:flex-row md:items-baseline md:gap-3 border-b border-line pb-3"><span className="font-bold text-brand-text text-sm">BOOTY FITNESS 江坂店</span><span className="text-brand-muted text-sm">太もも痩せ＆美尻ダイエット 12回（60分）93,500円〜（税込）</span></li>
             </ul>
           </div>
         </section>
@@ -217,7 +219,7 @@ export default function EsakaPage() {
         <section className="py-16 bg-white">
           <div className="max-w-4xl mx-auto px-6 lg:px-8">
             <h2 className="text-2xl font-bold text-brand-text mb-6 text-center">まとめ</h2>
-            <p className="text-brand-muted leading-relaxed mb-4">江坂エリアの女性向けパーソナルジム{gyms.length}選をご紹介しました。掲載内容はすべて各ジムの公式サイトで確認した情報です（2026年6月時点）。</p>
+            <p className="text-brand-muted leading-relaxed mb-4">江坂エリアの女性向けパーソナルジム{gyms.length}選をご紹介しました。掲載内容はすべて各ジムの公式サイトで確認した情報です（2026年12月11日時点）。</p>
             <p className="text-brand-muted leading-relaxed">料金やキャンペーンは変動するため、気になるジムが見つかったら公式サイトで最新情報を確認し、まずは体験・カウンセリングを受けてみてください。</p>
           </div>
         </section>
