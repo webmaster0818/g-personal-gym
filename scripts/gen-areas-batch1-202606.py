@@ -808,6 +808,7 @@ def main():
             # 2026-12-11: esaka（batch3）も 3店を公式照合し FAQ・更新日・料金一覧を手修正したため frozen。
             # 2026-12-12: sakai（batch3）も 3店を公式照合し FAQ・更新日・料金一覧を手修正したため frozen。
             # 2026-12-13: takatsuki（batch3）も 3店を公式照合し FAQ・更新日・料金一覧・description を手修正したため frozen。
+            # 2026-12-14: nishinomiya（batch3）も 3店を公式照合し FAQ・更新日・料金一覧・目的別・description を手修正したため frozen。
             # 2026-12-07: hirakata（batch4）も 2店を公式照合し FAQ・更新日・料金一覧を手修正したため frozen。
             # 2026-11-15 16時: nagano（batch4）も description・更新日・冒頭・体験FAQを手修正したため frozen。
             # カードのデータはこのスクリプトと一致させておくこと（2026-11-12 確認：差分は手修正部分のみ）
