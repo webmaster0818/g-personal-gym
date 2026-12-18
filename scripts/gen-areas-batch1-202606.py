@@ -813,6 +813,7 @@ def main():
             # 2026-12-12: sakai（batch3）も 3店を公式照合し FAQ・更新日・料金一覧を手修正したため frozen。
             # 2026-12-13: takatsuki（batch3）も 3店を公式照合し FAQ・更新日・料金一覧・description を手修正したため frozen。
             # 2026-12-14: nishinomiya（batch3）も 3店を公式照合し FAQ・更新日・料金一覧・目的別・description を手修正したため frozen。
+            # 2026-12-18: shimokitazawa（batch2）も 2店を公式照合し FAQ・更新日・料金一覧・description を手修正したため frozen。
             # 2026-12-17: sannomiya（batch1）も 3店を公式照合し FAQ・更新日・料金一覧・目的別・description を手修正したため frozen。
             # 2026-12-15: takasaki（batch3）も 3店を公式照合し FAQ・更新日・料金一覧・目的別・description を手修正したため frozen。
             # 2026-12-07: hirakata（batch4）も 2店を公式照合し FAQ・更新日・料金一覧を手修正したため frozen。
