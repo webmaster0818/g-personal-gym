@@ -6,15 +6,15 @@
    "areaName": "赤羽",
    "officialUrl": "https://katagirijuku.jp/gyms/akabane-woman",
    "price": "月4回 33,000円（税込）",
-   "trial": "無料体験トレーニング60分",
-   "access": "JR「赤羽駅」徒歩5分",
+   "trial": "無料体験トレーニング（60分）",
+   "access": "JR京浜東北線 赤羽駅 徒歩5分",
    "address": "東京都北区赤羽1-42-14 メゾン・コデラ101",
    "features": [
-    "女性専用",
+    "女性専門店",
     "完全個室",
-    "医師監修の食事指導",
-    "女性トレーナー在籍",
-    "手ぶらOK"
+    "女性トレーナー",
+    "手ぶらOK",
+    "乳幼児連れOK"
    ]
   },
   {
@@ -302,10 +302,10 @@
    "areaSlug": "akabane",
    "areaName": "赤羽",
    "officialUrl": "https://www.shapes-international.co.jp/store/akabane/",
-   "price": "2ヶ月16回 220,000円（税込・入会金22,000円）",
-   "trial": "無料カウンセリング＋無料体験トレーニング（約1時間）",
-   "access": "JR赤羽駅徒歩7分／南北線赤羽岩淵駅徒歩9分",
-   "address": "",
+   "price": "ショートコース（2ヶ月16回）220,000円（税込・別途入会金22,000円）",
+   "trial": "無料体験（カウンセリング＋体験トレーニング・約90分）",
+   "access": "JR赤羽駅 徒歩7分・東京メトロ南北線 赤羽岩淵駅 徒歩9分",
+   "address": "東京都北区赤羽2-7-1 DEAR赤羽 4階",
    "features": [
     "女性専用",
     "トレーナー全員女性",
