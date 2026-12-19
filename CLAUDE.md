@@ -994,3 +994,9 @@ goレイヤー（ブランド指名クエリ）の受け皿をゼロから構築
 - 生成スクリプト: gen-areas-batch2 の shimokitazawa を frozen・カード値を一致（一時ディレクトリで batch1〜4 再生成→差分0・frozen を外したカードもページと一致）。brandStores.json 再生成（shimokitazawa UNDEUX のみ差分）。sitemap lastmod /areas/shimokitazawa/・/brands/undeux/ 12-18。
 - 検証: 共有ロック取得後 build EXIT0・precheck 全項目OK（166頁）・計測リンク deploy html 2→2。本番（push 09:27 → 09:4x 反映）?cb= で 12月18日・21,300円（税込・ALL会員）・5,000円あり、旧記述（2026年6月／06月12日／有料体験でも／管理栄養士の食事指導／無料の体験または／21,300円〜）0・/brands/undeux/ 反映・sitemap 12-18・robots 200。Indexing 枠切れ（55/55）→ sitemap 再送（成功）。
 - 残り未照合（6/12 のまま）: musashikosugi・sangenjaya は UNDEUX 値は 12/18 一致済み（他店は未照合）。trust-audit 12/18: woman-gym.com 指摘0。
+
+### 2026-12-19 ①朝ルーチン：/areas/akabane/ の掲載2店を公式照合（6/12 生成のまま未照合の頁・残46→45）（source 432e1d2 / deploy 0862f9de8）
+- 公式（12/19 生HTML・script/コメント除外）: かたぎり塾 /gyms/akabane-woman（赤羽1-42-14 メゾン・コデラ101・JR京浜東北線 赤羽駅徒歩5分・火〜木10〜22時/土日9〜20時・月金定休・月4回33,000/月8回59,400・無期限チケット8,800・LINE食事サポート2週間11,000・入会金55,000→当日入会33,000・ペア月4 49,500/月8 79,200・無料体験60分・FAQ 乳幼児連れ可〔お子様用スペース〕・「女性専門店」表記〔女性専用の明記なし〕）、リボーンマイセルフ /store/akabane/（赤羽2-7-1 DEAR赤羽 4階・JR赤羽駅徒歩7分/南北線 赤羽岩淵駅徒歩9分・平日10〜22時/土日祝9〜18時・月曜定休・ショート220,000/宅食付248,620・ベーシック303,600/332,220・チケット8回101,200〔デイ92,400〕・入会金22,000→12/31まで0円＋全プラン10%OFF・無料体験約90分・シャワー/個室パウダー）。
+- 🚨変更: かたぎり塾「女性専用」→公式の「女性専門店」（tsunashima と同じ扱い・目的別「女性専用にこだわる」から外す）・「医師監修の食事指導」→公式の医師監修「綺麗なダイエット」＋理学療法士監修。リボーン 住所・営業時間・定休日を追加、体験「約1時間」→約90分、目的別「月額制」から外す（コース制）。FAQ 女性専用/女性専門店の区別・駅近・体験・営業時間・子連れ（「有料体験でも…」削除）。更新日・料金一覧見出し・冒頭/まとめ・description を 12/19（title 不変）。
+- 生成スクリプト: gen-areas-batch1 の akabane を frozen・カード値を一致（一時ディレクトリで batch1〜4 再生成→差分0）。brandStores.json 再生成（akabane 2行）。sitemap lastmod /areas/akabane/・/brands/katagirijuku/・/brands/reborn-myself/ 12-19。
+- 検証: 共有ロック取得後 build EXIT0・precheck 全項目OK（166頁）・計測リンク deploy html 2→2。trust-audit 12/19: /articles/iryo-renkei/ C3「公式サイトに監修者の資格・体制が明記されているかを確認します」＝読者向けの見分け方＝誤検知（12/7・12/13 と同じ）。
