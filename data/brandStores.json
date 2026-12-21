@@ -169,8 +169,8 @@
    "areaSlug": "nerima",
    "areaName": "練馬",
    "officialUrl": "https://katagirijuku.jp/gyms/nerima",
-   "price": "月4回 33,000円（税込）",
-   "trial": "無料体験トレーニングあり",
+   "price": "月4回 33,000円（税込・1回60分）",
+   "trial": "体験トレーニング0円（体験当日の入会で入会金55,000円が0円）",
    "access": "西武池袋線「練馬駅」徒歩1分",
    "address": "東京都練馬区練馬1-18-3 ソサナビル3F",
    "features": [
@@ -798,15 +798,16 @@
    "areaSlug": "nerima",
    "areaName": "練馬",
    "officialUrl": "https://www.outline-gym.com/gym/nerima",
-   "price": "16回 184,800円〜（税込・入会金0円）",
-   "trial": "無料カウンセリング",
-   "access": "練馬駅徒歩4分",
+   "price": "フルサポートコース16回 184,800円〜（税込・入会金0円）",
+   "trial": "カウンセリング・体験（3,300円分）が今なら無料",
+   "access": "練馬駅から徒歩4分",
    "address": "東京都練馬区豊玉北4-25-12 Stretzia101号室",
    "features": [
     "女性専用",
     "完全個室",
     "食事指導付き",
-    "生涯リバウンドサポート"
+    "生涯リバウンドサポート",
+    "子連れOK"
    ]
   },
   {
@@ -1209,14 +1210,15 @@
    "areaSlug": "nerima",
    "areaName": "練馬",
    "officialUrl": "https://www.diet-undeux.jp/studio/nerima/",
-   "price": "月額制（金額は公式サイトでご確認ください）",
-   "trial": "初回体験0円・無料カウンセリングあり",
+   "price": "月2回 20,500円〜（ALL会員・税込）",
+   "trial": "体験トレーニング（約60分）0円・カウンセリング無料",
    "access": "「練馬駅」より徒歩2分",
    "address": "東京都練馬区豊玉北5-19-9 ラ・フロレゾン 8階",
    "features": [
     "女性専用",
     "月額制",
-    "管理栄養士の食事サポート"
+    "女性トレーナー在籍",
+    "手ぶらOK"
    ]
   },
   {
@@ -1713,7 +1715,7 @@
    "areaName": "練馬",
    "officialUrl": "https://b-concept.tokyo/clublist/nerima/",
    "price": "太ももダイエットプログラム 2ヶ月18回 89,842円/月×2ヶ月（税込）",
-   "trial": "無料カウンセリング・体験トレーニングあり",
+   "trial": "無料カウンセリング（体験トレーニングあり）",
    "access": "都営大江戸線 練馬駅A1出口徒歩1分",
    "address": "東京都練馬区豊玉北5-18-10 プリマヴェーラ602",
    "features": [
