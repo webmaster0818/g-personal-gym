@@ -42,7 +42,7 @@ const gyms = [
     description: '個別指導（最大2名）は月4回11,440円〜の月額制です。姿勢・猫背改善プログラムに強みがあります。完全マンツーマンのプレミアムプランも選べます。',
     access: '荻窪駅南口b出口徒歩2分',
     address: '東京都杉並区荻窪4-21-12 開成キャニオンビル304',
-    options: ['プレミアム（完全マンツーマン）月4回14,850円〜（税込）', '11月30日までの入会金キャンペーンあり（公式内で半額・無料の表記があるため予約時に確認）'],
+    options: ['プレミアム（完全マンツーマン）月4回14,850円〜（税込）', '12月31日までの入会金キャンペーンあり（店舗ページは入会金半額〔15,000円お得〕または最大30,000円キャッシュバック・併用不可、料金ページは体験予約で入会金無料と表記が異なるため予約時に確認）'],
     userProfile: { ageRange: '公式サイトでご確認ください', genderRatio: '男女共用', purpose: ['姿勢改善', 'ダイエット', 'ボディメイク'] },
     basicInfo: { hours: '7:00〜23:05', closed: '水曜日', facilities: ['子連れOK', '近くに駐車場あり'] },
   },
@@ -91,7 +91,7 @@ export default function OgikuboPage() {
       <main data-reveal className="pt-16 bg-white">
         <section className="bg-gradient-to-br from-ivory via-ivory to-sand py-12 md:py-16">
           <div className="max-w-4xl mx-auto px-6 lg:px-8">
-            <p className="text-accent text-xs mb-2">更新日 2026年11月07日</p>
+            <p className="text-accent text-xs mb-2">更新日 2026年12月22日</p>
             <h1 className="text-2xl md:text-3xl lg:text-4xl font-bold text-brand-text mb-4">
               荻窪の女性向けパーソナルジム<br className="hidden md:block" />おすすめ{gyms.length}選・料金比較
             </h1>
