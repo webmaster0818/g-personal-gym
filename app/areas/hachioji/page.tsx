@@ -41,7 +41,7 @@ const gyms = [
     description: '専属の女性トレーナーがマンツーマンで指導する完全個室ジムです。八王子駅南口徒歩1分でキッズスペース完備、ウェア無料レンタルで手ぶらOKです。',
     access: '八王子駅南口徒歩1分',
     address: '東京都八王子市子安町1丁目2-5 三田ビル3階',
-    options: ['キッズスペース完備', 'ウェア・シューズ・タオル・プロテイン無料', '入会金33,000円→体験当日の入会とアンケート回答で無料', '駐車場1台（無料）', '体験はカウンセリング・体組成計・パーソナルトレーニング・プロテイン付き（60分）'],
+    options: ['キッズスペース完備', 'ウェア・シューズ・タオル・プロテイン無料', '入会金33,000円→体験当日の入会とアンケート回答で無料', '入会金・初月会費 半額キャンペーン（2026年12月31日まで・先着10名・公式トップページ）', '駐車場1台（無料）', '体験はカウンセリング・体組成計・パーソナルトレーニング・プロテイン付き（60分）'],
     userProfile: { ageRange: '公式サイトでご確認ください', genderRatio: '男女問わず（公式）・専属の女性トレーナー', purpose: ['ダイエット', '姿勢改善', '健康維持'] },
     basicInfo: { hours: '10:00〜22:00', closed: '不定休', facilities: ['完全個室', 'キッズスペース完備'] },
   },
@@ -77,7 +77,7 @@ export default function HachiojiPage() {
       <main data-reveal className="pt-16 bg-white">
         <section className="bg-gradient-to-br from-ivory via-ivory to-sand py-12 md:py-16">
           <div className="max-w-4xl mx-auto px-6 lg:px-8">
-            <p className="text-accent text-xs mb-2">更新日 2026年11月17日</p>
+            <p className="text-accent text-xs mb-2">更新日 2026年12月23日</p>
             <h1 className="text-2xl md:text-3xl lg:text-4xl font-bold text-brand-text mb-4">
               八王子の女性向けパーソナルジム<br className="hidden md:block" />おすすめ{gyms.length}選・料金比較
             </h1>

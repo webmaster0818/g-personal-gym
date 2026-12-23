@@ -136,13 +136,14 @@
    "areaSlug": "musashikosugi",
    "areaName": "武蔵小杉",
    "officialUrl": "https://katagirijuku.jp/gyms/musashikosugi",
-   "price": "月4回 33,000円（税込）",
-   "trial": "無料体験あり（カウンセリング＋体組成測定＋20分トレーニング）",
-   "access": "武蔵小杉駅徒歩5分",
+   "price": "月4回 33,000円／月8回 59,400円（税込・1回60分）",
+   "trial": "体験トレーニング0円（体験当日の入会で入会金55,000円が0円）",
+   "access": "JR・東急 武蔵小杉駅徒歩5分",
    "address": "神奈川県川崎市中原区小杉御殿町2-35-9 BENCH-BLD 2階",
    "features": [
     "月額制",
     "完全個室",
+    "AI食事指導",
     "手ぶらOK",
     "子連れOK"
    ]
@@ -1178,16 +1179,16 @@
    "areaSlug": "musashikosugi",
    "areaName": "武蔵小杉",
    "officialUrl": "https://www.diet-undeux.jp/studio/musashikosugi/",
-   "price": "スタンダードプラン月2回 21,300円〜（税込）",
+   "price": "スタンダードプラン（ALL会員）月2回 21,300円／月4回 34,800円／月8回 69,600円（税込）",
    "trial": "無料体験あり（0円）",
    "access": "各線「武蔵小杉駅」徒歩1分",
-   "address": "",
+   "address": "神奈川県川崎市中原区小杉町1丁目403-60 小杉ビルディング7階",
    "features": [
     "女性専用",
-    "女性トレーナー在籍",
-    "ピラティス対応",
+    "マシンピラティス対応",
     "手ぶらOK",
-    "食事相談無料"
+    "食事相談無料",
+    "子連れOK"
    ]
   },
   {
