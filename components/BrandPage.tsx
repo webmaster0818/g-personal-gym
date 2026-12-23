@@ -28,7 +28,8 @@ function priceSummary(stores: Store[]) {
 }
 
 function freeTrialCount(stores: Store[]) {
-  return stores.filter((s) => s.trial.includes('無料')).length
+  // 「体験レッスン0円」のように「無料」の語を使わない表記も数える（括弧内の「当日入会で0円」等の条件つきは見ない）
+  return stores.filter((s) => s.trial.includes('無料') || /(^|[^0-9,])0円/.test(s.trial.replace(/（[^）]*）/g, ''))).length
 }
 
 export function BrandPage({ brand }: { brand: BrandInfo }) {
