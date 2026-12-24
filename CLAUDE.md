@@ -1031,4 +1031,4 @@ goレイヤー（ブランド指名クエリ）の受け皿をゼロから構築
 - 🚨変更: 旧 options の UNDEUX「月8回58,200円」は DAY 会員の値（ALL は66,800円）→区別して記載。かたぎり塾「女性利用が多く」（公式に記載なし）削除。FAQ 子連れの「キッズスペース・ベビーサークル・託児補助など」→公式の「お子様用のパーソナルスペース」、「有料体験でも…」削除、営業時間 FAQ 追加。エリア説明「24時間型から短期集中型まで」（掲載店に24時間型なし）→掲載2店の所在。更新日・料金一覧・description（title 不変）。gen-areas-batch1 を frozen・カード値一致。brandStores 再生成（栄の2行）。
 - 検証: 共有ロック取得後 build EXIT0・precheck 全項目OK（166頁）・表示テキスト差分は sakae・/brands/undeux/・/brands/katagirijuku/ の3頁のみ・計測リンク deploy html 2→2。trust-audit 12/24: 指摘0。
 - 調査のみ（12/25 実行予定）:「2ヶ月（16回）で平均5〜8kgの減量効果」FAQ は11頁＝app/page.tsx:84・app/faq/page.tsx:19・app/areas/ の roppongi:57・fukuoka:71・ginza:71・osaka:70・sapporo:73・ikebukuro:99・nagoya:99・shinjuku:99・yokohama:85。消しても各頁に FAQ が8〜14問残る。
-- 本番: push 09:33 → 30分動かず空コミット 10:04（38d0cf7e1）→ 10:42 反映・?cb= で新値あり・旧記述0・sitemap 12-24。Indexing 200。
+- 本番: push 09:33 → 30分動かず空コミット 10:04（38d0cf7e1）→ 10:42 反映・?cb= で新値あり・旧記述0・sitemap 12-24。Indexing 429 → sitemap 再送（成功）。
