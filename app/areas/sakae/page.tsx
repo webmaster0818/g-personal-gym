@@ -14,7 +14,7 @@ import type { Metadata } from 'next'
 export const metadata: Metadata = {
   ...pageUrlMeta('/areas/sakae/'),
   title: '栄の女性向けパーソナルジムおすすめ2選｜料金比較',
-  description: '栄のおすすめ女性向けパーソナルジム2選を比較しています。UNDEUX・かたぎり塾の料金・体験・特徴を各公式サイトで確認のうえ掲載しています。',
+  description: '栄の女性向けパーソナルジム2選を比較しています。UNDEUX SUPERBODY 栄スタジオ・かたぎり塾 栄店の料金・体験・住所・営業時間を2026年12月24日に各公式サイトで確認して掲載しています。',
   keywords: '女性専用パーソナルジム,栄,愛知,おすすめ,料金,比較,ダイエット,ボディメイク',
 }
 
@@ -22,36 +22,39 @@ const gyms = [
   {
     name: 'UNDEUX SUPERBODY 栄スタジオ',
     officialUrl: 'https://www.diet-undeux.jp/studio/sakae/',
-    price: 'スタンダードプラン月2回 20,500円〜（税込）',
-    trial: '無料体験トレーニング0円あり',
-    features: ['女性専用', '手ぶらOK', 'マシンピラティス併設', '管理栄養士監修の食事指導'],
-    description: '女性専用パーソナルジムです。マシンピラティスを併設し、管理栄養士監修の食事指導が付いています。ウェア・シューズ・タオル無料レンタルで手ぶらOKです。',
+    price: 'スタンダードプラン（ALL会員）月2回 20,500円／月4回 33,400円／月8回 66,800円（税込）',
+    trial: '無料体験あり（0円・約60分）',
+    features: ['女性専用', 'マシンピラティス対応', '手ぶらOK', '食事相談無料', '女性トレーナー在籍'],
+    description: '女性専用のパーソナルジムです。月額制の「スタンダードプラン」と、宅配食・栄養士サポートが付く「コミットプラン」があります。パーソナルトレーニングのほか、マシンピラティスも受けられます。',
     access: '矢場町駅徒歩3分・栄駅徒歩5分',
-    options: ['月8回58,200円', 'コミットプラン月6回79,200円'],
+    address: '愛知県名古屋市中区栄4丁目16-27 富士サカエビル3階',
+    popularPlan: { name: 'スタンダードプラン', description: '月額制のマンツーマントレーニングです。', price: 'ALL会員（8〜22時）月2回20,500円／月4回33,400円／月8回66,800円、DAY会員（平日9〜18時）月4回29,100円／月8回58,200円（税込）' },
+    options: ['コミットプラン月6回79,200円（税込・宅配食30食付き、宅配食の送料は別途）', 'シューズ・ウェア・タオル無料レンタル', '継続割あり', '駐車サービスあり（三井のリパーク第一栄）'],
     userProfile: { ageRange: '公式サイトでご確認ください', genderRatio: '女性100%（女性専用）', purpose: ['ダイエット', 'ボディメイク', 'ピラティス'] },
-    basicInfo: { hours: '公式サイトでご確認ください', closed: '公式サイトでご確認ください', facilities: ['公式サイトでご確認ください'] },
+    basicInfo: { hours: '8:00〜22:00（平日を中心に9:00開店の場合あり）', closed: '不定休', facilities: ['パウダールーム', 'レンタルウェア・シューズ', 'ウォーターサーバー'] },
   },
   {
     name: 'かたぎり塾 栄店',
     officialUrl: 'https://katagirijuku.jp/gyms/yaba-cho/',
-    price: '月4回 30,800円（税込）',
-    trial: '無料体験あり（手ぶらOK）',
-    features: ['月額制', '完全個室', '子連れOK', '産後ダイエット対応'],
-    description: '矢場町駅徒歩1分の完全個室マンツーマンジムです。女性専用ではありませんが女性利用が多く、子連れOK・産後ダイエット対応・レンタル無料です。',
+    price: '月4回 30,800円／月8回 59,400円（税込・1回60分）',
+    trial: '体験トレーニング0円（体験当日の入会で入会金55,000円が0円）',
+    features: ['月額制', '完全個室', 'AI食事指導', '手ぶらOK', '子連れOK'],
+    description: '月額制の完全個室マンツーマンジムです。公式アプリのAI食事指導を無料で利用できます。女性専用ではなく、男女とも利用できます。店舗の隣にある駐車場の60分の料金は店舗が負担します。',
     access: '名古屋市営地下鉄名城線「矢場町駅」徒歩1分',
     address: '愛知県名古屋市中区栄5-14-4 吉野ビル2F',
-    options: ['月8プラン59,400円', 'チケット8,800円/回', '体験当日入会で入会金無料（通常55,000円）'],
-    userProfile: { ageRange: '公式サイトでご確認ください', genderRatio: '男女共用（女性利用多数）', purpose: ['ダイエット', 'ボディメイク'] },
-    basicInfo: { hours: '平日10:00〜22:00／土日9:00〜20:00', closed: '月・木・金', facilities: ['完全個室'] },
+    options: ['無期限チケット 1回8,800円（税込）', 'ペアプラン月4回 2人合計46,200円／月8回 2人合計79,200円（税込）', '入会金55,000円→体験当日の入会で0円', 'お子様連れOK（お子様用のパーソナルスペースあり）'],
+    userProfile: { ageRange: '公式サイトでご確認ください', genderRatio: '男女共用', purpose: ['ダイエット', 'ボディメイク'] },
+    basicInfo: { hours: '平日10:00〜22:00／土日9:00〜20:00', closed: '月・木・金', facilities: ['完全個室', 'ウォーターサーバー', 'レンタルウェア・シューズ'] },
   },
 ]
 
 const faqs = [
-  { question: '栄で女性専用のパーソナルジムはどこですか？', answer: '公式サイトで女性専用（または女性専門）と確認できたのは、UNDEUX SUPERBODY 栄スタジオです（2026年6月調査時点）。' },
-  { question: '栄のパーソナルジムの料金の目安はいくらですか？', answer: '公式サイト掲載の料金では、UNDEUX SUPERBODY 栄スタジオはスタンダードプラン月2回 20,500円〜です（税込）。かたぎり塾 栄店は月4回 30,800円です（税込）。キャンペーン等で変動するため最新は各公式サイトでご確認ください。' },
-  { question: '栄駅から近いジムはどこですか？', answer: '駅徒歩3分以内・直結では、UNDEUX SUPERBODY 栄スタジオ（矢場町駅徒歩3分・栄駅徒歩5分）、かたぎり塾 栄店（名古屋市営地下鉄名城線「矢場町駅」徒歩1分）があります。' },
-  { question: '体験やカウンセリングは無料で受けられますか？', answer: 'UNDEUX SUPERBODY 栄スタジオ、かたぎり塾 栄店は無料の体験またはカウンセリングを実施しています（公式サイト記載・2026年6月時点）。有料体験でも当日入会で無料になるジムがあります。' },
-  { question: '子連れで通えるジムはありますか？', answer: 'かたぎり塾 栄店が子連れ対応（キッズスペース・ベビーサークル・託児補助など）を公式に案内しています。条件は各公式サイトでご確認ください。' },
+  { question: '栄で女性専用のパーソナルジムはどこですか？', answer: '公式サイトで女性専用と確認できたのは、UNDEUX SUPERBODY 栄スタジオです。かたぎり塾 栄店は男女とも利用できる完全個室のジムです（2026年12月24日 各公式サイトで確認）。' },
+  { question: '栄のパーソナルジムの料金の目安はいくらですか？', answer: '公式サイト掲載の料金では、UNDEUX SUPERBODY 栄スタジオは月2回 20,500円・月4回 33,400円・月8回 66,800円です（ALL会員・税込）。平日9〜18時のDAY会員は月4回 29,100円・月8回 58,200円です。かたぎり塾 栄店は月4回 30,800円・月8回 59,400円です（税込）。キャンペーン等で変動するため最新は各公式サイトでご確認ください。' },
+  { question: '栄駅から近いジムはどこですか？', answer: '公式サイトの表記では、UNDEUX SUPERBODY 栄スタジオが栄駅から徒歩5分・矢場町駅から徒歩3分です。かたぎり塾 栄店は名城線の矢場町駅から徒歩1分です。' },
+  { question: '体験やカウンセリングは無料で受けられますか？', answer: '2店とも体験は無料です。UNDEUX SUPERBODY 栄スタジオは体験トレーニング約60分が0円（初めての方に限ります）、カウンセリング約30分も無料です。かたぎり塾 栄店は体験トレーニングが0円で、体験当日に入会すると入会金55,000円が0円になります（2026年12月24日 各公式サイトで確認）。' },
+  { question: '子連れで通えるジムはありますか？', answer: 'かたぎり塾 栄店は、乳幼児を連れての利用ができ、お子様用のパーソナルスペースを用意すると案内しています。条件は公式サイトでご確認ください。' },
+  { question: '早朝や夜に通えるジムはありますか？', answer: '公式サイトの営業時間は、UNDEUX SUPERBODY 栄スタジオが8:00〜22:00（不定休・平日を中心に9:00開店の場合あり）、かたぎり塾 栄店が平日10:00〜22:00・土日9:00〜20:00（月・木・金定休）です。' },
   { question: '初心者でも大丈夫ですか？', answer: 'はい。パーソナルジムはマンツーマン指導が基本のため、運動経験がなくても一人ひとりのレベルに合わせてメニューを組んでもらえます。不安な場合は体験時に運動歴を伝えてご相談ください。' },
 ]
 
@@ -63,7 +66,7 @@ export default function SakaePage() {
       <main data-reveal className="pt-16 bg-white">
         <section className="bg-gradient-to-br from-ivory via-ivory to-sand py-12 md:py-16">
           <div className="max-w-4xl mx-auto px-6 lg:px-8">
-            <p className="text-accent text-xs mb-2">更新日 2026年06月12日</p>
+            <p className="text-accent text-xs mb-2">更新日 2026年12月24日</p>
             <h1 className="text-2xl md:text-3xl lg:text-4xl font-bold text-brand-text mb-4">
               栄の女性向けパーソナルジム<br className="hidden md:block" />おすすめ{gyms.length}選・料金比較
             </h1>
@@ -82,7 +85,7 @@ export default function SakaePage() {
         <section className="py-12 bg-white">
           <div className="max-w-4xl mx-auto px-6 lg:px-8">
             <p className="text-brand-muted leading-relaxed mb-6">本ページはG-PersonalGym編集部が作成しています。</p>
-            <p className="text-brand-muted leading-relaxed mb-6">「栄で女性が通いやすいパーソナルジムを探している」「駅近で通いやすいジムが知りたい」という方のために、栄エリアの女性向けパーソナルジム{gyms.length}選をまとめました。掲載情報はすべて各ジムの公式サイトで確認したものです（2026年6月時点）。</p>
+            <p className="text-brand-muted leading-relaxed mb-6">「栄で女性が通いやすいパーソナルジムを探している」「駅近で通いやすいジムが知りたい」という方のために、栄エリアの女性向けパーソナルジム{gyms.length}選をまとめました。掲載情報はすべて各ジムの公式サイトで確認したものです（2026年12月24日時点）。</p>
             <div className="bg-ivory border-l-4 border-accent p-6 mb-8">
               <h2 className="text-lg font-bold text-brand-text mb-4">こんな人におすすめ</h2>
               <ul className="space-y-2 text-brand-muted">
@@ -130,11 +133,11 @@ export default function SakaePage() {
 
         <section className="py-16 bg-ivory">
           <div className="max-w-4xl mx-auto px-6 lg:px-8">
-            <h2 className="text-2xl md:text-3xl font-bold text-brand-text mb-4 text-center">栄の料金一覧【2026年6月・公式サイト調べ】</h2>
+            <h2 className="text-2xl md:text-3xl font-bold text-brand-text mb-4 text-center">栄の料金一覧【2026年12月・公式サイト調べ】</h2>
             <p className="text-brand-light text-xs text-center mb-8">キャンペーン等により変動します。最新の料金は必ず各公式サイトでご確認ください。</p>
             <ul className="bg-white rounded-xl p-6 md:p-8 border border-line space-y-3">
-              <li className="flex flex-col md:flex-row md:items-baseline md:gap-3 border-b border-line pb-3"><span className="font-bold text-brand-text text-sm">UNDEUX SUPERBODY 栄スタジオ</span><span className="text-brand-muted text-sm">スタンダードプラン月2回 20,500円〜（税込）</span></li>
-              <li className="flex flex-col md:flex-row md:items-baseline md:gap-3 border-b border-line pb-3"><span className="font-bold text-brand-text text-sm">かたぎり塾 栄店</span><span className="text-brand-muted text-sm">月4回 30,800円（税込）</span></li>
+              <li className="flex flex-col md:flex-row md:items-baseline md:gap-3 border-b border-line pb-3"><span className="font-bold text-brand-text text-sm">UNDEUX SUPERBODY 栄スタジオ</span><span className="text-brand-muted text-sm">スタンダードプラン（ALL会員）月2回 20,500円／月4回 33,400円／月8回 66,800円（税込）</span></li>
+              <li className="flex flex-col md:flex-row md:items-baseline md:gap-3 border-b border-line pb-3"><span className="font-bold text-brand-text text-sm">かたぎり塾 栄店</span><span className="text-brand-muted text-sm">月4回 30,800円／月8回 59,400円（税込・1回60分）</span></li>
             </ul>
           </div>
         </section>
@@ -204,7 +207,7 @@ export default function SakaePage() {
         <section className="py-16 bg-white">
           <div className="max-w-4xl mx-auto px-6 lg:px-8">
             <h2 className="text-2xl font-bold text-brand-text mb-6 text-center">まとめ</h2>
-            <p className="text-brand-muted leading-relaxed mb-4">栄エリアの女性向けパーソナルジム{gyms.length}選をご紹介しました。掲載内容はすべて各ジムの公式サイトで確認した情報です（2026年6月時点）。</p>
+            <p className="text-brand-muted leading-relaxed mb-4">栄エリアの女性向けパーソナルジム{gyms.length}選をご紹介しました。掲載内容はすべて各ジムの公式サイトで確認した情報です（2026年12月24日時点）。</p>
             <p className="text-brand-muted leading-relaxed">料金やキャンペーンは変動するため、気になるジムが見つかったら公式サイトで最新情報を確認し、まずは体験・カウンセリングを受けてみてください。</p>
           </div>
         </section>
