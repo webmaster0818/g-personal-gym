@@ -1032,3 +1032,10 @@ goレイヤー（ブランド指名クエリ）の受け皿をゼロから構築
 - 検証: 共有ロック取得後 build EXIT0・precheck 全項目OK（166頁）・表示テキスト差分は sakae・/brands/undeux/・/brands/katagirijuku/ の3頁のみ・計測リンク deploy html 2→2。trust-audit 12/24: 指摘0。
 - 調査のみ（12/25 実行予定）:「2ヶ月（16回）で平均5〜8kgの減量効果」FAQ は11頁＝app/page.tsx:84・app/faq/page.tsx:19・app/areas/ の roppongi:57・fukuoka:71・ginza:71・osaka:70・sapporo:73・ikebukuro:99・nagoya:99・shinjuku:99・yokohama:85。消しても各頁に FAQ が8〜14問残る。
 - 本番: push 09:33 → 30分動かず空コミット 10:04（38d0cf7e1）→ 10:42 反映・?cb= で新値あり・旧記述0・sitemap 12-24。Indexing 429 → sitemap 再送（成功）。
+
+### 2026-12-25 ①朝ルーチン：「2ヶ月で平均5〜8kg」FAQ を11頁から削除（既定案）＋/areas/sangenjaya/ の掲載3店を公式照合（6/12 生成のまま未照合の頁・残40→39）（source a24f720 / deploy e7892c962）
+- FAQ 削除: トップ・/faq/（15→14問。title・description の「15問」も14問に）・エリア9頁（roppongi・fukuoka・ginza・osaka・sapporo・ikebukuro・nagoya・shinjuku・yokohama）。FAQPage の構造化データも同時に減り、各頁8〜14問残る。
+- 公式（12/25 生HTML・script/コメント除外）: UNDEUX /studio/sangenjaya/（ALL 月2/4/8 21,300/34,800/69,600・DAY 月4/8 30,300/60,600・コミット月6 79,200・8〜22時・不定休）、YourFit your-fit.jp（月会費制 フルタイム 月2/4/6/8 18,640/36,190/52,630/65,560・デイタイム 16,390/30,690/43,890/56,760・水曜定休・**2027年1月21日に野沢1-32-11 三軒茶屋ヒルズ201へ移転予定**〔/blog/27.html〕）、ELEMENT 三宿店 /element-top/all/misyuku/（全日通い放題 43,780・平日 38,280・月8回 31,200・ハイブリッド 43,100・体験3,300→当日入会0円・入会金33,000・男性も可）。
+- 🚨変更: ELEMENT「月額39,800円」（2022年のお知らせの値）→43,780円。旧リンク /all/mishuku/ は2022年のお知らせ記事へ301されるため店舗ページ /all/misyuku/ に。UNDEUX の月4/8回は DAY 会員の値だったため ALL と区別。YourFit の「初回体験6,600円・当日入会で全額キャッシュバック」は公式ページの HTML コメント内＝表示されていないため削除。
+- ⚠️ 2027-01-21 以降: YourFit の住所・アクセス・FAQ「駅から近い」を移転後の内容に直す（移転後の徒歩分数は公式に未掲載）。
+- 検証: precheck 全項目OK（166頁）・表示テキスト差分は対象12頁＋/brands/undeux/ のみ・計測リンク deploy html 2→2。
