@@ -14,7 +14,7 @@ import type { Metadata } from 'next'
 export const metadata: Metadata = {
   ...pageUrlMeta('/areas/akihabara/'),
   title: '秋葉原の女性専用パーソナルジムおすすめ2選｜料金比較',
-  description: '秋葉原のおすすめ女性専用パーソナルジム2選を比較しています。Bodies・24/7 Workoutの料金・口コミ・特徴を掲載しています。',
+  description: '秋葉原のおすすめ女性専用パーソナルジム2選を比較しています。24/7 Workout 秋葉原・神田店は月4回33,440円〜（税込）、7:00〜24:00に利用できます。料金と設備は2026年12月26日に公式サイトで確認しました。',
   keywords: '女性専用パーソナルジム,秋葉原,おすすめ,料金,比較,ダイエット,ボディメイク',
 }
 
@@ -23,10 +23,10 @@ const gyms = [
     name: 'Bodies 丸の内店',
     price: '月会費 5,970円〜（税込）',
     trial: '無料体験あり',
-    features: ['女性専用', 'サーキットトレーニング', 'ゲルマニウム温浴', '駅近', 'リーズナブル'],
-    description: 'ABCクッキングスタジオが手がける女性専用フィットネスです。1回30分のサーキットトレーニングで効率的に運動できます。ゲルマニウム温浴も利用可能です。秋葉原エリアからもアクセスしやすい立地です。',
-    access: 'JR「秋葉原駅」徒歩8分 / 東京メトロ「末広町駅」徒歩5分',
-    address: '東京都千代田区神田（秋葉原エリア）',
+    features: ['女性専用', 'サーキットトレーニング', 'ゲルマニウム温浴', '月額制'],
+    description: '女性専用のフィットネスです。1回30分のサーキットトレーニングで効率的に運動できます。2026年12月26日の時点で、公式のスタジオ一覧に丸の内・秋葉原の店舗は掲載されていません。ご利用の前に公式サイトで店舗をご確認ください。',
+    access: '確認できません（公式のスタジオ一覧に丸の内・秋葉原の店舗の掲載なし・2026年12月26日確認）',
+    address: '確認できません（公式のスタジオ一覧に掲載なし・2026年12月26日確認）',
     popularPlan: { name: 'レギュラー会員', description: 'サーキットトレーニング＋ゲルマニウム温浴が使い放題です。', price: '月会費 5,970円〜（税込）' },
     options: ['ゲルマニウム温浴', 'サーキットトレーニング', 'ランニング', 'ヨガプログラム'],
     userProfile: { ageRange: '20代〜50代', genderRatio: '女性100%', purpose: ['健康維持', '運動習慣', 'リラックス', 'ダイエット'] },
@@ -35,24 +35,24 @@ const gyms = [
   {
     name: '24/7 Workout 秋葉原・神田店',
     officialUrl: 'https://247-sports.jp/workout/gym/kantou/tokyo/akihabarakanda.html',
-    price: '2ヶ月16回 257,400円〜（税込）',
+    price: '固定プラン 月4回 33,440円／月8回 65,120円、フリープラン 月4回 36,784円／月8回 71,632円（税込）',
     trial: '無料カウンセリング',
-    features: ['女性専用プランあり', '完全個室', '深夜営業', '3食食べるダイエット', '全額返金保証'],
-    description: '「3食食べて痩せる」がコンセプトです。深夜24時まで営業で秋葉原エリアのビジネスパーソンに人気です。全額返金保証付きで安心です。',
-    access: 'JR「秋葉原駅」徒歩6分 / JR「神田駅」徒歩3分',
+    features: ['完全個室', 'マンツーマン', '入会金不要', '7:00〜24:00', '手ぶらで通える'],
+    description: '完全個室でマンツーマンの指導を受けられるパーソナルジムです。1回50分で、曜日と時間を決めて通う固定プランと、日時を選べるフリープランがあります。食事は1日3食をとる方針です。公式の店舗ページに、女性専用であるという記載はありません。',
+    access: '岩本町駅 徒歩3分',
     address: '東京都千代田区神田東紺屋町30 サンハイツ神田・北村ビル3F',
-    popularPlan: { name: '2ヶ月コース', description: '3食食べながら理想の体型を目指します。マンツーマン指導16回です。', price: '2ヶ月16回 257,400円〜（税込）' },
-    options: ['全額返金保証', 'ウェアレンタル無料', '深夜24時まで営業', '食事指導付き'],
-    userProfile: { ageRange: '20代〜40代が中心', genderRatio: '女性100%', purpose: ['ダイエット', 'ボディメイク', '体力向上', '健康維持'] },
-    basicInfo: { hours: '7:00〜24:00', closed: '公式サイトでご確認ください', facilities: ['完全個室', 'シャワー', 'ロッカー'] },
+    popularPlan: { name: '固定プラン', description: '曜日と時間を決めて通う月額制のプランです。月4回・8回・12回・16回から選べます。', price: '月4回33,440円／月8回65,120円／月12回95,040円／月16回123,200円（税込）' },
+    options: ['フリープラン 月4回36,784円／月8回71,632円／月12回104,544円／月16回135,520円（税込）', '一括プラン 1回10,450円〜（税込）', '全額返金制度（初回トレーニングから30日以内の申請など、3つの条件をすべて満たす場合）'],
+    userProfile: { ageRange: '公式サイトでご確認ください', genderRatio: '公式サイトに女性専用の記載なし', purpose: ['ダイエット', 'ボディメイク'] },
+    basicInfo: { hours: '7:00〜24:00（トレーナーの勤務時間によって変動する場合あり）', closed: '公式サイトでご確認ください', facilities: ['完全個室', 'シャワールーム', 'レンタルウェア・シューズ・タオル'] },
   },
 ]
 
 const faqs = [
-  { question: '秋葉原で女性専用のパーソナルジムはありますか？', answer: 'はい、当サイトでは秋葉原エリアの女性専用ジムとしてBodiesを掲載しています。24/7 Workoutも女性専用プランを用意しています。' },
-  { question: '秋葉原のパーソナルジムの料金相場はいくらですか？', answer: '当サイト掲載の料金は、Bodiesが月会費5,970円〜、24/7 Workoutが2ヶ月16回 257,400円〜です（いずれも税込）。最新の料金は各公式サイトでご確認ください。' },
-  { question: '秋葉原で深夜まで営業しているジムはどこですか？', answer: '24/7 Workout秋葉原・神田店は深夜24時まで営業しています。' },
-  { question: '秋葉原で初心者でも通えるジムはどこですか？', answer: 'Bodiesは1回30分のサーキットトレーニングで、初心者の方に向いています。どのジムもマンツーマン指導なので初心者歓迎です。' },
+  { question: '秋葉原で女性専用のパーソナルジムはありますか？', answer: '当サイトでは、秋葉原エリアで女性専用のパーソナルジムを確認できていません。24/7 Workout 秋葉原・神田店は完全個室のマンツーマンですが、公式の店舗ページに女性専用の記載はありません。女性専用フィットネスのBodiesは、公式のスタジオ一覧に丸の内・秋葉原の店舗の掲載がありません（2026年12月26日確認）。' },
+  { question: '秋葉原のパーソナルジムの料金はいくらですか？', answer: '24/7 Workout 秋葉原・神田店は、固定プランが月4回33,440円・月8回65,120円、フリープランが月4回36,784円・月8回71,632円です（いずれも税込・1回50分・入会金不要・2026年12月26日に公式サイトで確認）。' },
+  { question: '秋葉原で夜遅くまで営業しているジムはどこですか？', answer: '24/7 Workout 秋葉原・神田店の対応時間は7:00〜24:00です。トレーナーの勤務時間によって変動する場合があります。' },
+  { question: '手ぶらで通えますか？', answer: '24/7 Workoutでは、ウェア・靴下・シューズ・タオルなどを借りられます。シャワールームもあります（2026年12月26日に公式サイトで確認）。' },
 ]
 
 export default function AkihabaraPage() {
@@ -63,7 +63,7 @@ export default function AkihabaraPage() {
       <main data-reveal className="pt-16 bg-white">
         <section className="bg-gradient-to-br from-ivory via-ivory to-sand py-12 md:py-16">
           <div className="max-w-4xl mx-auto px-6 lg:px-8">
-            <p className="text-accent text-xs mb-2">更新日 2026年04月29日</p>
+            <p className="text-accent text-xs mb-2">更新日 2026年12月26日</p>
             <h1 className="text-2xl md:text-3xl lg:text-4xl font-bold text-brand-text mb-4">
               秋葉原の女性専用パーソナルジム<br className="hidden md:block" />おすすめ{gyms.length}選・料金比較
             </h1>
@@ -112,7 +112,7 @@ export default function AkihabaraPage() {
           <div className="max-w-4xl mx-auto px-6 lg:px-8">
             <h2 className="text-2xl font-bold text-brand-text mb-6 text-center">まとめ</h2>
             <p className="text-brand-muted leading-relaxed mb-4">秋葉原エリアの女性向けパーソナルジム{gyms.length}選をご紹介しました。</p>
-            <p className="text-brand-muted leading-relaxed mb-4">手軽に始めるならBodies、本格的にダイエットするなら24/7 Workoutがおすすめです。</p>
+            <p className="text-brand-muted leading-relaxed mb-4">24/7 Workout 秋葉原・神田店は、月4回33,440円（税込）からの月額制で、7:00〜24:00に利用できます。Bodiesは、公式のスタジオ一覧に丸の内・秋葉原の店舗の掲載がないため、ご利用の前に公式サイトをご確認ください。</p>
             <p className="text-brand-muted leading-relaxed">まずは気になるジムの体験レッスンをご利用ください。</p>
           </div>
         </section>
