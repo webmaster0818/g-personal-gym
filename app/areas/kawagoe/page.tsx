@@ -14,7 +14,7 @@ import type { Metadata } from 'next'
 export const metadata: Metadata = {
   ...pageUrlMeta('/areas/kawagoe/'),
   title: '川越の女性向けパーソナルジムおすすめ2選｜料金比較',
-  description: '川越のおすすめ女性向けパーソナルジム2選を比較しています。Rprecious・luanaなど、料金・体験・特徴を各公式サイトで確認のうえ掲載しています。',
+  description: '川越の女性専用パーソナルジム2選を比較しています。Rprecious 川越クレアモール店・luana fitness の料金・体験・住所・営業時間を2026年12月27日に各公式サイトで確認して掲載しています。',
   keywords: '女性専用パーソナルジム,川越,埼玉,おすすめ,料金,比較,ダイエット,ボディメイク',
 }
 
@@ -22,36 +22,41 @@ const gyms = [
   {
     name: 'Rprecious（リプレシャス）川越クレアモール店',
     officialUrl: 'https://rprecious.com/kawagoe/',
-    price: 'ダイエットコース16回 174,240円（税込・50分/回、入会金別途）',
-    trial: '無料カウンセリング60分／体験付き5,000円（当日入会で無料）',
-    features: ['女性専用', '完全個室', '毎日LINE食事管理', '子連れOK'],
-    description: '女性専用・完全個室のパーソナルジムです。専属トレーナー制で毎日のLINE食事管理付き、卒業後3ヶ月のリバウンドサポートがあります。子連れOKです。',
+    price: 'ダイエットコース 16回（2か月）174,240円／ボディメイクコース 24回（3か月）251,240円（1回50分）',
+    trial: '無料カウンセリング60分／体験トレーニング付き 5,000円（約2時間・当日入会で無料）',
+    features: ['女性専用', '完全個室', '専属トレーナー制', '毎日LINE食事管理', '子連れOK'],
+    description: '女性専用・完全個室のパーソナルジムです。トレーナーは専属制で、毎日の食事はLINEで報告します。16回・24回のコースには、卒業後3か月間のリバウンドサポート（月1回のトレーニングを2か月間、メールサポートを1か月間）が無料で付きます。お子様と一緒に来店できます。体験付きの料金は、公式ページの料金欄では5,000円、申込フォームでは5,500円と表記が分かれているため、申込時にご確認ください。',
     access: '本川越駅 徒歩3分／川越駅 徒歩8分',
-    options: ['クイック8回87,120円', 'ボディメイク24回251,240円', 'キャンペーン割引あり'],
-    userProfile: { ageRange: '公式サイトでご確認ください', genderRatio: '女性100%（女性専用）', purpose: ['ダイエット', 'ボディメイク', '産後ダイエット'] },
-    basicInfo: { hours: '公式サイトでご確認ください', closed: '公式サイトでご確認ください', facilities: ['完全個室'] },
+    address: '埼玉県川越市新富町2-2-5 マルフジビル3F',
+    popularPlan: { name: 'ダイエットコース', description: '1回50分・全16回（2か月）のパーソナルトレーニングと食事指導のコースです。', price: '16回 174,240円（公式ページに税込・税抜の記載なし）' },
+    options: ['クイックコース 8回（1か月）87,120円＋入会金22,000円', '入会キャンペーン 入会金39,800円→0円（期限の記載なし）', 'ウェア・タオルレンタル 1回500円／月3,000円', '支払いは銀行振込・クレジットカード（VISA・Master、分割可）・ローン分割'],
+    userProfile: { ageRange: '公式サイトでご確認ください', genderRatio: '女性100%（女性専用）', purpose: ['ダイエット', 'ボディメイク'] },
+    basicInfo: { hours: '9:00〜23:00', closed: '公式サイトでご確認ください', facilities: ['完全個室', 'ウェア・タオルレンタル（有料）'] },
   },
   {
     name: 'luana fitness（ルアナフィットネス）',
     officialUrl: 'https://luana-fitness.com/',
-    price: '2ヶ月16回 191,400円（税込・入会金33,000円）',
-    trial: '無料体験トレーニングあり（体験当日入会で入会金免除）',
-    features: ['女性専用', 'スタッフ全員女性', 'LINE食事管理', '分割手数料無料'],
-    description: '女性専用でスタッフも女性のみのパーソナルジムです。LINE食事管理付きで、タオル無料・分割手数料無料（2〜12回）です。学生・60歳以上向けコースもあります。',
-    access: '本川越駅 徒歩5分／川越市駅 徒歩10分',
-    options: ['1回券11,000円', '3ヶ月24回251,900円', '学生・60歳以上コースあり'],
+    price: '2ヶ月コース16回 191,400円／3ヶ月コース24回 251,900円（税込・1回50分・入会金33,000円）',
+    trial: '無料体験トレーニング（新規限定・当日入会で入会金33,000円が無料）',
+    features: ['女性専用', '女性トレーナーのみ', 'LINE食事管理', '回数券あり'],
+    description: 'トレーナーも女性のみのパーソナルジムです。2ヶ月以上のコースには、LINEでの食事管理とタオルの無料貸し出しが付きます（回数券は食事指導の対象外）。住所は公式の店舗ページの記載です。2023年3月のお知らせでは「川越駅東口から徒歩4分の場所に移転」と案内しており、店舗ページと食い違うため、来店前に場所をご確認ください。',
+    access: '本川越駅 徒歩5分／川越市駅 徒歩10分／川越駅 徒歩15分',
+    address: '埼玉県川越市新富町1-9-3 リジエールエフビル3F 2号室（公式の店舗ページの記載）',
+    popularPlan: { name: '2ヶ月コース', description: '1回50分・全16回のコースです。LINEでの食事管理とタオルの無料貸し出しが付きます。', price: '16回 191,400円（税込）' },
+    options: ['回数券 1回11,000円・4回43,120円・8回84,000円（税込）', '4ヶ月コース32回 313,500円・6ヶ月コース48回 431,200円（税込）', '学生コース6回 39,800円・60歳以上コース16回 170,720円（税込）', '分割払い可（手数料は公式サイト内で「2〜12回は無料」と「分割回数に応じて利息が発生」の両方の記載あり）', '問い合わせフォームの体験の選択肢は「無料カウンセリング＋体験トレーニング（6,600円）」の表記'],
     userProfile: { ageRange: '公式サイトでご確認ください', genderRatio: '女性100%（女性専用）', purpose: ['ダイエット', 'ボディメイク'] },
-    basicInfo: { hours: '公式サイトでご確認ください', closed: '公式サイトでご確認ください', facilities: ['公式サイトでご確認ください'] },
+    basicInfo: { hours: '9:00〜23:00', closed: '公式サイトでご確認ください', facilities: ['タオル無料貸し出し（コース利用時）'] },
   },
 ]
 
 const faqs = [
-  { question: '川越で女性専用のパーソナルジムはどこですか？', answer: '公式サイトで女性専用（または女性専門）と確認できたのは、Rprecious（リプレシャス）川越クレアモール店、luana fitness（ルアナフィットネス）です（2026年6月調査時点）。' },
-  { question: '川越のパーソナルジムの料金の目安はいくらですか？', answer: '公式サイト掲載の料金では、Rprecious（リプレシャス）川越クレアモール店はダイエットコース16回 174,240円です（税込・50分/回、入会金別途）。luana fitness（ルアナフィットネス）は2ヶ月16回 191,400円です（税込・入会金33,000円）。キャンペーン等で変動するため最新は各公式サイトでご確認ください。' },
-  { question: '川越駅から近いジムはどこですか？', answer: '駅徒歩3分以内・直結では、Rprecious（リプレシャス）川越クレアモール店（本川越駅 徒歩3分）があります。' },
-  { question: '体験やカウンセリングは無料で受けられますか？', answer: 'Rprecious（リプレシャス）川越クレアモール店、luana fitness（ルアナフィットネス）は無料の体験またはカウンセリングを実施しています（公式サイト記載・2026年6月時点）。有料体験でも当日入会で無料になるジムがあります。' },
-  { question: '子連れで通えるジムはありますか？', answer: 'Rprecious（リプレシャス）川越クレアモール店が子連れ対応（キッズスペース・ベビーサークル・託児補助など）を公式に案内しています。条件は各公式サイトでご確認ください。' },
-  { question: '初心者でも大丈夫ですか？', answer: 'はい。パーソナルジムはマンツーマン指導が基本のため、運動経験がなくても一人ひとりのレベルに合わせてメニューを組んでもらえます。不安な場合は体験時に運動歴を伝えてご相談ください。' },
+  { question: '川越で女性専用のパーソナルジムはどこですか？', answer: '公式サイトで女性専用と確認できたのは、Rprecious（リプレシャス）川越クレアモール店、luana fitness（ルアナフィットネス）の2店です（2026年12月27日確認）。luana fitness はトレーナーも女性のみです。' },
+  { question: '川越のパーソナルジムの料金の目安はいくらですか？', answer: '1回50分・16回（2か月）のコースは、Rprecious 川越クレアモール店が174,240円、luana fitness が191,400円（税込）です。24回（3か月）は、Rprecious が251,240円、luana fitness が251,900円（税込）です。入会金は、Rprecious がキャンペーンで39,800円から0円（8回のクイックコースは22,000円）、luana fitness が33,000円（体験当日の入会で無料）です。Rprecious の公式ページには税込・税抜の記載がありません（2026年12月27日 各公式サイトで確認）。' },
+  { question: '川越駅や本川越駅から近いジムはどこですか？', answer: 'Rprecious 川越クレアモール店は、本川越駅から徒歩3分、川越駅から徒歩8分です。luana fitness は、公式の店舗ページでは本川越駅から徒歩5分・川越駅から徒歩15分ですが、2023年3月のお知らせでは川越駅東口から徒歩4分の場所への移転を案内しています。来店前に公式サイトの問い合わせ先でご確認ください。' },
+  { question: '体験やカウンセリングは無料で受けられますか？', answer: 'Rprecious 川越クレアモール店は、カウンセリング（約60分）が無料で、体験トレーニング付き（約2時間）は5,000円、当日入会で無料です。申込フォームでは5,500円と表記しています。luana fitness は、トップページで新規の方に限り無料体験トレーニングを案内していますが、問い合わせフォームには「体験トレーニング（6,600円）」の選択肢があるため、申込時に料金をご確認ください（2026年12月27日 各公式サイトで確認）。' },
+  { question: '子連れで通えるジムはありますか？', answer: 'Rprecious 川越クレアモール店は、お子様と一緒に来店でき、トレーニング中もお子様が目に届く範囲にいられると案内しています。luana fitness の公式サイトには、子連れでの来店についての記載がありません（2026年12月27日確認）。' },
+  { question: '営業時間は何時までですか？', answer: 'Rprecious 川越クレアモール店、luana fitness とも、公式サイトの営業時間は9:00〜23:00です。定休日の記載はありません（2026年12月27日確認）。' },
+  { question: '初心者でも大丈夫ですか？', answer: 'はい。Rprecious は、入会者の7割がほとんど運動経験のない方だと案内しています。luana fitness も、一人ひとりに合わせたトレーニングを提供すると案内しています。不安な場合は、体験時に運動歴を伝えてご相談ください。' },
 ]
 
 export default function KawagoePage() {
@@ -62,7 +67,7 @@ export default function KawagoePage() {
       <main data-reveal className="pt-16 bg-white">
         <section className="bg-gradient-to-br from-ivory via-ivory to-sand py-12 md:py-16">
           <div className="max-w-4xl mx-auto px-6 lg:px-8">
-            <p className="text-accent text-xs mb-2">更新日 2026年06月12日</p>
+            <p className="text-accent text-xs mb-2">更新日 2026年12月27日</p>
             <h1 className="text-2xl md:text-3xl lg:text-4xl font-bold text-brand-text mb-4">
               川越の女性向けパーソナルジム<br className="hidden md:block" />おすすめ{gyms.length}選・料金比較
             </h1>
@@ -81,7 +86,7 @@ export default function KawagoePage() {
         <section className="py-12 bg-white">
           <div className="max-w-4xl mx-auto px-6 lg:px-8">
             <p className="text-brand-muted leading-relaxed mb-6">本ページはG-PersonalGym編集部が作成しています。</p>
-            <p className="text-brand-muted leading-relaxed mb-6">「川越で女性が通いやすいパーソナルジムを探している」「駅近で通いやすいジムが知りたい」という方のために、川越エリアの女性向けパーソナルジム{gyms.length}選をまとめました。掲載情報はすべて各ジムの公式サイトで確認したものです（2026年6月時点）。</p>
+            <p className="text-brand-muted leading-relaxed mb-6">「川越で女性が通いやすいパーソナルジムを探している」「駅近で通いやすいジムが知りたい」という方のために、川越エリアの女性向けパーソナルジム{gyms.length}選をまとめました。掲載情報はすべて各ジムの公式サイトで確認したものです（2026年12月27日時点）。</p>
             <div className="bg-ivory border-l-4 border-accent p-6 mb-8">
               <h2 className="text-lg font-bold text-brand-text mb-4">こんな人におすすめ</h2>
               <ul className="space-y-2 text-brand-muted">
@@ -116,7 +121,7 @@ export default function KawagoePage() {
                 <ul className="space-y-2 text-sm"><li className="text-brand-muted">・Rprecious（リプレシャス）川越クレアモール店</li><li className="text-brand-muted">・luana fitness（ルアナフィットネス）</li></ul>
               </div>
               <div className="border border-line rounded-xl p-6 hover:shadow-lg transition">
-                <h3 className="text-xl font-bold text-brand-text mb-4">月額制で始めやすい</h3>
+                <h3 className="text-xl font-bold text-brand-text mb-4">回数券で始めやすい</h3>
                 <ul className="space-y-2 text-sm"><li className="text-brand-muted">・luana fitness（ルアナフィットネス）</li></ul>
               </div>
               <div className="border border-line rounded-xl p-6 hover:shadow-lg transition">
@@ -129,11 +134,11 @@ export default function KawagoePage() {
 
         <section className="py-16 bg-ivory">
           <div className="max-w-4xl mx-auto px-6 lg:px-8">
-            <h2 className="text-2xl md:text-3xl font-bold text-brand-text mb-4 text-center">川越の料金一覧【2026年6月・公式サイト調べ】</h2>
+            <h2 className="text-2xl md:text-3xl font-bold text-brand-text mb-4 text-center">川越の料金一覧【2026年12月・公式サイト調べ】</h2>
             <p className="text-brand-light text-xs text-center mb-8">キャンペーン等により変動します。最新の料金は必ず各公式サイトでご確認ください。</p>
             <ul className="bg-white rounded-xl p-6 md:p-8 border border-line space-y-3">
-              <li className="flex flex-col md:flex-row md:items-baseline md:gap-3 border-b border-line pb-3"><span className="font-bold text-brand-text text-sm">Rprecious（リプレシャス）川越クレアモール店</span><span className="text-brand-muted text-sm">ダイエットコース16回 174,240円（税込・50分/回、入会金別途）</span></li>
-              <li className="flex flex-col md:flex-row md:items-baseline md:gap-3 border-b border-line pb-3"><span className="font-bold text-brand-text text-sm">luana fitness（ルアナフィットネス）</span><span className="text-brand-muted text-sm">2ヶ月16回 191,400円（税込・入会金33,000円）</span></li>
+              <li className="flex flex-col md:flex-row md:items-baseline md:gap-3 border-b border-line pb-3"><span className="font-bold text-brand-text text-sm">Rprecious（リプレシャス）川越クレアモール店</span><span className="text-brand-muted text-sm">ダイエットコース 16回（2か月）174,240円／ボディメイクコース 24回（3か月）251,240円（1回50分）</span></li>
+              <li className="flex flex-col md:flex-row md:items-baseline md:gap-3 border-b border-line pb-3"><span className="font-bold text-brand-text text-sm">luana fitness（ルアナフィットネス）</span><span className="text-brand-muted text-sm">2ヶ月コース16回 191,400円／3ヶ月コース24回 251,900円（税込・1回50分・入会金33,000円）</span></li>
             </ul>
           </div>
         </section>
@@ -203,7 +208,7 @@ export default function KawagoePage() {
         <section className="py-16 bg-white">
           <div className="max-w-4xl mx-auto px-6 lg:px-8">
             <h2 className="text-2xl font-bold text-brand-text mb-6 text-center">まとめ</h2>
-            <p className="text-brand-muted leading-relaxed mb-4">川越エリアの女性向けパーソナルジム{gyms.length}選をご紹介しました。掲載内容はすべて各ジムの公式サイトで確認した情報です（2026年6月時点）。</p>
+            <p className="text-brand-muted leading-relaxed mb-4">川越エリアの女性向けパーソナルジム{gyms.length}選をご紹介しました。掲載内容はすべて各ジムの公式サイトで確認した情報です（2026年12月27日時点）。</p>
             <p className="text-brand-muted leading-relaxed">料金やキャンペーンは変動するため、気になるジムが見つかったら公式サイトで最新情報を確認し、まずは体験・カウンセリングを受けてみてください。</p>
           </div>
         </section>
