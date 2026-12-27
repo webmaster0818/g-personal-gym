@@ -1047,3 +1047,11 @@ goレイヤー（ブランド指名クエリ）の受け皿をゼロから構築
 - ⚠️ 1/1 以降に期限切れになる頁: hachioji（BAILES）・ogikubo（Apple GYM）＋data/areaQuickPrices.ts の2行、takasaki・akabane（リボーン 入会金0円・10%OFF）、esaka（BOOTY FITNESS 江坂店 12月末まで 体験料・入会金0円、美ボディ16回 99,000円）。
 - 検証: precheck 全項目OK（166頁）・表示テキスト差分は akihabara の1頁のみ・計測リンク deploy html 2→2。
 - 本番: push 09:31 → 30分動かず空コミット 10:00（7261df5ee）→ 10:21 反映・?cb= で新値17・旧値0・sitemap 12-26。
+
+### 2026-12-27 ①朝ルーチン：/areas/kawagoe/ の掲載2店を公式照合（6/12 生成のまま未照合の頁・残39→38）（source 9626404 / deploy 1a20ae1da・本番 09:26 までに反映）
+- 選定: 6/12 更新の頁のうち sitemap lastmod が最古（7/9）の6頁（kawagoe・kawaguchi・matsudo・mito・takadanobaba・toyonaka）の先頭。次は kawaguchi。
+- 公式（12/27 生HTML・コメント除外）: Rprecious /kawagoe/（8回87,120＋入会金22,000・16回174,240・24回251,240・入会金はキャンペーン画像で39,800→0円・9〜23時・新富町2-2-5 マルフジビル3F・税区分の記載なし）、luana fitness トップ・/price/・/studio/・/contact/（回数券 11,000/43,120/84,000・16/24/32/48回 191,400/251,900/313,500/431,200・学生39,800・60歳以上170,720・入会金33,000・税込・9〜23時）。
+- 🚨変更: Rprecious の「（税込）」（公式に記載なし）・子連れ FAQ の「キッズスペース・ベビーサークル・託児補助など」（公式は「お子様連れOK」のみ）・luana の「月額制で始めやすい」（公式はコース制と回数券）・「分割手数料無料」（公式内で利息発生の記載もある）を訂正。FAQ 6→7問・description・更新日（title 不変）。gen-areas-batch4 を frozen・カード値一致。
+- ⚠️公式サイト内の食い違い（頁に両方を明記）: Rprecious の体験 5,000円／申込フォーム 5,500円。luana の体験 無料／フォーム 6,600円。luana の所在地は店舗ページ＝新富町1-9-3・本川越駅5分、2023/3/3 のお知らせ＝川越駅東口から徒歩4分へ移転。
+- 検証: 共有ロック取得後 build EXIT0・precheck 全項目OK（166頁）・表示テキスト差分は kawagoe の1頁のみ・計測リンク deploy html 2→2・Indexing 200。
+- ⚠️ gen スクリプトを import すると追跡中の scripts/__pycache__ が書き換わる → `git checkout --` で戻す。
