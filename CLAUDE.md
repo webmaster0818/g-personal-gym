@@ -1055,3 +1055,11 @@ goレイヤー（ブランド指名クエリ）の受け皿をゼロから構築
 - ⚠️公式サイト内の食い違い（頁に両方を明記）: Rprecious の体験 5,000円／申込フォーム 5,500円。luana の体験 無料／フォーム 6,600円。luana の所在地は店舗ページ＝新富町1-9-3・本川越駅5分、2023/3/3 のお知らせ＝川越駅東口から徒歩4分へ移転。
 - 検証: 共有ロック取得後 build EXIT0・precheck 全項目OK（166頁）・表示テキスト差分は kawagoe の1頁のみ・計測リンク deploy html 2→2・Indexing 200。
 - ⚠️ gen スクリプトを import すると追跡中の scripts/__pycache__ が書き換わる → `git checkout --` で戻す。
+
+### 2026-12-28 ①朝ルーチン：/areas/kawaguchi/ の掲載2店を公式照合（6/12 生成のまま未照合の頁・残38→37）（source d32ebe2 / deploy 9fae09dc4）
+- 公式（12/28 生HTML・コメント除外）: リボーンマイセルフ 川口店 /store/kawaguchi/（月額30分・2/4/6/8回 10,450/19,800/28,050/35,200円・デイタイム 8,360〜28,160円・入会金22,000→0円・平日10〜22時/土祝9〜20時・日曜休・体験約90分・シャワーなし）、Brillio 川口店 brillio-gym.com/kawaguchi・/kawaguchi/gym・/plan・/question（50分・月2/4/6/8回 19,800/37,400/52,800/66,000円・入会金33,000→0円・体験5,500→0円・10〜22時・土曜休）。税込。
+- 🚨Brillio の公式ドメインは **brillio-gym.com**（旧 brillio-personal.com は転送）。所沢の頁は旧ドメインのまま（未変更）。
+- 🚨変更: Brillio の「同ビル2階に託児所」「託児補助」（公式はキッズスペースのみ）、リボーンの「食事詳細指導オプション5,000円/回」（公式に記載なし）を外した。リボーンは公式FAQで**子連れ入店不可**と明記。FAQ 5→7問・description・更新日（title 不変）。gen-areas-batch2 を frozen・brandStores.json の1件も同じ値に。
+- ⚠️ GymCard は `options` を書かないと「シャワー完備」等の既定値が出る → 必ず明示する。
+- 次は matsudo・mito・takadanobaba・toyonaka。
+- 検証: 共有ロック取得後 build EXIT0・precheck 全項目OK（166頁）・表示テキスト差分は kawaguchi の1頁のみ・計測リンク 1→1。
