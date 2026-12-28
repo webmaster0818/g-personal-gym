@@ -14,7 +14,7 @@ import type { Metadata } from 'next'
 export const metadata: Metadata = {
   ...pageUrlMeta('/areas/kawaguchi/'),
   title: '川口の女性向けパーソナルジムおすすめ2選｜料金比較',
-  description: '川口のおすすめ女性向けパーソナルジム2選を比較しています。リボーンマイセルフ・Brillioなど、料金・体験・特徴を各公式サイトで確認のうえ掲載しています。',
+  description: '川口の女性専用パーソナルジム2選を比較しています。リボーンマイセルフ 川口店・Brillio 川口店の月額料金・体験・住所・営業時間・子連れの可否を2026年12月28日に各公式サイトで確認して掲載しています。',
   keywords: '女性専用パーソナルジム,川口,埼玉,おすすめ,料金,比較,ダイエット,ボディメイク',
 }
 
@@ -22,35 +22,40 @@ const gyms = [
   {
     name: 'リボーンマイセルフ 川口店',
     officialUrl: 'https://www.shapes-international.co.jp/store/kawaguchi/',
-    price: '月2回 10,450円〜／月8回 35,200円〜（入会金22,000円）',
-    trial: 'カウンセリング・体験トレーニングとも0円',
-    features: ['女性専用', 'トレーナー全員女性', '食事指導込み'],
-    description: 'トレーナーも利用者も全員女性の女性専用ジムです。食事指導込みで（詳細指導はオプション）、更衣室は個別です。',
+    price: '月2回 10,450円／月4回 19,800円／月8回 35,200円（税込・1回30分・入会金22,000円）',
+    trial: '無料カウンセリング・体験トレーニング 0円（約90分）',
+    features: ['女性専用', 'トレーナー全員女性', '専属トレーナー制', 'ウェア・タオル無料'],
+    description: 'トレーナーも利用者も女性のみのパーソナルジムです。入会から同じトレーナーが担当し、ウェアとタオルは無料で借りられます。シャワーはなく、更衣室は1人ずつ分かれています。公式サイトのよくある質問では、お子様の入店は断っていると案内しています。同じ店舗に女性専用マシンピラティス「Hain pilates」が併設されています。',
     access: 'JR川口駅東口 徒歩4分',
-    address: '川口市栄町3-9-18 THE KINDAI 17 KAWAGUCHI 4階4A',
-    options: ['食事詳細指導オプション5,000円/回', '入会金無料キャンペーンの時期あり'],
+    address: '埼玉県川口市栄町3-9-18 THE KINDAI 17 KAWAGUCHI 4階4A',
+    popularPlan: { name: '月額プラン', description: '1回30分の月額制パーソナルトレーニングです。', price: '月4回 19,800円（税込）' },
+    options: ['月6回 28,050円（税込）', 'デイタイム（平日12:00〜16:00）月2回 8,360円・月4回 15,840円・月6回 22,440円・月8回 28,160円（税込）', '初回限定キャンペーン 入会金22,000円→0円（期限の記載なし）', '解約は希望月の10日までに店舗で手続き'],
     userProfile: { ageRange: '公式サイトでご確認ください', genderRatio: '女性100%（女性専用）', purpose: ['ダイエット', 'ボディメイク'] },
-    basicInfo: { hours: '公式サイトでご確認ください', closed: '公式サイトでご確認ください', facilities: ['公式サイトでご確認ください'] },
+    basicInfo: { hours: '平日 10:00〜22:00／土・祝 9:00〜20:00', closed: '日曜日', facilities: ['個別の更衣室', 'ドライヤー・ヘアアイロン', '基礎化粧品', 'ウォーターサーバー'] },
   },
   {
     name: 'Brillio（ブリリオ）川口店',
-    officialUrl: 'https://brillio-personal.com/',
-    price: '月2回 19,800円〜月8回 66,000円（1回あたり8,250〜9,900円）',
-    trial: '無料体験（カウンセリング×トレーニング約50分）',
-    features: ['女性専用', '完全個室', '食事サポート', '託児所が同ビル内'],
-    description: '女性専用・完全個室のマンツーマンジムです。「食べて痩せる」方針の食事サポート付きで、同ビル2階に託児所があり、ウェア等の無料レンタルも揃います。',
+    officialUrl: 'https://brillio-gym.com/kawaguchi',
+    price: '月2回 19,800円／月4回 37,400円／月8回 66,000円（税込・1回50分）',
+    trial: '無料体験（カウンセリングとトレーニングで約50分・通常5,500円）',
+    features: ['女性専用', '完全個室', '食事サポート', 'キッズスペースあり'],
+    description: '女性専用・完全個室のマンツーマンジムです。極端な食事制限をせず、LINEで食事の相談ができます。店内にキッズスペースがあり、お子様と一緒に来店できます。ウェア・シューズ・タオルは無料で借りられます。公式サイトでは、入会金（通常33,000円）と体験（通常5,500円）を無料とするキャンペーンを期限の記載なしで案内しています。',
     access: 'JR川口駅東口 徒歩7分',
-    address: '川口市幸町2-15-2 金杉ビル201',
+    address: '埼玉県川口市幸町2-15-2 金杉ビル201',
+    popularPlan: { name: '月額コース', description: '1回50分・マンツーマンの月額コースです。回数はいつでも変更でき、余った回数は翌月に繰り越せます。', price: '月4回 37,400円（税込・1回9,350円）' },
+    options: ['月6回コース 52,800円（税込・1回8,800円）', 'ウェア・シューズ・ソックス・タオル・水 無料', 'LINEでの食事相談', '支払いはクレジットカード・現金・口座振替'],
     userProfile: { ageRange: '公式サイトでご確認ください', genderRatio: '女性100%（女性専用）', purpose: ['ダイエット', 'ボディメイク', '産後ダイエット'] },
-    basicInfo: { hours: '公式サイトでご確認ください', closed: '公式サイトでご確認ください', facilities: ['完全個室'] },
+    basicInfo: { hours: '10:00〜22:00', closed: '土曜日', facilities: ['完全個室', 'キッズスペース', 'バウンサー・クッションマット'] },
   },
 ]
 
 const faqs = [
-  { question: '川口で女性専用のパーソナルジムはどこですか？', answer: '公式サイトで女性専用（または女性専門）と確認できたのは、リボーンマイセルフ 川口店、Brillio（ブリリオ）川口店です（2026年6月調査時点）。' },
-  { question: '川口のパーソナルジムの料金の目安はいくらですか？', answer: '公式サイト掲載の料金では、リボーンマイセルフ 川口店は月2回 10,450円〜／月8回 35,200円〜です（入会金22,000円）。Brillio（ブリリオ）川口店は月2回 19,800円〜月8回 66,000円です（1回あたり8,250〜9,900円）。キャンペーン等で変動するため最新は各公式サイトでご確認ください。' },
-  { question: '体験やカウンセリングは無料で受けられますか？', answer: 'リボーンマイセルフ 川口店、Brillio（ブリリオ）川口店は無料の体験またはカウンセリングを実施しています（公式サイト記載・2026年6月時点）。有料体験でも当日入会で無料になるジムがあります。' },
-  { question: '子連れで通えるジムはありますか？', answer: 'Brillio（ブリリオ）川口店が子連れ対応（キッズスペース・ベビーサークル・託児補助など）を公式に案内しています。条件は各公式サイトでご確認ください。' },
+  { question: '川口で女性専用のパーソナルジムはどこですか？', answer: '公式サイトで女性専用と確認できたのは、リボーンマイセルフ 川口店とBrillio（ブリリオ）川口店です（2026年12月28日確認）。' },
+  { question: '川口のパーソナルジムの料金の目安はいくらですか？', answer: '月4回のプランは、リボーンマイセルフ 川口店が19,800円（1回30分）、Brillio（ブリリオ）川口店が37,400円（1回50分）です。月8回では、リボーンマイセルフが35,200円、Brillioが66,000円です（いずれも税込・2026年12月28日確認）。1回あたりの時間が異なるため、回数と時間の両方で比較してください。' },
+  { question: '体験やカウンセリングは無料で受けられますか？', answer: '2店とも無料です。リボーンマイセルフ 川口店はカウンセリングと体験トレーニングで約90分、Brillio（ブリリオ）川口店は約50分です（2026年12月28日確認）。' },
+  { question: '入会金はかかりますか？', answer: '通常の入会金は、リボーンマイセルフ 川口店が22,000円、Brillio（ブリリオ）川口店が33,000円です（税込）。2026年12月28日の時点では、どちらも入会金を無料とするキャンペーンを案内しています。期限の記載がないため、申込時にご確認ください。' },
+  { question: '子連れで通えるジムはありますか？', answer: 'Brillio（ブリリオ）川口店は、店内にキッズスペースがあり、お子様と一緒に来店できると案内しています。リボーンマイセルフは、安全のためお子様の入店を断っていると公式サイトのよくある質問で案内しています。' },
+  { question: '日曜日や土曜日も営業していますか？', answer: '定休日は、リボーンマイセルフ 川口店が日曜日、Brillio（ブリリオ）川口店が土曜日です。土曜日に通いたい方はリボーンマイセルフ、日曜日に通いたい方はBrillioが候補になります。' },
   { question: '初心者でも大丈夫ですか？', answer: 'はい。パーソナルジムはマンツーマン指導が基本のため、運動経験がなくても一人ひとりのレベルに合わせてメニューを組んでもらえます。不安な場合は体験時に運動歴を伝えてご相談ください。' },
 ]
 
@@ -62,7 +67,7 @@ export default function KawaguchiPage() {
       <main data-reveal className="pt-16 bg-white">
         <section className="bg-gradient-to-br from-ivory via-ivory to-sand py-12 md:py-16">
           <div className="max-w-4xl mx-auto px-6 lg:px-8">
-            <p className="text-accent text-xs mb-2">更新日 2026年06月12日</p>
+            <p className="text-accent text-xs mb-2">更新日 2026年12月28日</p>
             <h1 className="text-2xl md:text-3xl lg:text-4xl font-bold text-brand-text mb-4">
               川口の女性向けパーソナルジム<br className="hidden md:block" />おすすめ{gyms.length}選・料金比較
             </h1>
@@ -81,7 +86,7 @@ export default function KawaguchiPage() {
         <section className="py-12 bg-white">
           <div className="max-w-4xl mx-auto px-6 lg:px-8">
             <p className="text-brand-muted leading-relaxed mb-6">本ページはG-PersonalGym編集部が作成しています。</p>
-            <p className="text-brand-muted leading-relaxed mb-6">「川口で女性が通いやすいパーソナルジムを探している」「駅近で通いやすいジムが知りたい」という方のために、川口エリアの女性向けパーソナルジム{gyms.length}選をまとめました。掲載情報はすべて各ジムの公式サイトで確認したものです（2026年6月時点）。</p>
+            <p className="text-brand-muted leading-relaxed mb-6">「川口で女性が通いやすいパーソナルジムを探している」「駅近で通いやすいジムが知りたい」という方のために、川口エリアの女性向けパーソナルジム{gyms.length}選をまとめました。料金・体験・営業時間は、2026年12月28日に各ジムの公式サイトで確認したものです。</p>
             <div className="bg-ivory border-l-4 border-accent p-6 mb-8">
               <h2 className="text-lg font-bold text-brand-text mb-4">こんな人におすすめ</h2>
               <ul className="space-y-2 text-brand-muted">
@@ -129,11 +134,11 @@ export default function KawaguchiPage() {
 
         <section className="py-16 bg-ivory">
           <div className="max-w-4xl mx-auto px-6 lg:px-8">
-            <h2 className="text-2xl md:text-3xl font-bold text-brand-text mb-4 text-center">川口の料金一覧【2026年6月・公式サイト調べ】</h2>
+            <h2 className="text-2xl md:text-3xl font-bold text-brand-text mb-4 text-center">川口の料金一覧【2026年12月・公式サイト調べ】</h2>
             <p className="text-brand-light text-xs text-center mb-8">キャンペーン等により変動します。最新の料金は必ず各公式サイトでご確認ください。</p>
             <ul className="bg-white rounded-xl p-6 md:p-8 border border-line space-y-3">
-              <li className="flex flex-col md:flex-row md:items-baseline md:gap-3 border-b border-line pb-3"><span className="font-bold text-brand-text text-sm">リボーンマイセルフ 川口店</span><span className="text-brand-muted text-sm">月2回 10,450円〜／月8回 35,200円〜（入会金22,000円）</span></li>
-              <li className="flex flex-col md:flex-row md:items-baseline md:gap-3 border-b border-line pb-3"><span className="font-bold text-brand-text text-sm">Brillio（ブリリオ）川口店</span><span className="text-brand-muted text-sm">月2回 19,800円〜月8回 66,000円（1回あたり8,250〜9,900円）</span></li>
+              <li className="flex flex-col md:flex-row md:items-baseline md:gap-3 border-b border-line pb-3"><span className="font-bold text-brand-text text-sm">リボーンマイセルフ 川口店</span><span className="text-brand-muted text-sm">月2回 10,450円／月4回 19,800円／月8回 35,200円（税込・1回30分・入会金22,000円）</span></li>
+              <li className="flex flex-col md:flex-row md:items-baseline md:gap-3 border-b border-line pb-3"><span className="font-bold text-brand-text text-sm">Brillio（ブリリオ）川口店</span><span className="text-brand-muted text-sm">月2回 19,800円／月4回 37,400円／月8回 66,000円（税込・1回50分）</span></li>
             </ul>
           </div>
         </section>
@@ -203,7 +208,7 @@ export default function KawaguchiPage() {
         <section className="py-16 bg-white">
           <div className="max-w-4xl mx-auto px-6 lg:px-8">
             <h2 className="text-2xl font-bold text-brand-text mb-6 text-center">まとめ</h2>
-            <p className="text-brand-muted leading-relaxed mb-4">川口エリアの女性向けパーソナルジム{gyms.length}選をご紹介しました。掲載内容はすべて各ジムの公式サイトで確認した情報です（2026年6月時点）。</p>
+            <p className="text-brand-muted leading-relaxed mb-4">川口エリアの女性向けパーソナルジム{gyms.length}選をご紹介しました。1回30分で費用を抑えて続けたい方はリボーンマイセルフ 川口店、1回50分の指導やお子様連れでの利用を希望する方はBrillio（ブリリオ）川口店が候補になります。</p>
             <p className="text-brand-muted leading-relaxed">料金やキャンペーンは変動するため、気になるジムが見つかったら公式サイトで最新情報を確認し、まずは体験・カウンセリングを受けてみてください。</p>
           </div>
         </section>
