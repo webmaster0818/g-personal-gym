@@ -1063,3 +1063,9 @@ goレイヤー（ブランド指名クエリ）の受け皿をゼロから構築
 - ⚠️ GymCard は `options` を書かないと「シャワー完備」等の既定値が出る → 必ず明示する。
 - 次は matsudo・mito・takadanobaba・toyonaka。
 - 検証: 共有ロック取得後 build EXIT0・precheck 全項目OK（166頁）・表示テキスト差分は kawaguchi の1頁のみ・計測リンク 1→1。
+
+### 2026-12-29 ①朝ルーチン：/areas/matsudo/ の掲載2店を公式照合（7/9 のまま未照合の頁・残37→36）
+- こつこつカメさん。（kamesan.jp の /course/price/・/campaign/start0/・/qa/・/studio_info/。料金表は画像 price2607）：60分 1回 11,550円・月謝4回 37,400円・8回 69,520円、初回体験 3,850円、入会金 11,000円＋事務手数料 3,300円は体験当日の入会で0円。子ども1名まで同室可・託児なし・シャワーなし。
+- 🚨KIKKA の公式 kikka-gym.com は証明書不一致・404 で開けない（閉店の情報は無い）。店舗が掲載している Hot Pepper Beauty（beauty.hotpepper.jp/kr/slnH000539627/）を出典にした。公式が戻ったら照合し直す。残すか外すかは判断待ち。
+- FAQ 5→7問・料金一覧・description・更新日（title 不変）。areaContextData.ts と gen-areas-batch4-202606.py（frozen）も同じ値。
+- 次は mito・takadanobaba・toyonaka。
