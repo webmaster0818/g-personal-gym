@@ -1074,3 +1074,6 @@ goレイヤー（ブランド指名クエリ）の受け皿をゼロから構築
 - RIZAP WOMAN 代官山・Bodies 丸の内（秋葉原の頁）・Bodies 目黒を外した。代官山は0店（gotanda と同じ「現在の掲載ジムなし」型）、秋葉原・目黒は1店。noindex・削除はしていない（頁の扱いは判断待ち）。
 - mito：FURDI 7,678円は1年契約前提、BEYOND の料金は公式の画像の値、Slimit の無料はカウンセリングだけ（体験は3,000円）。title 不変。
 - 次は takadanobaba・toyonaka（未照合の残35）。
+
+### 2026-12-30 12:00 成長①：/cost/ に「1回あたり」を追加・新宿／名古屋を公式照合
+- /cost/：data/costMarket.ts に sessions・perSession・SINGLE_ROWS（都度払い6社）を追加し、相場の幅・中央値・FAQ はすべてここから計算する。出典のない相場（18万〜25万円など）と重複していた「30秒でわかる料金相場」は外した。新宿は areaQuickPrices.ts に早見表を新設。リボーンマイセルフは13店の公式で「全コース10%OFF」が消えており、入会金0円だけの表記に統一。BARE FITNESS は 2027年1月分からの新料金。title・h1 は不変。deploy は index.txt と IndexNow のキー txt を残す（消さない）。

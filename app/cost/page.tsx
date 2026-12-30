@@ -6,23 +6,30 @@ import { SurveyHighlight } from '@/components/SurveyHighlight'
 import { CostMarketTable } from '@/components/CostMarketTable'
 import { FAQSchema } from '@/components/FAQSchema'
 import { pageUrlMeta } from '@/lib/seo'
+import { COST_MARKET_CHECKED, MARKET, SINGLE_ROWS, yen } from '@/data/costMarket'
 import type { Metadata } from 'next'
+
+const M = MARKET
+const COURSE = `${yen(M.courseMin)}〜${yen(M.courseMax)}`
+const WOMEN = `${yen(M.womenMin)}〜${yen(M.womenMax)}`
+const MONTHLY = `${yen(M.monthlyMin)}〜${yen(M.monthlyMax)}`
+const SINGLE = `${yen(Math.min(...SINGLE_ROWS.map((x) => x.price)))}〜${yen(Math.max(...SINGLE_ROWS.map((x) => x.price)))}`
 
 export const metadata: Metadata = {
   ...pageUrlMeta('/cost/'),
   title: '女性専用パーソナルジムの料金相場｜相場・入会金・体験無料60%を独自調査',
   description:
-    '女性専用パーソナルジムの料金相場を掲載ジムの公式料金で計算。2ヶ月コースは8社で85,800〜290,400円（中央値193,600円）、月4回の月額は7社で17,600〜50,000円（中央値29,700円）。入会金や追加費用も解説（2026年11月6日確認）。',
+    `女性専用パーソナルジムの料金相場を掲載ジムの公式料金で計算。2ヶ月コースは${M.courseCount}社で${COURSE}（中央値${yen(M.courseMedian)}）、月4回の月額は${M.monthlyCount}社で${MONTHLY}（中央値${yen(M.monthlyMedian)}）。1回あたりと入会金込みの総額も比較（${COST_MARKET_CHECKED}確認）。`,
 }
 
 const faqs = [
-  { question: '女性専用パーソナルジムの料金相場はいくらですか？', answer: '主流の2ヶ月集中コース（16回）は約18万〜25万円（税込）が相場です。入会金は掲載ジムの公式で0円〜55,000円です。月額制なら月1.2万〜6万円、都度払いは1回6千〜1.5万円が目安です。キャンペーンで入会金無料になるケースも多く、実際の総額は各ジムの無料カウンセリングで確認するのが確実です。' },
+  { question: '女性専用パーソナルジムの料金相場はいくらですか？', answer: `掲載ジムの公式料金（税込・${COST_MARKET_CHECKED}確認）では、女性専用と公式にある${M.womenCount}社の2ヶ月コース（16〜18回）は${WOMEN}です。男女共用のジムを含む${M.courseCount}社では${COURSE}（中央値${yen(M.courseMedian)}）、月4回の月額制は${M.monthlyCount}社で${MONTHLY}（中央値${yen(M.monthlyMedian)}）、都度払いは${SINGLE_ROWS.length}社で1回${SINGLE}です。入会金は0円〜55,000円で、別にかかるジムがあります。` },
   { question: '2ヶ月コースと月額制はどちらがお得ですか？', answer: '短期間で集中的に結果を出したいなら2ヶ月コース、無理なく長く続けたい・初期費用を抑えたいなら月額制が向きます。週2回を3ヶ月以上続ける想定なら、月額制のほうが総額を抑えられる場合があります。一方、食事指導や宅配食などの手厚いサポートは2ヶ月コースに含まれることが多い点も比較材料です。' },
   { question: 'コース料金以外にかかる費用はありますか？', answer: '入会金（掲載ジムの公式で0円〜55,000円）が代表的です。ウェア・タオル・シューズのレンタルは無料のジムがほとんどで、食事指導もコースに含まれているケースが一般的です。プロテインや一部のオプション（部分痩せ集中など）が別料金のことがあるため、カウンセリング時に「総額でいくらか」を必ずご確認ください。' },
-  { question: '分割払いやローンは使えますか？', answer: '多くの女性専用パーソナルジムが分割払い（提携ローン・クレジットカード）に対応しています。たとえば月々5,000円台からの分割に対応するジムもあります。分割は手数料が上乗せされるため、総支払額と回数を確認したうえで利用するのがおすすめです。' },
+  { question: '分割払いやローンは使えますか？', answer: '多くの女性専用パーソナルジムが分割払い（提携ローン・クレジットカード）に対応しています。たとえばビーコンセプトは月々4,991円〜（36回払い）と案内しています。分割は手数料が上乗せされる場合があるため、総支払額と回数を確認したうえで利用するのがおすすめです。' },
   { question: '料金を安く抑える方法はありますか？', answer: '「入会金無料キャンペーン」「モニター割引（ビフォーアフター提供）」「友達紹介割引」「年度替わり・季節のキャンペーン」を狙うのが効果的です。高額コースが不安な場合は、まず月額制や都度払いのジムで相性を確かめてから本格的なコースに移行する方法もあります。' },
   { question: '一般的なジムより高いのはなぜですか？', answer: 'トレーナーがマンツーマンで指導し、一人ひとりに合わせたトレーニング・食事プログラムを設計するためです。フォーム指導や食事サポートまで含むため、自己流になりがちな一般ジム（月数千円〜）より単価は高くなりますが、短期間で結果が出やすく挫折しにくいのが特徴です。' },
-  { question: '体験・カウンセリングは有料ですか？', answer: '多くの女性専用ジムが無料カウンセリングを実施しています。体験トレーニングは無料〜5,000円程度が目安です。料金やプランの詳細、自分に合うかは、契約前に無料カウンセリングで確認するのが確実です。複数社を比較するのもおすすめです。' },
+  { question: '体験・カウンセリングは有料ですか？', answer: '多くの女性専用ジムが無料カウンセリングを実施しています。掲載ジムの公式で料金を確認できた範囲では、体験トレーニングは無料〜5,500円（税込）です（2026年12月30日確認）。料金やプランの詳細、自分に合うかは、契約前に無料カウンセリングで確認するのが確実です。複数社を比較するのもおすすめです。' },
 ]
 
 export default function CostPage() {
@@ -36,7 +43,7 @@ export default function CostPage() {
             <p className="eyebrow mb-3">Price Guide</p>
             <h1 className="text-2xl md:text-4xl font-bold text-ink mb-4 leading-snug">女性専用パーソナルジムの料金相場</h1>
             <p className="text-ink-soft text-sm md:text-base leading-relaxed">2ヶ月集中コース・月額制・都度払いの料金に加え、入会金や追加費用、総額の目安と費用を抑えるコツについて解説します。</p>
-            <p className="text-ink-faint text-xs mt-3">更新日 2026年11月6日</p>
+            <p className="text-ink-faint text-xs mt-3">更新日 {COST_MARKET_CHECKED}</p>
           </div>
         </section>
 
@@ -47,20 +54,6 @@ export default function CostPage() {
             <SurveyHighlight />
           </div>
         </section>
-        <section className="py-8 bg-white border-b border-line">
-          <div className="max-w-4xl mx-auto px-6 lg:px-8">
-            <div className="bg-ivory border border-line rounded-2xl p-6">
-              <p className="text-xs font-semibold tracking-widest text-accent mb-3">30秒でわかる料金相場</p>
-              <ul className="space-y-2 text-sm text-ink">
-                <li>■ <strong>2ヶ月集中コース（16回）: 約18万〜25万円（税込）</strong>が相場</li>
-                <li>■ 月額制: 月1.2万〜6万円／都度払い: 1回6千〜1.5万円が目安</li>
-                <li>■ 短期集中なら2ヶ月コース、無理なく続けるなら月額制が向きます</li>
-              </ul>
-              <p className="text-ink-faint text-xs mt-3">※当サイト掲載の女性専用パーソナルジム各社の公開料金に基づく目安です。詳細は下記の比較表をご覧ください。</p>
-            </div>
-          </div>
-        </section>
-
         <section className="py-3 bg-white border-b border-line">
           <div className="max-w-6xl mx-auto px-6 lg:px-8">
             <nav className="text-sm text-ink-faint"><Link href="/" className="hover:text-accent transition">ホーム</Link>{' > '}<span className="text-ink-soft">料金相場ガイド</span></nav>
@@ -69,14 +62,14 @@ export default function CostPage() {
 
         <section className="py-12 bg-white">
           <div className="max-w-4xl mx-auto px-6 lg:px-8">
-            <p className="text-ink-soft leading-relaxed mb-8">パーソナルジムの料金体系は主に「2ヶ月集中コース」「月額制」「都度払い」の3タイプです。女性専用ジムの相場を、追加費用や他の選択肢との比較まで含めて詳しく解説します。料金は2026年時点の公開情報をもとにした目安で、最新の金額は各ジムの無料カウンセリングでご確認ください。</p>
+            <p className="text-ink-soft leading-relaxed mb-8">パーソナルジムの料金体系は主に「2ヶ月集中コース」「月額制」「都度払い」の3タイプです。女性専用ジムの相場を、追加費用や他の選択肢との比較まで含めて詳しく解説します。料金は{COST_MARKET_CHECKED}に各ジムの公式サイトで確認した額で、最新の金額は各ジムの無料カウンセリングでご確認ください。</p>
 
             <div className="bg-accent-tint border border-accent-soft rounded-xl p-6 mb-10">
-              <p className="font-bold text-ink mb-2">料金相場の目安</p>
+              <p className="font-bold text-ink mb-2">掲載ジムの公式料金の幅（税込・{COST_MARKET_CHECKED}確認）</p>
               <ul className="text-sm text-ink-soft leading-relaxed space-y-1">
-                <li>・<strong>2ヶ月集中コース（16回）</strong>：約18万〜25万円（税込）＋入会金0円〜5.5万円</li>
-                <li>・<strong>月額制</strong>：月1.2万〜6万円（月4〜8回）／初期費用を抑えやすい</li>
-                <li>・<strong>都度払い</strong>：1回6千〜1.5万円／自分のペースで通える</li>
+                <li>・<strong>2ヶ月コース（16〜18回）</strong>：女性専用{M.womenCount}社で{WOMEN}、全{M.courseCount}社で{COURSE}（入会金は別）</li>
+                <li>・<strong>月額制（月4回）</strong>：{MONTHLY}（{M.monthlyCount}社）／初期費用を抑えやすい</li>
+                <li>・<strong>都度払い</strong>：1回{SINGLE}（{SINGLE_ROWS.length}社）／自分のペースで通える</li>
               </ul>
             </div>
 
@@ -99,17 +92,18 @@ export default function CostPage() {
             <div className="grid grid-cols-1 md:grid-cols-3 gap-6 mb-12">
               <div className="bg-ivory border border-line rounded-xl p-6">
                 <h3 className="text-lg font-bold text-ink mb-2">2ヶ月集中コース</h3>
-                <p className="text-3xl font-bold text-accent mb-2">18万〜25万円</p>
-                <p className="text-ink-faint text-xs mb-4">16回（週2回×2ヶ月）</p>
+                <p className="text-2xl font-bold text-accent mb-2">{WOMEN}</p>
+                <p className="text-ink-faint text-xs mb-4">16〜18回・女性専用{M.womenCount}社</p>
                 <ul className="space-y-2 text-sm text-ink-soft">
                   <li>・ビーコンセプト: 179,685円（18回）</li>
-                  <li>・OUTLINE: 184,800円〜</li>
+                  <li>・OUTLINE: 184,800円〜（16回）</li>
+                  <li>・リボーンマイセルフ: 184,800円〜（16回・店舗で差）</li>
                 </ul>
               </div>
               <div className="bg-ivory border border-line rounded-xl p-6">
                 <h3 className="text-lg font-bold text-ink mb-2">月額制</h3>
-                <p className="text-3xl font-bold text-accent-dark mb-2">1.2万〜6万円/月</p>
-                <p className="text-ink-faint text-xs mb-4">月4〜8回</p>
+                <p className="text-2xl font-bold text-accent-dark mb-2">{MONTHLY}</p>
+                <p className="text-ink-faint text-xs mb-4">月4回・{M.monthlyCount}社</p>
                 <ul className="space-y-2 text-sm text-ink-soft">
                   <li>・エクササイズコーチ: 17,600円/月4回（平日日中のデイプランは14,960円）</li>
                   <li>・かたぎり塾: 30,800円〜/月4回</li>
@@ -118,39 +112,36 @@ export default function CostPage() {
               </div>
               <div className="bg-ivory border border-line rounded-xl p-6">
                 <h3 className="text-lg font-bold text-ink mb-2">都度払い</h3>
-                <p className="text-3xl font-bold text-accent mb-2">6千〜1.5万円/回</p>
-                <p className="text-ink-faint text-xs mb-4">1回ごとの支払い</p>
+                <p className="text-2xl font-bold text-accent mb-2">{SINGLE}</p>
+                <p className="text-ink-faint text-xs mb-4">1回ごとの支払い・{SINGLE_ROWS.length}社</p>
                 <ul className="space-y-2 text-sm text-ink-soft">
-                  <li>・自分のペースで通える</li>
-                  <li>・まとまった費用不要</li>
-                  <li>・回数券タイプもあり</li>
-                  <li>・継続が難しい面も</li>
+                  {SINGLE_ROWS.map((x) => (<li key={x.name}>・{x.name}: {yen(x.price)}</li>))}
                 </ul>
               </div>
             </div>
 
             <h2 id="bytimes" className="text-xl md:text-2xl font-bold text-ink mb-6">回数・期間別の料金目安</h2>
-            <p className="text-ink-soft text-sm leading-relaxed mb-4">「総額でいくらか」をつかむための、回数・期間別のおおよその目安です（コース料金のみ・入会金別）。1回あたりの単価は、まとめて契約するほど下がる傾向があります。</p>
+            <p className="text-ink-soft text-sm leading-relaxed mb-4">回数・期間別の公式料金の例です（コース料金のみ・入会金別・税込）。同じジムのなかでは、回数が多いプランほど1回あたりが下がる例が多くなっています。</p>
             <div className="overflow-x-auto mb-4">
               <table className="w-full text-sm border-collapse">
                 <thead>
                   <tr className="bg-accent text-white">
                     <th className="px-4 py-3 text-left">プラン</th>
                     <th className="px-4 py-3 text-left">回数</th>
-                    <th className="px-4 py-3 text-left">総額の目安</th>
+                    <th className="px-4 py-3 text-left">総額（公式の例）</th>
                     <th className="px-4 py-3 text-left">1回あたり</th>
                   </tr>
                 </thead>
                 <tbody>
-                  <tr className="bg-white"><td className="px-4 py-3 border-b border-line">体験・お試し</td><td className="px-4 py-3 border-b border-line">1回</td><td className="px-4 py-3 border-b border-line">無料〜5,000円</td><td className="px-4 py-3 border-b border-line">—</td></tr>
-                  <tr className="bg-ivory/50"><td className="px-4 py-3 border-b border-line">1ヶ月（短期）</td><td className="px-4 py-3 border-b border-line">8回</td><td className="px-4 py-3 border-b border-line">10万〜14万円</td><td className="px-4 py-3 border-b border-line">約1.3万〜1.8万円</td></tr>
-                  <tr className="bg-white"><td className="px-4 py-3 border-b border-line">2ヶ月（主流）</td><td className="px-4 py-3 border-b border-line">16回</td><td className="px-4 py-3 border-b border-line">18万〜25万円</td><td className="px-4 py-3 border-b border-line">約1.1万〜1.6万円</td></tr>
-                  <tr className="bg-ivory/50"><td className="px-4 py-3 border-b border-line">3ヶ月（じっくり）</td><td className="px-4 py-3 border-b border-line">24回</td><td className="px-4 py-3 border-b border-line">26万〜36万円</td><td className="px-4 py-3 border-b border-line">約1.0万〜1.5万円</td></tr>
-                  <tr className="bg-white"><td className="px-4 py-3">月額（継続）</td><td className="px-4 py-3">月4〜8回</td><td className="px-4 py-3">月1.2万〜6万円</td><td className="px-4 py-3">約3千〜1.5万円</td></tr>
+                  <tr className="bg-white"><td className="px-4 py-3 border-b border-line">体験</td><td className="px-4 py-3 border-b border-line">1回</td><td className="px-4 py-3 border-b border-line">無料〜5,500円</td><td className="px-4 py-3 border-b border-line">—</td></tr>
+                  <tr className="bg-ivory/50"><td className="px-4 py-3 border-b border-line">8回</td><td className="px-4 py-3 border-b border-line">8回</td><td className="px-4 py-3 border-b border-line">リボーンマイセルフ チケット 92,400〜101,200円／HPER 46,200円</td><td className="px-4 py-3 border-b border-line">11,550〜12,650円／5,775円</td></tr>
+                  <tr className="bg-white"><td className="px-4 py-3 border-b border-line">2ヶ月</td><td className="px-4 py-3 border-b border-line">16〜18回</td><td className="px-4 py-3 border-b border-line">{COURSE}（上の表の{M.courseCount}社）</td><td className="px-4 py-3 border-b border-line">{yen(M.courseUnitMin)}〜{yen(M.courseUnitMax)}</td></tr>
+                  <tr className="bg-ivory/50"><td className="px-4 py-3 border-b border-line">3ヶ月前後</td><td className="px-4 py-3 border-b border-line">24〜26回</td><td className="px-4 py-3 border-b border-line">OUTLINE 264,000〜316,800円／リボーンマイセルフ 250,800〜303,600円／CLUB-J 286,000円／BEYOND 435,600円</td><td className="px-4 py-3 border-b border-line">11,000〜13,200円／10,450〜12,650円／11,000円／18,150円</td></tr>
+                  <tr className="bg-white"><td className="px-4 py-3">月額制</td><td className="px-4 py-3">月4回</td><td className="px-4 py-3">{MONTHLY}</td><td className="px-4 py-3">{yen(M.monthlyUnitMin)}〜{yen(M.monthlyUnitMax)}</td></tr>
                 </tbody>
               </table>
             </div>
-            <p className="text-ink-faint text-xs mb-12">※公開情報をもとにした一般的な目安です。実際の金額・回数はジムやプランにより異なります。</p>
+            <p className="text-ink-faint text-xs mb-12">※各ジムの公式サイト（{COST_MARKET_CHECKED}確認）の税込料金です。実際の金額・回数は店舗やプランにより異なります。</p>
 
             <h2 id="factors" className="text-xl md:text-2xl font-bold text-ink mb-6">料金を左右する4つの要素</h2>
             <div className="grid grid-cols-1 md:grid-cols-2 gap-5 mb-12">
@@ -169,7 +160,7 @@ export default function CostPage() {
 
             <h2 id="nyukai" className="text-xl md:text-2xl font-bold text-ink mb-6">入会金の相場</h2>
             <div className="bg-white border border-line rounded-xl p-6 mb-12">
-              <p className="text-ink-soft leading-relaxed mb-4">掲載ジムの公式では0円〜55,000円で、OUTLINE・BEYOND・ビーコンセプトの2ヶ月コースのように0円のジムもあります（2026年11月6日確認）。同じジムでもプランや店舗で変わるので、契約前にご確認ください。</p>
+              <p className="text-ink-soft leading-relaxed mb-4">掲載ジムの公式では0円〜55,000円で、OUTLINE・BEYOND・ビーコンセプトの2ヶ月コースのように0円のジムもあります（{COST_MARKET_CHECKED}確認）。同じジムでもプランや店舗で変わるので、契約前にご確認ください。</p>
               <div className="overflow-x-auto">
                 <table className="w-full text-sm border-collapse">
                   <thead>
@@ -181,7 +172,7 @@ export default function CostPage() {
                   <tbody>
                     <tr className="bg-white"><td className="px-4 py-2 border-b border-line">OUTLINE</td><td className="px-4 py-2 border-b border-line">0円（公式の料金ページ）</td></tr>
                     <tr className="bg-ivory/50"><td className="px-4 py-2 border-b border-line">ビーコンセプト</td><td className="px-4 py-2 border-b border-line">太ももダイエット 0円／リバウンド防止付 22,000円／トライアル 38,500円（当日入会で0円）</td></tr>
-                    <tr className="bg-white"><td className="px-4 py-2 border-b border-line">リボーンマイセルフ</td><td className="px-4 py-2 border-b border-line">22,000円（西日本の公式サイトは税込と表記）</td></tr>
+                    <tr className="bg-white"><td className="px-4 py-2 border-b border-line">リボーンマイセルフ</td><td className="px-4 py-2 border-b border-line">22,000円（初回限定キャンペーンで0円・終了時期の記載なし）</td></tr>
                     <tr className="bg-ivory/50"><td className="px-4 py-2 border-b border-line">UNDEUX SUPERBODY</td><td className="px-4 py-2 border-b border-line">公式の料金ページ・FAQに記載なし</td></tr>
                     <tr className="bg-ivory/50"><td className="px-4 py-2 border-b border-line">かたぎり塾</td><td className="px-4 py-2 border-b border-line">0円〜55,000円（店舗で差）</td></tr>
                   </tbody>
@@ -201,7 +192,7 @@ export default function CostPage() {
                   </tr>
                 </thead>
                 <tbody>
-                  <tr className="bg-white"><td className="px-4 py-3 border-b border-line font-medium">女性専用パーソナル</td><td className="px-4 py-3 border-b border-line">2ヶ月18万〜25万円</td><td className="px-4 py-3 border-b border-line">マンツーマン指導＋食事サポートで結果が出やすい</td></tr>
+                  <tr className="bg-white"><td className="px-4 py-3 border-b border-line font-medium">女性専用パーソナル</td><td className="px-4 py-3 border-b border-line">2ヶ月 {WOMEN}（{M.womenCount}社）</td><td className="px-4 py-3 border-b border-line">マンツーマン指導＋食事サポートで結果が出やすい</td></tr>
                   <tr className="bg-ivory/50"><td className="px-4 py-3 border-b border-line font-medium">一般的なフィットネスジム</td><td className="px-4 py-3 border-b border-line">月数千〜1万円</td><td className="px-4 py-3 border-b border-line">安いが自己流になりやすく挫折しやすい</td></tr>
                   <tr className="bg-white"><td className="px-4 py-3 border-b border-line font-medium">暗闇・グループ系</td><td className="px-4 py-3 border-b border-line">月1万〜2万円</td><td className="px-4 py-3 border-b border-line">楽しく続けやすいが個別最適化は弱い</td></tr>
                   <tr className="bg-ivory/50"><td className="px-4 py-3">オンラインパーソナル</td><td className="px-4 py-3">月1万〜3万円</td><td className="px-4 py-3">割安で、自宅で完結します。器具や対面での指導は限られます。</td></tr>
@@ -228,11 +219,11 @@ export default function CostPage() {
             <div className="bg-white border border-line rounded-xl p-6 mb-12">
               <p className="text-ink-soft text-sm leading-relaxed mb-3">まとまった費用が不安な場合は、分割払いで月々の負担を抑えられます。主な支払い方法は次の通りです。</p>
               <ul className="space-y-2 text-sm text-ink-soft">
-                <li>・<strong>分割払い・提携ローン</strong>：月々5,000円台〜に対応するジムもあります。手数料と総支払額をご確認ください。</li>
+                <li>・<strong>分割払い・提携ローン</strong>：ビーコンセプトは月々4,991円〜（36回払い）です。手数料と総支払額をご確認ください。</li>
                 <li>・<strong>クレジットカード</strong>：一括・分割に対応しています。ポイント還元もあります。</li>
                 <li>・<strong>月額制</strong>：初期費用を抑え、毎月定額で通えます。</li>
               </ul>
-              <p className="text-ink-faint text-xs mt-3">※分割は手数料が上乗せされます。総額・回数・金利をカウンセリングで必ずご確認ください。</p>
+              <p className="text-ink-faint text-xs mt-3">※分割は手数料が上乗せされる場合があります。総額・回数・金利をカウンセリングで必ずご確認ください。</p>
             </div>
 
             <h2 id="tips" className="text-xl md:text-2xl font-bold text-ink mb-6">お得に通うコツ</h2>

@@ -14,7 +14,7 @@ import type { Metadata } from 'next'
 export const metadata: Metadata = {
   ...pageUrlMeta('/areas/nagoya/'),
   title: '名古屋の女性専用パーソナルジムおすすめ5選｜料金比較',
-  description: '名古屋の女性専用パーソナルジム5選の料金を2026年11月15日に公式で確認。UNDEUX 名古屋スタジオは月2回20,500円、ビーコンセプトは2ヶ月179,685円、リボーンマイセルフは2ヶ月16回220,000円（税込）。体験・アクセスも比較しています。',
+  description: '名古屋の女性専用パーソナルジム5選の料金を2026年12月30日に公式で確認。UNDEUX 名古屋スタジオは月2回20,500円、ビーコンセプトは2ヶ月179,685円、リボーンマイセルフは2ヶ月16回220,000円（税込）。体験・アクセスも比較しています。',
   keywords: '女性専用パーソナルジム,名古屋,おすすめ,料金,比較,ダイエット,ボディメイク',
 }
 
@@ -93,7 +93,7 @@ const gyms = [
 
 const faqs = [
   { question: '名古屋で女性専用のパーソナルジムはどこがおすすめですか？', answer: 'UNDEUX SUPERBODY 名古屋スタジオ、ビーコンセプト 名古屋駅店、リボーンマイセルフ 名古屋駅店が名古屋で人気の女性向けパーソナルジムです。それぞれ特徴が異なるので、体験レッスンで比較するのがおすすめです。' },
-  { question: '名古屋のパーソナルジムの料金相場はいくらですか？', answer: '名古屋エリアの女性向けパーソナルジムの2ヶ月コース料金は約15万〜22万円です。月額制ならエクササイズコーチ名古屋栄店の月4回14,960円（税込・平日12〜17時のデイプラン）から通えます。' },
+  { question: '名古屋のパーソナルジムの料金相場はいくらですか？', answer: '名古屋エリアの女性向けパーソナルジムの2ヶ月コースは、ビーコンセプト 名古屋駅店が179,685円、リボーンマイセルフ 名古屋駅店が220,000円です。月4回の月額制は、エクササイズコーチ 名古屋栄店が17,600円（平日12〜17時のデイプランは14,960円）、ASPI 名古屋栄が17,680円、UNDEUX 名古屋スタジオが33,400円です（税込・各公式・2026年12月30日確認）。' },
   { question: '初心者でも大丈夫ですか？', answer: 'はい、全ジムで初心者歓迎です。パーソナルジムはマンツーマン指導なので、運動経験がなくても安心して始められます。' },
   { question: '体験レッスンは無料で受けられますか？', answer: 'ジムによって異なります。無料カウンセリングや無料体験を実施しているジムも多いので、まずはお気軽にお問い合わせください。' },
   { question: '食事指導はありますか？', answer: 'ほとんどのパーソナルジムで食事指導が含まれています。LINEでの日々のサポートが一般的です。' },
@@ -111,7 +111,7 @@ export default function NagoyaPage() {
       <main data-reveal className="pt-16 bg-white">
         <section className="bg-gradient-to-br from-ivory via-ivory to-sand py-12 md:py-16">
           <div className="max-w-4xl mx-auto px-6 lg:px-8">
-            <p className="text-accent text-xs mb-2">更新日 2026年11月15日</p>
+            <p className="text-accent text-xs mb-2">更新日 2026年12月30日</p>
             <h1 className="text-2xl md:text-3xl lg:text-4xl font-bold text-brand-text mb-4">
               名古屋の女性専用パーソナルジム<br className="hidden md:block" />おすすめ{gyms.length}選・料金比較
             </h1>
@@ -155,13 +155,13 @@ export default function NagoyaPage() {
             <div className="grid grid-cols-1 md:grid-cols-2 gap-6">
               <div className="bg-white rounded-xl p-6 border border-line">
                 <h3 className="font-bold text-brand-text mb-3">2ヶ月集中コース</h3>
-                <p className="text-3xl font-bold text-accent mb-2">15万〜22万円</p>
-                <p className="text-sm text-brand-muted">16回（週2回×2ヶ月）の一般的なコース料金です。入会金は掲載店の公式で0円〜55,000円です。ビーコンセプト0円（太ももダイエットプログラム）〜38,500円、エクササイズコーチ19,800円、リボーンマイセルフ22,000円、ASPI 55,000円（当日入会の割引あり）（2026年11月16日確認）。</p>
+                <p className="text-3xl font-bold text-accent mb-2">179,685〜220,000円</p>
+                <p className="text-sm text-brand-muted">ビーコンセプト 名古屋駅店（2ヶ月18回）とリボーンマイセルフ 名古屋駅店（2ヶ月16回）の公式料金（税込）です。入会金は掲載店の公式で0円〜55,000円です。ビーコンセプト0円（太ももダイエットプログラム）〜38,500円、エクササイズコーチ19,800円、リボーンマイセルフ22,000円（初回限定キャンペーンで0円）、ASPI 55,000円（当日入会の割引あり）（2026年12月30日確認）。</p>
               </div>
               <div className="bg-white rounded-xl p-6 border border-line">
                 <h3 className="font-bold text-brand-text mb-3">月額制</h3>
-                <p className="text-3xl font-bold text-accent mb-2">1.2万〜3万円/月</p>
-                <p className="text-sm text-brand-muted">月4〜8回のプランです。継続しやすい料金設定です。</p>
+                <p className="text-3xl font-bold text-accent mb-2">17,600〜33,400円/月</p>
+                <p className="text-sm text-brand-muted">月4回の公式料金（税込）です。エクササイズコーチ17,600円（1回20分）、ASPI 17,680円、UNDEUX 33,400円（1回50分・平日9〜18時のDAY会員は29,100円）です。</p>
               </div>
             </div>
           </div>
