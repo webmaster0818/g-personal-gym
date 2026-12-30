@@ -1069,3 +1069,8 @@ goレイヤー（ブランド指名クエリ）の受け皿をゼロから構築
 - 🚨KIKKA の公式 kikka-gym.com は証明書不一致・404 で開けない（閉店の情報は無い）。店舗が掲載している Hot Pepper Beauty（beauty.hotpepper.jp/kr/slnH000539627/）を出典にした。公式が戻ったら照合し直す。残すか外すかは判断待ち。
 - FAQ 5→7問・料金一覧・description・更新日（title 不変）。areaContextData.ts と gen-areas-batch4-202606.py（frozen）も同じ値。
 - 次は mito・takadanobaba・toyonaka。
+
+### 2026-12-30 ①朝ルーチン：公式一覧に無い3店を外し、mito を公式照合（src 47c208c／deploy 741ccf475）
+- RIZAP WOMAN 代官山・Bodies 丸の内（秋葉原の頁）・Bodies 目黒を外した。代官山は0店（gotanda と同じ「現在の掲載ジムなし」型）、秋葉原・目黒は1店。noindex・削除はしていない（頁の扱いは判断待ち）。
+- mito：FURDI 7,678円は1年契約前提、BEYOND の料金は公式の画像の値、Slimit の無料はカウンセリングだけ（体験は3,000円）。title 不変。
+- 次は takadanobaba・toyonaka（未照合の残35）。
