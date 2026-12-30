@@ -2,43 +2,28 @@ import Link from 'next/link'
 import { Navigation } from '@/components/Navigation'
 import { SiteFooter } from '@/components/SiteFooter'
 import { IntentGuideLinks } from '@/components/IntentGuideLinks'
-import { GymCard } from '@/components/GymCard'
-import { PriceComparisonTable } from '@/components/PriceComparisonTable'
 import { FAQSchema } from '@/components/FAQSchema'
 import { RelatedAreas } from '@/components/RelatedAreas'
 import { AreaContext } from '@/components/AreaContext'
-import { WhyWomenOnly } from '@/components/WhyWomenOnly'
 import { pageUrlMeta } from '@/lib/seo'
 import type { Metadata } from 'next'
 
+// 2026-12-30: 掲載していたRIZAP WOMAN 代官山店が、公式の渋谷区の店舗一覧（恵比寿店のみ）・公式サイトマップの店舗ページに無いため掲載を終了。現在の掲載ジムは0件。
 export const metadata: Metadata = {
   ...pageUrlMeta('/areas/daikanyama/'),
-  title: '代官山の女性専用パーソナルジムおすすめ1選｜料金比較',
-  description: '代官山のおすすめ女性専用パーソナルジム1選を比較しています。RIZAP WOMANの料金・口コミ・特徴を掲載しています。',
-  keywords: '女性専用パーソナルジム,代官山,おすすめ,料金,比較,ダイエット,ボディメイク,高級',
+  title: '代官山の女性専用パーソナルジム｜現在の掲載ジムなし',
+  description: '代官山エリアには、現在当サイトで掲載している女性向けパーソナルジムはありません。恵比寿・中目黒エリアの掲載ジムをご覧ください。',
+  keywords: '女性専用パーソナルジム,代官山,料金,比較',
 }
 
-const gyms = [
-  {
-    name: 'RIZAP WOMAN 代官山店',
-    price: '2ヶ月16回 327,800円〜（税込）',
-    trial: '無料カウンセリング',
-    features: ['女性専用', 'エステ付き', 'コラーゲンマシン', '完全個室', 'ラグジュアリー空間'],
-    description: 'RIZAP初の女性専用ジムです。トレーニングに加え、コラーゲンマシンやエステも受けられる贅沢なプログラムです。代官山の高級感ある空間で「美しく痩せる」を実現しています。30日間の全額返金保証が付いています。',
-    access: '東急東横線「代官山駅」徒歩3分',
-    address: '東京都渋谷区代官山町（代官山駅徒歩3分）',
-    popularPlan: { name: '美ボディメイクコース', description: 'トレーニング＋エステ＋コラーゲンマシンの美容総合プログラムです。', price: '2ヶ月16回 327,800円〜（税込）' },
-    options: ['コラーゲンマシン', 'エステ施術', '30日間全額返金保証', 'ウェアレンタル無料', '食事指導付き'],
-    userProfile: { ageRange: '30代〜50代が中心', genderRatio: '女性100%', purpose: ['美ボディメイク', 'ダイエット', 'エイジングケア', '美容'] },
-    basicInfo: { hours: '7:00〜23:00', closed: '不定休', facilities: ['完全個室', 'エステルーム', 'コラーゲンマシン', 'シャワー'] },
-  },
+const nearby = [
+  { slug: 'ebisu', name: '恵比寿', note: '当サイト掲載 3店' },
+  { slug: 'nakameguro', name: '中目黒', note: '当サイト掲載 3店' },
 ]
 
 const faqs = [
-  { question: '代官山で女性専用のパーソナルジムはありますか？', answer: 'はい、当サイトで代官山エリアに掲載しているのはRIZAP WOMAN 代官山店です。高級感のある空間が多いのが代官山の特徴です。' },
-  { question: '代官山で高級なパーソナルジムはどこですか？', answer: 'RIZAP WOMAN代官山店はエステ・コラーゲンマシン付きの贅沢なプログラムを提供しています。' },
-  { question: '代官山のパーソナルジムの料金相場はいくらですか？', answer: '当サイト掲載のRIZAP WOMAN 代官山店は2ヶ月16回 327,800円〜（税込）です。最新の料金は公式サイトでご確認ください。' },
-  { question: '代官山でエステも受けられるジムはどこですか？', answer: 'RIZAP WOMAN代官山店では、トレーニングに加えてコラーゲンマシンやエステ施術も受けられます。美しく痩せたい方に最適です。' },
+  { question: '代官山で女性専用のパーソナルジムはありますか？', answer: '当サイトでは、現在代官山エリアに掲載しているジムはありません。以前掲載していたRIZAP WOMAN 代官山店は、2026年12月30日の時点でRIZAP公式サイトの渋谷区の店舗一覧に掲載がないため、掲載を終了しました。' },
+  { question: '代官山から通いやすい近隣エリアはどこですか？', answer: '当サイトでは恵比寿・中目黒エリアのジムを掲載しています。各エリアのページで料金・アクセスをご確認ください。' },
 ]
 
 export default function DaikanyamaPage() {
@@ -49,9 +34,9 @@ export default function DaikanyamaPage() {
       <main data-reveal className="pt-16 bg-white">
         <section className="bg-gradient-to-br from-ivory via-ivory to-sand py-12 md:py-16">
           <div className="max-w-4xl mx-auto px-6 lg:px-8">
-            <p className="text-accent text-xs mb-2">更新日 2026年04月29日</p>
+            <p className="text-accent text-xs mb-2">更新日 2026年12月30日</p>
             <h1 className="text-2xl md:text-3xl lg:text-4xl font-bold text-brand-text mb-4">
-              代官山の女性専用パーソナルジム<br className="hidden md:block" />おすすめ{gyms.length}選・料金比較
+              代官山の女性専用パーソナルジム<br className="hidden md:block" />（現在の掲載ジムなし）
             </h1>
           </div>
         </section>
@@ -68,38 +53,27 @@ export default function DaikanyamaPage() {
         <section className="py-12 bg-white">
           <div className="max-w-4xl mx-auto px-6 lg:px-8">
             <p className="text-brand-muted leading-relaxed mb-6">本ページはG-PersonalGym編集部が作成しています。</p>
-            <p className="text-brand-muted leading-relaxed mb-6">「代官山で女性専用のパーソナルジムを探している」「高級感のある空間でトレーニングしたい」という方のために、代官山エリアでおすすめの女性向けパーソナルジム{gyms.length}選をまとめました。</p>
             <div className="bg-ivory border-l-4 border-accent p-6 mb-8">
-              <h2 className="text-lg font-bold text-brand-text mb-4">こんな人におすすめ</h2>
-              <ul className="space-y-2 text-brand-muted">
-                <li className="flex items-start"><span className="text-accent mr-2">✓</span><span>代官山で女性専用パーソナルジムを探している</span></li>
-                <li className="flex items-start"><span className="text-accent mr-2">✓</span><span>高級感のある空間でトレーニングしたい</span></li>
-                <li className="flex items-start"><span className="text-accent mr-2">✓</span><span>エステも一緒に受けたい</span></li>
-                <li className="flex items-start"><span className="text-accent mr-2">✓</span><span>料金を比較して選びたい</span></li>
-              </ul>
+              <h2 className="text-lg font-bold text-brand-text mb-4">掲載ジムなし</h2>
+              <p className="text-brand-muted leading-relaxed mb-4">代官山エリアには、現在当サイトで掲載している女性向けパーソナルジムはありません。</p>
+              <p className="text-brand-muted leading-relaxed">以前掲載していたRIZAP WOMAN 代官山店は、2026年12月30日の時点でRIZAP公式サイトの渋谷区の店舗一覧に掲載がないため、掲載を終了しました。公式サイトで店舗を確認できたジムが見つかり次第、本ページに掲載します。</p>
             </div>
           </div>
         </section>
 
         <AreaContext slug="daikanyama" />
 
-        <WhyWomenOnly area="代官山" />
-
-        <PriceComparisonTable gyms={gyms} areaName="代官山" />
-
-        <section className="py-16 bg-ivory" id="gyms">
-          <div className="max-w-6xl mx-auto px-6 lg:px-8">
-            <h2 className="text-2xl md:text-3xl font-bold text-brand-text mb-8 text-center">代官山のおすすめ女性向けパーソナルジム{gyms.length}選</h2>
-            <div className="space-y-8">{gyms.map((gym, index) => (<GymCard key={index} gym={gym} index={index} />))}</div>
-          </div>
-        </section>
-
-        <section className="py-16 bg-white">
+        <section className="py-16 bg-ivory">
           <div className="max-w-4xl mx-auto px-6 lg:px-8">
-            <h2 className="text-2xl font-bold text-brand-text mb-6 text-center">まとめ</h2>
-            <p className="text-brand-muted leading-relaxed mb-4">代官山エリアの女性向けパーソナルジム{gyms.length}選をご紹介しました。</p>
-            <p className="text-brand-muted leading-relaxed mb-4">ラグジュアリーな美容体験ならRIZAP WOMANがおすすめです。</p>
-            <p className="text-brand-muted leading-relaxed">まずは気になるジムの体験レッスンをご利用ください。</p>
+            <h2 className="text-2xl md:text-3xl font-bold text-brand-text mb-8 text-center">近隣エリアの掲載ジム</h2>
+            <div className="grid grid-cols-1 md:grid-cols-2 gap-6">
+              {nearby.map((a) => (
+                <Link key={a.slug} href={`/areas/${a.slug}/`} className="block bg-white rounded-xl p-6 border border-line hover:shadow-lg transition">
+                  <h3 className="font-bold text-brand-text mb-2">{a.name}の女性向けパーソナルジム</h3>
+                  <p className="text-sm text-brand-muted">{a.note}</p>
+                </Link>
+              ))}
+            </div>
           </div>
         </section>
 
@@ -124,8 +98,8 @@ export default function DaikanyamaPage() {
 
         <section className="py-16 bg-gradient-to-r from-accent to-accent-dark text-white">
           <div className="max-w-4xl mx-auto px-6 lg:px-8 text-center">
-            <h2 className="text-2xl font-bold mb-4">まずは無料カウンセリングから</h2>
-            <p className="text-white/80 mb-8">複数のジムを比較し、ご自身に合ったジムをお選びください。</p>
+            <h2 className="text-2xl font-bold mb-4">ほかのエリアから探す</h2>
+            <p className="text-white/80 mb-8">通勤・通学の動線上にあるエリアもあわせてご確認ください。</p>
             <Link href="/ranking/" className="inline-block bg-white text-accent px-10 py-4 text-sm font-bold rounded-full hover:bg-accent-tint transition-all">おすすめランキングを見る</Link>
           </div>
         </section>

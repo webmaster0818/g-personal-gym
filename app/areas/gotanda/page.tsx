@@ -17,7 +17,7 @@ export const metadata: Metadata = {
 }
 
 const nearby = [
-  { slug: 'meguro', name: '目黒', note: '当サイト掲載 2店' },
+  { slug: 'meguro', name: '目黒', note: '当サイト掲載 1店' },
   { slug: 'oimachi', name: '大井町', note: '当サイト掲載 3店' },
 ]
 

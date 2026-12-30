@@ -13,25 +13,12 @@ import type { Metadata } from 'next'
 
 export const metadata: Metadata = {
   ...pageUrlMeta('/areas/meguro/'),
-  title: '目黒の女性専用パーソナルジムおすすめ2選｜料金比較',
-  description: '目黒のおすすめ女性専用パーソナルジム2選を比較しています。UNDEUX SUPERBODY・Bodiesの料金・口コミ・特徴を掲載しています。',
+  title: '目黒の女性専用パーソナルジムおすすめ1選｜料金比較',
+  description: '目黒の女性専用パーソナルジム、UNDEUX SUPERBODY 目黒スタジオを掲載しています。目黒駅徒歩1分、月2回21,300円〜（税込）、体験0円です。料金・住所・営業時間は2026年12月30日に公式サイトで確認しました。',
   keywords: '女性専用パーソナルジム,目黒,おすすめ,料金,比較,ダイエット,ボディメイク',
 }
 
 const gyms = [
-  {
-    name: 'Bodies 目黒店',
-    price: '月会費 5,970円〜（税込）',
-    trial: '無料体験あり',
-    features: ['女性専用', 'サーキットトレーニング', 'ゲルマニウム温浴', '駅直結', 'リーズナブル'],
-    description: 'ABCクッキングスタジオが手がける女性専用フィットネスです。1回30分のサーキットトレーニングで効率的に運動できます。ゲルマニウム温浴も利用可能です。目黒駅直結で雨の日も安心です。',
-    access: 'JR「目黒駅」直結',
-    address: '東京都品川区上大崎（目黒駅直結）',
-    popularPlan: { name: 'レギュラー会員', description: 'サーキットトレーニング＋ゲルマニウム温浴が使い放題です。', price: '月会費 5,970円〜（税込）' },
-    options: ['ゲルマニウム温浴', 'サーキットトレーニング', 'ランニング', 'ヨガプログラム'],
-    userProfile: { ageRange: '20代〜50代', genderRatio: '女性100%', purpose: ['健康維持', '運動習慣', 'リラックス', 'ダイエット'] },
-    basicInfo: { hours: '10:00〜21:00', closed: '施設定休日に準ずる', facilities: ['サーキットエリア', 'ゲルマニウム温浴', 'ロッカー'] },
-  },
   {
     name: 'UNDEUX SUPERBODY 目黒スタジオ',
     officialUrl: 'https://www.diet-undeux.jp/studio/meguro/',
@@ -49,9 +36,9 @@ const gyms = [
 ]
 
 const faqs = [
-  { question: '目黒で女性専用のパーソナルジムはありますか？', answer: 'はい、目黒エリアにはBodies、UNDEUX SUPERBODYなどの女性専用パーソナルジムがあります。いずれも目黒駅から徒歩圏内です。' },
-  { question: '目黒のパーソナルジムの料金相場はいくらですか？', answer: '目黒エリアでは、Bodiesが月5,970円〜、UNDEUX SUPERBODYが月額制のスタンダードプラン月2回 21,300円〜（税込）です。' },
-  { question: '目黒駅直結のジムはありますか？', answer: 'Bodies目黒店は目黒駅直結で、雨の日でも濡れずに通えます。月会費5,970円〜のリーズナブルな料金で、ゲルマニウム温浴も利用可能です。' },
+  { question: '目黒で女性専用のパーソナルジムはありますか？', answer: '当サイトで目黒エリアに掲載しているのは、女性専用のUNDEUX SUPERBODY 目黒スタジオです。目黒駅から徒歩1分です。以前掲載していたBodies 目黒店は、公式のスタジオ一覧に掲載がないため（2026年12月30日確認）、掲載を終了しました。' },
+  { question: '目黒のパーソナルジムの料金はいくらですか？', answer: 'UNDEUX SUPERBODY 目黒スタジオは月額制で、スタンダードプランが月2回21,300円・月4回34,800円・月8回69,600円、コミットプランが月6回79,200円です（いずれも税込・2026年12月30日に公式サイトで確認）。平日9〜18時に通うDAY会員は、月4回30,300円・月8回60,600円です。' },
+  { question: '体験は受けられますか？', answer: 'UNDEUX SUPERBODY 目黒スタジオでは、約60分の体験トレーニングを0円で受けられます（2026年12月30日に公式サイトで確認）。' },
 ]
 
 export default function MeguroPage() {
@@ -62,7 +49,7 @@ export default function MeguroPage() {
       <main data-reveal className="pt-16 bg-white">
         <section className="bg-gradient-to-br from-ivory via-ivory to-sand py-12 md:py-16">
           <div className="max-w-4xl mx-auto px-6 lg:px-8">
-            <p className="text-accent text-xs mb-2">更新日 2026年11月29日</p>
+            <p className="text-accent text-xs mb-2">更新日 2026年12月30日</p>
             <h1 className="text-2xl md:text-3xl lg:text-4xl font-bold text-brand-text mb-4">
               目黒の女性専用パーソナルジム<br className="hidden md:block" />おすすめ{gyms.length}選・料金比較
             </h1>
@@ -111,7 +98,7 @@ export default function MeguroPage() {
           <div className="max-w-4xl mx-auto px-6 lg:px-8">
             <h2 className="text-2xl font-bold text-brand-text mb-6 text-center">まとめ</h2>
             <p className="text-brand-muted leading-relaxed mb-4">目黒エリアの女性向けパーソナルジム{gyms.length}選をご紹介しました。</p>
-            <p className="text-brand-muted leading-relaxed mb-4">食事管理重視ならUNDEUX SUPERBODY、手軽に始めるならBodiesがおすすめです。</p>
+            <p className="text-brand-muted leading-relaxed mb-4">UNDEUX SUPERBODY 目黒スタジオは、月2回から通えるスタンダードプランと、栄養士の食事サポートが付くコミットプランを選べます。</p>
             <p className="text-brand-muted leading-relaxed">まずは気になるジムの体験レッスンをご利用ください。</p>
           </div>
         </section>

@@ -13,25 +13,12 @@ import type { Metadata } from 'next'
 
 export const metadata: Metadata = {
   ...pageUrlMeta('/areas/akihabara/'),
-  title: '秋葉原の女性専用パーソナルジムおすすめ2選｜料金比較',
-  description: '秋葉原のおすすめ女性専用パーソナルジム2選を比較しています。24/7 Workout 秋葉原・神田店は月4回33,440円〜（税込）、7:00〜24:00に利用できます。料金と設備は2026年12月26日に公式サイトで確認しました。',
+  title: '秋葉原の女性向けパーソナルジムおすすめ1選｜料金比較',
+  description: '秋葉原エリアの女性も通えるパーソナルジムを掲載しています。24/7 Workout 秋葉原・神田店は月4回33,440円〜（税込）、7:00〜24:00に利用できます。料金と設備は2026年12月30日に公式サイトで確認しました。',
   keywords: '女性専用パーソナルジム,秋葉原,おすすめ,料金,比較,ダイエット,ボディメイク',
 }
 
 const gyms = [
-  {
-    name: 'Bodies 丸の内店',
-    price: '月会費 5,970円〜（税込）',
-    trial: '無料体験あり',
-    features: ['女性専用', 'サーキットトレーニング', 'ゲルマニウム温浴', '月額制'],
-    description: '女性専用のフィットネスです。1回30分のサーキットトレーニングで効率的に運動できます。2026年12月26日の時点で、公式のスタジオ一覧に丸の内・秋葉原の店舗は掲載されていません。ご利用の前に公式サイトで店舗をご確認ください。',
-    access: '確認できません（公式のスタジオ一覧に丸の内・秋葉原の店舗の掲載なし・2026年12月26日確認）',
-    address: '確認できません（公式のスタジオ一覧に掲載なし・2026年12月26日確認）',
-    popularPlan: { name: 'レギュラー会員', description: 'サーキットトレーニング＋ゲルマニウム温浴が使い放題です。', price: '月会費 5,970円〜（税込）' },
-    options: ['ゲルマニウム温浴', 'サーキットトレーニング', 'ランニング', 'ヨガプログラム'],
-    userProfile: { ageRange: '20代〜50代', genderRatio: '女性100%', purpose: ['健康維持', '運動習慣', 'リラックス', 'ダイエット'] },
-    basicInfo: { hours: '10:00〜21:00', closed: '施設定休日に準ずる', facilities: ['サーキットエリア', 'ゲルマニウム温浴', 'ロッカー'] },
-  },
   {
     name: '24/7 Workout 秋葉原・神田店',
     officialUrl: 'https://247-sports.jp/workout/gym/kantou/tokyo/akihabarakanda.html',
@@ -49,10 +36,10 @@ const gyms = [
 ]
 
 const faqs = [
-  { question: '秋葉原で女性専用のパーソナルジムはありますか？', answer: '当サイトでは、秋葉原エリアで女性専用のパーソナルジムを確認できていません。24/7 Workout 秋葉原・神田店は完全個室のマンツーマンですが、公式の店舗ページに女性専用の記載はありません。女性専用フィットネスのBodiesは、公式のスタジオ一覧に丸の内・秋葉原の店舗の掲載がありません（2026年12月26日確認）。' },
-  { question: '秋葉原のパーソナルジムの料金はいくらですか？', answer: '24/7 Workout 秋葉原・神田店は、固定プランが月4回33,440円・月8回65,120円、フリープランが月4回36,784円・月8回71,632円です（いずれも税込・1回50分・入会金不要・2026年12月26日に公式サイトで確認）。' },
+  { question: '秋葉原で女性専用のパーソナルジムはありますか？', answer: '当サイトでは、秋葉原エリアで女性専用のパーソナルジムを確認できていません。24/7 Workout 秋葉原・神田店は完全個室のマンツーマンですが、公式の店舗ページに女性専用の記載はありません。以前掲載していたBodies 丸の内店は、公式のスタジオ一覧に掲載がないため（2026年12月30日確認）、掲載を終了しました。' },
+  { question: '秋葉原のパーソナルジムの料金はいくらですか？', answer: '24/7 Workout 秋葉原・神田店は、固定プランが月4回33,440円・月8回65,120円、フリープランが月4回36,784円・月8回71,632円です（いずれも税込・1回50分・入会金不要・2026年12月30日に公式サイトで確認）。' },
   { question: '秋葉原で夜遅くまで営業しているジムはどこですか？', answer: '24/7 Workout 秋葉原・神田店の対応時間は7:00〜24:00です。トレーナーの勤務時間によって変動する場合があります。' },
-  { question: '手ぶらで通えますか？', answer: '24/7 Workoutでは、ウェア・靴下・シューズ・タオルなどを借りられます。シャワールームもあります（2026年12月26日に公式サイトで確認）。' },
+  { question: '手ぶらで通えますか？', answer: '24/7 Workoutでは、ウェア・靴下・シューズ・タオルなどを借りられます。シャワールームもあります（2026年12月30日に公式サイトで確認）。' },
 ]
 
 export default function AkihabaraPage() {
@@ -63,9 +50,9 @@ export default function AkihabaraPage() {
       <main data-reveal className="pt-16 bg-white">
         <section className="bg-gradient-to-br from-ivory via-ivory to-sand py-12 md:py-16">
           <div className="max-w-4xl mx-auto px-6 lg:px-8">
-            <p className="text-accent text-xs mb-2">更新日 2026年12月26日</p>
+            <p className="text-accent text-xs mb-2">更新日 2026年12月30日</p>
             <h1 className="text-2xl md:text-3xl lg:text-4xl font-bold text-brand-text mb-4">
-              秋葉原の女性専用パーソナルジム<br className="hidden md:block" />おすすめ{gyms.length}選・料金比較
+              秋葉原の女性向けパーソナルジム<br className="hidden md:block" />おすすめ{gyms.length}選・料金比較
             </h1>
           </div>
         </section>
@@ -112,7 +99,7 @@ export default function AkihabaraPage() {
           <div className="max-w-4xl mx-auto px-6 lg:px-8">
             <h2 className="text-2xl font-bold text-brand-text mb-6 text-center">まとめ</h2>
             <p className="text-brand-muted leading-relaxed mb-4">秋葉原エリアの女性向けパーソナルジム{gyms.length}選をご紹介しました。</p>
-            <p className="text-brand-muted leading-relaxed mb-4">24/7 Workout 秋葉原・神田店は、月4回33,440円（税込）からの月額制で、7:00〜24:00に利用できます。Bodiesは、公式のスタジオ一覧に丸の内・秋葉原の店舗の掲載がないため、ご利用の前に公式サイトをご確認ください。</p>
+            <p className="text-brand-muted leading-relaxed mb-4">24/7 Workout 秋葉原・神田店は、月4回33,440円（税込）からの月額制で、7:00〜24:00に利用できます。公式の店舗ページに女性専用の記載はないため、女性専用のジムを希望する方は近隣エリアの掲載ジムもあわせてご確認ください。</p>
             <p className="text-brand-muted leading-relaxed">まずは気になるジムの体験レッスンをご利用ください。</p>
           </div>
         </section>
