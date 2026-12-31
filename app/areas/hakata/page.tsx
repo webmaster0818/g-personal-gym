@@ -11,7 +11,7 @@ import { WhyWomenOnly } from '@/components/WhyWomenOnly'
 import { pageUrlMeta } from '@/lib/seo'
 import type { Metadata } from 'next'
 
-// 掲載ジムは 2026年11月20日 に各公式の店舗ページで確認（女性専用の明記・住所・営業時間・料金）
+// 掲載ジムは 2026年12月31日 に各公式の店舗ページで確認（女性専用の明記・住所・営業時間・料金）
 // - UNDEUX SUPERBODY 博多スタジオ https://www.diet-undeux.jp/studio/hakata
 // - ビーコンセプト 博多店 https://b-concept.tokyo/clublist/hakata/ （店舗一覧 https://b-concept.tokyo/clublist/ にも掲載）
 // 博多駅周辺の他の候補（比較サイト掲載のみで公式に女性専用の明記を確認できないもの）は掲載していない
@@ -19,7 +19,7 @@ import type { Metadata } from 'next'
 export const metadata: Metadata = {
   ...pageUrlMeta('/areas/hakata/'),
   title: '博多の女性専用パーソナルジム2選｜博多駅徒歩5〜6分・公式料金と1回あたりの費用',
-  description: '博多駅周辺の女性専用パーソナルジム2選（UNDEUX SUPERBODY 博多スタジオ・ビーコンセプト 博多店）を、各公式サイトの店舗ページで確認した料金・営業時間・アクセスで比較しています。公式料金から計算した1回あたりの費用も掲載しています（2026年11月20日確認）。',
+  description: '博多駅周辺の女性専用パーソナルジム2選（UNDEUX SUPERBODY 博多スタジオ・ビーコンセプト 博多店）を、各公式サイトの店舗ページで確認した料金・営業時間・アクセスで比較しています。公式料金から計算した1回あたりの費用も掲載しています（2026年12月31日確認）。',
   keywords: '女性専用パーソナルジム,博多,博多駅,福岡,料金,比較,ダイエット',
 }
 
@@ -63,7 +63,7 @@ const perSession = [
 const yen = (n: number) => Math.round(n).toLocaleString()
 
 const faqs = [
-  { question: '博多で女性専用のパーソナルジムはどこですか？', answer: '公式サイトで女性専用と確認できたのは、UNDEUX SUPERBODY 博多スタジオ（博多駅徒歩6分）とビーコンセプト 博多店（地下鉄七隈線 博多駅徒歩5分）の2店です（2026年11月20日確認）。' },
+  { question: '博多で女性専用のパーソナルジムはどこですか？', answer: '公式サイトで女性専用と確認できたのは、UNDEUX SUPERBODY 博多スタジオ（博多駅徒歩6分）とビーコンセプト 博多店（地下鉄七隈線 博多駅徒歩5分）の2店です（2026年12月31日確認）。' },
   { question: '博多のパーソナルジムの料金の目安はいくらですか？', answer: 'UNDEUX SUPERBODY 博多スタジオは月額制で、ALL会員の月4回が32,000円、平日日中のDAY会員の月4回が27,500円です。ビーコンセプト 博多店は太ももダイエットプログラムが89,842円×2ヶ月（18回）です（いずれも税込・公式サイト記載）。' },
   { question: '1回あたりで比べるといくらですか？', answer: `公式料金を回数で割ると、UNDEUX SUPERBODY 博多スタジオは1回約${yen(27500 / 4)}〜${yen(18900 / 2)}円、ビーコンセプト 博多店は18回で計算して1回約${yen(179685 / 18)}円です。プランの内容（食事管理・時間帯・期間）が異なるため、総額と内容をあわせて比較してください。` },
   { question: '朝早く・夜遅くに通えるジムはありますか？', answer: '公式の営業時間は、ビーコンセプト 博多店が7:00〜23:00、UNDEUX SUPERBODY 博多スタジオが8:00〜22:00（不定休）です。UNDEUX SUPERBODYのDAY会員は平日9〜18時のみの利用です。' },
@@ -79,7 +79,7 @@ export default function HakataPage() {
       <main data-reveal className="pt-16 bg-white">
         <section className="bg-gradient-to-br from-ivory via-ivory to-sand py-12 md:py-16">
           <div className="max-w-4xl mx-auto px-6 lg:px-8">
-            <p className="text-accent text-xs mb-2">更新日 2026年11月20日</p>
+            <p className="text-accent text-xs mb-2">更新日 2026年12月31日</p>
             <h1 className="text-2xl md:text-3xl lg:text-4xl font-bold text-brand-text mb-4">
               博多の女性専用パーソナルジム<br className="hidden md:block" />{gyms.length}選・料金比較
             </h1>
@@ -98,7 +98,7 @@ export default function HakataPage() {
         <section className="py-12 bg-white">
           <div className="max-w-4xl mx-auto px-6 lg:px-8">
             <p className="text-brand-muted leading-relaxed mb-6">本ページはG-PersonalGym編集部が作成しています。</p>
-            <p className="text-brand-muted leading-relaxed mb-6">博多駅周辺で、公式サイトに「女性専用」と明記されているパーソナルジムは、当サイトの確認でUNDEUX SUPERBODY 博多スタジオとビーコンセプト 博多店の{gyms.length}店です。どちらも住所は博多区博多駅前3丁目で、公式の案内では駅から徒歩5〜7分です。月額制で回数を選ぶならUNDEUX SUPERBODY、太もも・下半身に絞った2ヶ月のコースならビーコンセプトという違いがあります。掲載情報は2026年11月20日に各公式サイトの店舗ページで確認したものです。</p>
+            <p className="text-brand-muted leading-relaxed mb-6">博多駅周辺で、公式サイトに「女性専用」と明記されているパーソナルジムは、当サイトの確認でUNDEUX SUPERBODY 博多スタジオとビーコンセプト 博多店の{gyms.length}店です。どちらも住所は博多区博多駅前3丁目で、公式の案内では駅から徒歩5〜7分です。月額制で回数を選ぶならUNDEUX SUPERBODY、太もも・下半身に絞った2ヶ月のコースならビーコンセプトという違いがあります。掲載情報は2026年12月31日に各公式サイトの店舗ページで確認したものです。</p>
             <p className="text-brand-muted leading-relaxed mb-6">比較サイトで博多の女性向けとして紹介されているジムでも、公式サイトで女性専用の明記を確認できなかったものは掲載していません。</p>
           </div>
         </section>
@@ -119,7 +119,7 @@ export default function HakataPage() {
         <section className="py-16 bg-white">
           <div className="max-w-4xl mx-auto px-6 lg:px-8">
             <h2 className="text-2xl md:text-3xl font-bold text-brand-text mb-4 text-center">公式料金から計算した1回あたりの費用</h2>
-            <p className="text-brand-light text-xs text-center mb-8">2026年11月20日・各公式サイトの店舗ページの料金（税込）を回数で割った当サイトの計算です。入会金・キャンペーンは含みません。</p>
+            <p className="text-brand-light text-xs text-center mb-8">2026年12月31日・各公式サイトの店舗ページの料金（税込）を回数で割った当サイトの計算です。入会金・キャンペーンは含みません。</p>
             <div className="overflow-x-auto">
               <table className="w-full text-sm border-collapse">
                 <thead>

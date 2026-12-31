@@ -14,7 +14,7 @@ import type { Metadata } from 'next'
 export const metadata: Metadata = {
   ...pageUrlMeta('/areas/chiba/'),
   title: '千葉の女性専用パーソナルジムおすすめ4選｜料金比較',
-  description: '千葉のおすすめ女性専用パーソナルジム4選を比較しています。OUTLINE・UNDEUX SUPERBODY・Reborn Myselfなど人気ジムの料金・口コミ・特徴を掲載しています。',
+  description: '千葉駅から通えるパーソナルジム4店の料金を公式サイトで確認しました。リボーンマイセルフは月4回19,800円（30分制）、UNDEUX SUPERBODYは月4回32,000円、OUTLINEは16回184,800円〜です（税込・2026年12月31日確認）。',
   keywords: '女性専用パーソナルジム,千葉,おすすめ,料金,比較,ダイエット,ボディメイク',
 }
 
@@ -24,14 +24,14 @@ const gyms = [
     officialUrl: 'https://www.outline-gym.com/gym/chiba',
     price: '16回 184,800円〜（税込）',
     trial: '無料カウンセリング',
-    features: ['女性専用', '完全個室', '生涯サポート無料', 'ベビーサークル完備', '女性特化マシン'],
+    features: ['女性専用', '完全個室', '生涯サポート無料', 'ベビーサークル完備'],
     description: '生涯無料アフターサポートが最大の特徴です。千葉駅から徒歩圏内の好立地です。完全個室・ベビーサークル完備で産後ママも安心です。千葉エリアでコスパ重視なら最有力候補です。',
     access: 'JR「千葉駅」徒歩5分',
     address: '千葉県千葉市中央区新田町4-25 パルサンライト605号室',
     popularPlan: { name: '16回コース', description: '完全個室でのマンツーマントレーニングです。卒業後も生涯無料のアフターサポートを受けられます。', price: '16回 184,800円〜（税込）' },
     options: ['生涯無料アフターサポート', 'ベビーサークル完備', 'ウェアレンタル無料', 'よもぎ蒸し', '高級アミノ酸提供'],
     userProfile: { ageRange: '20代〜40代が中心', genderRatio: '女性100%', purpose: ['ダイエット', 'ボディメイク', '産後ダイエット', 'リバウンド防止'] },
-    basicInfo: { hours: '9:00〜23:00', closed: '不定休', facilities: ['完全個室', 'ベビーサークル', '女性専用マシン'] },
+    basicInfo: { hours: '9:00〜23:00', closed: '不定休', facilities: ['完全個室', 'ベビーサークル'] },
   },
   {
     name: 'UNDEUX SUPERBODY 千葉スタジオ',
@@ -50,39 +50,39 @@ const gyms = [
   {
     name: 'リボーンマイセルフ 千葉店',
     officialUrl: 'https://www.shapes-international.co.jp/store/chiba-ekimae/',
-    price: '入会金22,000円＋コース料金',
-    trial: '無料カウンセリング',
+    price: '30分制 月4回 19,800円・月8回 35,200円（税込）',
+    trial: '無料体験（約90分）',
     features: ['女性専用', '女性トレーナーのみ', '産後ダイエット対応'],
-    description: '女性専用のダイエットジムです。トレーナーも全員女性です。公式サイトは「全国30箇所以上で…実践し続けて10年以上」、独自メソッドは「10年の歴史と2万人以上の豊富な会員データをもとに」体系化したと案内しています（2026年11月4日 shapes-international.co.jp で確認）。千葉エリアで女性トレーナーのみのジムを探している方に最適です。',
+    description: '女性専用のダイエットジムです。トレーナーも全員女性です。千葉店は30分制の月額プランで、平日12〜16時のデイタイムは月4回15,840円（税込）です。公式サイトは累計27,095名（2026年11月1日時点）と案内しています。入会金22,000円は初回限定キャンペーンで0円です。千葉エリアで女性トレーナーのみのジムを探している方に最適です。',
     access: 'JR「千葉駅」徒歩3分',
     address: '千葉県千葉市中央区富士見2-5-15 塚本千葉第三ビル3階',
-    popularPlan: { name: 'ダイエットコース', description: '公式サイトによると、10年の歴史と2万人以上の会員データをもとにしたオリジナルメソッドです。女性トレーナーによるマンツーマン指導します。', price: '入会金22,000円＋コース料金' },
-    options: ['ウェアレンタル無料'],
+    popularPlan: { name: '30分制の月額プラン', description: '月2回・4回・6回・8回から選べます。女性トレーナーがマンツーマンで指導します。', price: '30分制 月4回 19,800円・月8回 35,200円（税込）' },
+    options: ['ウェア・タオル無料', '平日12〜16時のデイタイム料金あり', 'お子様連れの入店は不可'],
     userProfile: { ageRange: '20代〜50代', genderRatio: '女性100%', purpose: ['ダイエット', 'ブライダル', '産後ダイエット', '部分痩せ'] },
-    basicInfo: { hours: '平日10:00〜22:00／土祝9:00〜20:00', closed: '公式サイトでご確認ください', facilities: ['ロッカー', 'ウェアレンタル'] },
+    basicInfo: { hours: '平日10:00〜22:00／土祝9:00〜20:00', closed: '日曜日', facilities: ['ロッカー', 'ウェアレンタル'] },
   },
   {
     name: '24/7 Workout 千葉店',
     officialUrl: 'https://247-sports.jp/workout/gym/kantou/chiba/chiba.html',
-    price: '2ヶ月16回 257,400円〜（税込）',
+    price: '固定プラン 月額33,440円〜（月4回〜・税込）',
     trial: '無料カウンセリング',
-    features: ['女性専用プランあり', '完全個室', '深夜営業', '3食食べるダイエット', '全額返金保証'],
-    description: '「3食食べて痩せる」がコンセプトの大手パーソナルジムです。千葉駅近くで深夜24時まで営業しています。全額返金保証付きで安心して始められます。',
-    access: 'JR「千葉駅」徒歩5分',
+    features: ['月額制', '完全個室', '24時まで営業', '3食食べるダイエット', '手ぶらOK'],
+    description: '「3食食べて痩せる」がコンセプトの大手パーソナルジムです。曜日と時間を決めて通う固定プランと、予約を選べるフリープランがあり、入会金は不要です。営業時間は7:00〜24:00です。店舗ページに女性専用の記載はありません。',
+    access: '千葉駅 東口から7分',
     address: '千葉県千葉市中央区富士見2-9-13 WTC千葉富士見ビル9F',
-    popularPlan: { name: '2ヶ月コース', description: '3食食べながら理想の体型を目指します。マンツーマン指導16回です。', price: '2ヶ月16回 257,400円〜（税込）' },
-    options: ['全額返金保証', 'ウェアレンタル無料', '深夜24時まで営業', '食事指導付き'],
-    userProfile: { ageRange: '20代〜40代が中心', genderRatio: '女性100%', purpose: ['ダイエット', 'ボディメイク', '体力向上', '健康維持'] },
+    popularPlan: { name: '固定プラン', description: '曜日と時間を決めて月4・8・12・16回から通う月額制です。3食食べながら理想の体型を目指します。', price: '固定プラン 月額33,440円〜（月4回〜・税込）' },
+    options: ['フリープラン 月額36,784円〜', '一括プラン 1回10,450円〜', 'ウェア・シューズ・タオルのレンタル無料', '食事指導付き'],
+    userProfile: { ageRange: '20代〜40代が中心', genderRatio: '公式に女性専用の記載なし', purpose: ['ダイエット', 'ボディメイク', '体力向上', '健康維持'] },
     basicInfo: { hours: '7:00〜24:00', closed: '公式サイトでご確認ください', facilities: ['完全個室', 'シャワー', 'ロッカー'] },
   },
 ]
 
 const faqs = [
-  { question: '千葉で女性専用のパーソナルジムはありますか？', answer: 'はい、千葉エリアにはOUTLINE、UNDEUX SUPERBODY、リボーンマイセルフなど複数の女性専用パーソナルジムがあります。いずれも千葉駅から徒歩圏内です。' },
-  { question: '千葉のパーソナルジムの料金相場はいくらですか？', answer: 'OUTLINEは16回184,800円〜です。UNDEUX SUPERBODYは月額制で、スタンダードプラン月2回 18,900円〜（税込）です。' },
-  { question: '千葉で女性トレーナーのみのジムはどこですか？', answer: 'リボーンマイセルフ千葉店はトレーナーも全員女性です。男性トレーナーに抵抗がある方でも安心して通えます。公式サイトは2万人以上の会員データをもとにしたメソッドと案内しています。' },
-  { question: '千葉で食事指導が充実しているジムはどこですか？', answer: 'UNDEUX SUPERBODYは栄養士による食事管理があり、コミットプランでは初月に宅配食30食が無料です。リボーンマイセルフも食事指導が付いています。科学的な食事サポートを求めるなら24/7 Workoutもおすすめです。' },
-  { question: '千葉で子連れで通えるジムはどこですか？', answer: 'OUTLINE千葉店はベビーサークルを完備しており、お子様連れでも利用できます。' },
+  { question: '千葉で女性専用のパーソナルジムはありますか？', answer: 'はい、千葉エリアには公式に女性専用と記載があるジムとして、OUTLINE（千葉駅徒歩5分）、UNDEUX SUPERBODY（徒歩4分）、リボーンマイセルフ（徒歩3分）の3店があります。24/7 Workout 千葉店は店舗ページに女性専用の記載がありません（2026年12月31日確認）。' },
+  { question: '千葉のパーソナルジムの料金相場はいくらですか？', answer: '月4回の月額は、リボーンマイセルフ19,800円（1回30分）、UNDEUX SUPERBODY 32,000円（1回50分）、24/7 Workout 33,440円〜（1回50分）です。コース制のOUTLINEは16回184,800円〜です（いずれも税込・2026年12月31日に公式で確認）。' },
+  { question: '千葉で女性トレーナーのみのジムはどこですか？', answer: 'リボーンマイセルフ千葉店はトレーナーも全員女性です。男性トレーナーに抵抗がある方でも安心して通えます。' },
+  { question: '千葉で食事指導が充実しているジムはどこですか？', answer: 'UNDEUX SUPERBODYは栄養士による食事管理があり、コミットプランでは初月に宅配食30食が無料です。リボーンマイセルフも食事指導が付いています。24/7 Workoutは3食食べながら必要な栄養を取る食習慣のサポートを案内しています。' },
+  { question: '千葉で子連れで通えるジムはどこですか？', answer: 'OUTLINE千葉店はベビーサークルを完備しており、お子様連れでも利用できます。リボーンマイセルフはお子様連れの入店ができません（公式FAQ）。' },
 ]
 
 export default function ChibaPage() {
@@ -93,7 +93,7 @@ export default function ChibaPage() {
       <main data-reveal className="pt-16 bg-white">
         <section className="bg-gradient-to-br from-ivory via-ivory to-sand py-12 md:py-16">
           <div className="max-w-4xl mx-auto px-6 lg:px-8">
-            <p className="text-accent text-xs mb-2">更新日 2026年11月29日</p>
+            <p className="text-accent text-xs mb-2">更新日 2026年12月31日</p>
             <h1 className="text-2xl md:text-3xl lg:text-4xl font-bold text-brand-text mb-4">
               千葉の女性専用パーソナルジム<br className="hidden md:block" />おすすめ{gyms.length}選・料金比較
             </h1>
@@ -112,7 +112,7 @@ export default function ChibaPage() {
         <section className="py-12 bg-white">
           <div className="max-w-4xl mx-auto px-6 lg:px-8">
             <p className="text-brand-muted leading-relaxed mb-6">本ページはG-PersonalGym編集部が作成しています。</p>
-            <p className="text-brand-muted leading-relaxed mb-6">「千葉で女性専用のパーソナルジムを探している」「駅近で通いやすいジムが知りたい」という方のために、千葉エリアでおすすめの女性向けパーソナルジム{gyms.length}選をまとめました。</p>
+            <p className="text-brand-muted leading-relaxed mb-6">「千葉で女性専用のパーソナルジムを探している」「駅近で通いやすいジムが知りたい」という方のために、千葉エリアでおすすめの女性向けパーソナルジム{gyms.length}選をまとめました。料金は下の早見表で比べられます。</p>
             <div className="bg-ivory border-l-4 border-accent p-6 mb-8">
               <h2 className="text-lg font-bold text-brand-text mb-4">こんな人におすすめ</h2>
               <ul className="space-y-2 text-brand-muted">

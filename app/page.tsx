@@ -7,18 +7,11 @@ import ScrollReveal from '@/components/ScrollReveal'
 import { pageUrlMeta } from '@/lib/seo'
 import type { Metadata } from 'next'
 import { AREA_COUNT, BRAND_COUNT } from '@/lib/site'
-import { COST_MARKET_CHECKED, COURSE_ROWS, MONTHLY_ROWS, median, yen } from '@/data/costMarket'
+import { COST_MARKET_CHECKED, COURSE_ROWS, MONTHLY_ROWS, MARKET, median, perSession, yen } from '@/data/costMarket'
 
 export const metadata: Metadata = {
   ...pageUrlMeta('/'),
 }
-
-const topGyms = [
-  { name: 'ビーコンセプト（B CONCEPT）', feature: '下半身・太もも痩せ特化', price: '月々4,991円〜（税込・分割）', badge: '女性専用' },
-  { name: 'リボーンマイセルフ', feature: '女性トレーナーのみ在籍', price: '入会金22,000円＋コース料金', badge: '女性専用' },
-  { name: 'UNDEUX SUPERBODY', feature: '食事管理・宅配食付き', price: '月2回 月額18,200円〜／コミット 月額79,200円', badge: '女性専用' },
-  { name: 'OUTLINE（アウトライン）', feature: '完全個室・生涯サポート', price: '16回 184,800円〜（税込）', badge: '女性専用' },
-]
 
 const strengths = [
   {
@@ -79,10 +72,10 @@ const areas = [
 
 const faqs = [
   { question: '女性専用パーソナルジムとは何ですか？', answer: '女性専用パーソナルジムは、女性のみが利用できるパーソナルトレーニングジムです。女性トレーナーのみが在籍している場合も多く、女性特有の悩み（下半身太り、産後ダイエット、ブライダルダイエットなど）に特化したプログラムを提供しています。完全個室で人目を気にせずトレーニングに集中できます。' },
-  { question: 'パーソナルジムの料金相場はどのくらいですか？', answer: '女性専用パーソナルジムの2ヶ月コース（16回）の料金相場は約18万〜25万円（税込）です。入会金は主な掲載ブランドの公式で0円〜55,000円です（OUTLINE・BEYONDは0円、リボーンマイセルフは22,000円、かたぎり塾は確認した7店とも税込55,000円で当日入会の割引あり。2026年11月7日確認）。月額制のジムでは月1万〜6万円程度から通えるプランもあります。体験レッスンは無料〜5,000円程度で受けられます。' },
+  { question: 'パーソナルジムの料金相場はどのくらいですか？', answer: `掲載ジムの公式料金（税込・${COST_MARKET_CHECKED}確認）では、女性専用と公式にある${MARKET.womenCount}社の2ヶ月コース（16〜18回）は${yen(MARKET.womenMin)}〜${yen(MARKET.womenMax)}、月4回の月額制は男女共用を含む${MARKET.monthlyCount}社で${yen(MARKET.monthlyMin)}〜${yen(MARKET.monthlyMax)}です。入会金は主な掲載ブランドの公式で0円〜55,000円です（OUTLINE・BEYONDは0円、リボーンマイセルフは22,000円、かたぎり塾は確認した7店とも税込55,000円で当日入会の割引あり。2026年11月7日確認）。体験トレーニングは無料〜5,500円です。` },
   { question: '初心者でも大丈夫ですか？', answer: 'はい、大丈夫です。パーソナルジムは一人ひとりのレベルに合わせてトレーニングメニューを組むため、運動が苦手な方や初心者の方こそおすすめです。トレーナーがマンツーマンで丁寧に指導してくれるので安心です。' },
   { question: '食事制限は厳しいですか？', answer: 'ジムによって異なります。ビーコンセプトは医師監修の食事指導、UNDEUX SUPERBODYは栄養士による食事管理があり、コミットプランでは初月に宅配食30食が無料です。無理な食事制限ではなく、栄養バランスの取れた食生活を指導するジムがほとんどです。' },
-  { question: '子連れでも通えるジムはありますか？', answer: 'はい、あります。ビーコンセプトは託児所費用を最大1,000円/回まで補助しています。OUTLINEは公式で「お子さま連れOK」としており、よくある質問では「ベビーサークルなどを準備」と案内しています（2026年11月12日に公式で確認）。リボーンマイセルフも一部店舗で託児サービスを提供しています。' },
+  { question: '子連れでも通えるジムはありますか？', answer: 'はい、あります。ビーコンセプトは託児所費用を最大1,000円/回まで補助しています。OUTLINEは公式で「お子さま連れOK」としており、よくある質問では「ベビーサークルなどを準備」と案内しています（2026年11月12日に公式で確認）。' },
   { question: 'リバウンドを防ぐにはどうすればよいですか？', answer: 'OUTLINEは卒業後の「生涯サポート」を無料で案内しており、コース修了後もLINEで相談できます（2026年11月12日に公式で確認）。多くのジムでは卒業後のリバウンド防止プログラムや、食事管理のフォローアップが含まれています。' },
   { question: '体験レッスンでは何をしますか？', answer: 'カウンセリング（目標・悩みのヒアリング）→ 体組成測定 → 実際のトレーニング体験 → 今後のプラン提案、という流れが一般的です。所要時間は60〜90分程度です。無料カウンセリングのみのジムもあります。' },
   { question: 'ウェアやシューズは必要ですか？', answer: 'ほとんどの女性専用パーソナルジムでは、ウェア・タオル・シューズなどのレンタルが無料です。手ぶらで通えるジムがほとんどなので、仕事帰りにも気軽に立ち寄れます。' },
@@ -130,6 +123,65 @@ function TopAnswer() {
   )
 }
 
+// TOP の比較表（2026-12-31）。料金は data/costMarket.ts の女性専用ジムの行から組み立てる（手で数字を書かない）。
+// joinFee・trial は公式の料金ページ／店舗ページの記載（COST_MARKET_CHECKED に確認）。
+const WOMEN_GYMS = [
+  { name: 'リボーンマイセルフ', href: '/brands/reborn-myself/', minutes: '30分制', joinFee: '22,000円（初回限定キャンペーンで0円）', trial: '無料体験' },
+  { name: 'BARE FITNESS studio', href: '', minutes: '50分', joinFee: '不要', trial: '3,000円' },
+  { name: 'UNDEUX SUPERBODY', href: '/brands/undeux/', minutes: '50分', joinFee: '料金ページに記載なし', trial: '体験0円' },
+  { name: 'ビーコンセプト', href: '/brands/b-concept/', minutes: '', joinFee: '0円', trial: '無料カウンセリング' },
+  { name: 'OUTLINE', href: '/brands/outline/', minutes: '', joinFee: '0円', trial: '無料体験' },
+  { name: 'AGLAIA', href: '', minutes: '', joinFee: '33,000円', trial: '5,500円' },
+]
+const range = (low: number, high?: number) => (high ? `${low.toLocaleString('ja-JP')}〜${yen(high)}` : yen(low))
+const womenRows = WOMEN_GYMS.map((g) => {
+  const c = COURSE_ROWS.find((r) => r.women && r.name === g.name)
+  const m = MONTHLY_ROWS.find((r) => r.women && r.name === g.name)
+  const units = [
+    ...(m ? [{ label: g.minutes ? `月4回・${g.minutes}` : '月4回', low: perSession(m.low, 4), high: m.high ? perSession(m.high, 4) : undefined }] : []),
+    ...(c && c.sessions ? [{ label: `2ヶ月${c.sessions}回`, low: perSession(c.low, c.sessions), high: c.high ? perSession(c.high, c.sessions) : undefined }] : []),
+  ]
+  return { ...g, c, m, units, min: Math.min(...units.map((u) => u.low)) }
+}).sort((a, b) => a.min - b.min)
+
+function WomenComparison() {
+  return (
+    <section className="py-10 md:py-14 bg-white border-b border-line" id="comparison">
+      <div className="max-w-5xl mx-auto px-4 lg:px-8">
+        <h2 className="font-serif text-2xl md:text-[1.75rem] leading-snug text-ink mb-3">女性専用パーソナルジム{womenRows.length}社の料金比較</h2>
+        <p className="text-ink-soft text-sm leading-relaxed mb-5">公式サイトに女性専用と記載があり、料金を確認できた{womenRows.length}社です（税込・{COST_MARKET_CHECKED}確認）。1回あたりの料金が安い順に並べており、おすすめの順位ではありません。</p>
+        <div className="overflow-x-auto rounded-xl border border-line">
+          <table className="w-full border-collapse text-sm bg-white min-w-[680px]">
+            <thead>
+              <tr className="border-b-2 border-accent/30 text-left text-ink">
+                <th className="px-3 py-3 font-semibold">ジム</th>
+                <th className="px-3 py-3 font-semibold">1回あたり</th>
+                <th className="px-3 py-3 font-semibold">月4回の月額</th>
+                <th className="px-3 py-3 font-semibold">2ヶ月コース総額</th>
+                <th className="px-3 py-3 font-semibold">入会金</th>
+                <th className="px-3 py-3 font-semibold">体験</th>
+              </tr>
+            </thead>
+            <tbody>
+              {womenRows.map((r, i) => (
+                <tr key={r.name} className={`border-b border-line last:border-0 align-top ${i % 2 === 1 ? 'bg-ivory/60' : 'bg-white'}`}>
+                  <th scope="row" className="px-3 py-3 text-left font-medium text-ink min-w-[7.5rem]">{r.href ? <Link href={r.href} className="text-accent underline underline-offset-2">{r.name}</Link> : r.name}</th>
+                  <td className="px-3 py-3 text-ink">{r.units.map((u) => (<span key={u.label} className="block"><strong>{range(u.low, u.high)}</strong><span className="block text-xs text-ink-faint">{u.label}</span></span>))}</td>
+                  <td className="px-3 py-3 text-ink-soft">{r.m ? range(r.m.low, r.m.high) : '—'}</td>
+                  <td className="px-3 py-3 text-ink-soft">{r.c ? `${range(r.c.low, r.c.high)}（${r.c.sessions}回）` : '—'}</td>
+                  <td className="px-3 py-3 text-ink-soft">{r.joinFee}</td>
+                  <td className="px-3 py-3 text-ink-soft">{r.trial}</td>
+                </tr>
+              ))}
+            </tbody>
+          </table>
+        </div>
+        <p className="text-ink-faint text-xs mt-3 leading-relaxed">1回あたりは公式料金を回数で割った当サイトの計算です。店舗やプランで料金に差があるジムは幅で示しています。OUTLINEの184,800円（フルサポート）は、終了後に月2回以上・最低3ヶ月の継続が必要です。BARE FITNESS studioは2027年1月分からの料金です。「—」は当サイトの料金調査に該当プランがない項目です。各プランの内訳と出典、男女共用のジムを含む比較は<Link href="/cost/" className="text-accent underline underline-offset-2">料金相場ガイド</Link>に掲載しています。</p>
+      </div>
+    </section>
+  )
+}
+
 function SectionHeading({ en, title, lead }: { en: string; title: string; lead?: string }) {
   return (
     <div className="text-center max-w-2xl mx-auto mb-12 fade-up">
@@ -147,7 +199,7 @@ export default function Home() {
       <Navigation />
       <main>
         {/* Hero（画像を背景に敷き、その上にテキストを重ねるフルブリード構成） */}
-        <section className="relative overflow-hidden flex items-center min-h-[78vh] md:min-h-[680px]">
+        <section className="relative overflow-hidden flex items-center md:min-h-[560px]">
           {/* 背景画像 */}
           <Image
             src="/images/hero-trainer.webp"
@@ -160,27 +212,27 @@ export default function Home() {
           {/* 清潔感を保つ白の透明グラデーション（やや薄め・暗い被せなし・文字の可読性は確保） */}
           <div className="absolute inset-0 -z-10 bg-white/25 md:hidden" />
           <div className="absolute inset-0 -z-10 bg-gradient-to-t from-white via-white/35 to-white/25 md:bg-gradient-to-r md:from-white md:via-white/55 md:to-transparent" />
-          <div className="relative max-w-6xl mx-auto px-6 lg:px-8 w-full pt-28 pb-14 md:py-32">
+          <div className="relative max-w-6xl mx-auto px-6 lg:px-8 w-full pt-24 pb-10 md:py-24">
             <div className="max-w-xl fade-up">
               <p className="eyebrow mb-5">Women&rsquo;s Personal Gym Guide</p>
-              <h1 className="font-serif text-[2.1rem] sm:text-4xl md:text-[3rem] leading-[1.3] text-ink mb-6">
+              <h1 className="font-serif text-[2.1rem] sm:text-4xl md:text-[3rem] leading-[1.3] sm:leading-[1.3] md:leading-[1.3] text-ink mb-6">
                 女性専用パーソナルジムを<br />
                 <span className="text-accent">エリアと料金</span>から探す
               </h1>
               <p className="text-ink-soft text-[0.95rem] md:text-base leading-loose mb-9 max-w-lg">
-                当サイトは、「変わりたい」と考える女性のパーソナルジム選びを支援する比較サイトです。女性専用パーソナルジムだけを掲載しています。<strong>全国{AREA_COUNT}エリア</strong>から通える店舗を探せるほか、主要{BRAND_COUNT}ブランドの<strong>料金・入会金・体験の有無</strong>を独自調査でまとめました。順位をつけて比べたい方は<strong>おすすめランキング</strong>をご覧ください。
+                女性専用のジムを中心に、女性が利用できるパーソナルジムを掲載する比較サイトです。<strong>全国{AREA_COUNT}エリア</strong>から通える店舗を探せるほか、主要{BRAND_COUNT}ブランドの<strong>料金・入会金・体験の有無</strong>を独自調査でまとめました。
               </p>
               <div className="flex flex-col sm:flex-row gap-4">
                 <Link href="/ranking/" className="btn-primary text-sm md:text-base !px-9 !py-4 text-center">
                   おすすめランキングを見る
                 </Link>
-                <Link href="/guide/" className="btn-secondary text-sm md:text-base !px-9 !py-4 text-center">
-                  選び方ガイドを読む
-                </Link>
+                <a href="#comparison" className="btn-secondary text-sm md:text-base !px-9 !py-4 text-center">
+                  料金の比較表を見る
+                </a>
               </div>
               <div className="flex items-center gap-7 mt-10 text-ink-soft">
                 <div>
-                  <span className="font-display text-3xl text-accent leading-none">102</span>
+                  <span className="font-display text-3xl text-accent leading-none">{AREA_COUNT}</span>
                   <span className="text-xs ml-1.5">エリア対応</span>
                 </div>
                 <span className="w-px h-8 bg-line" />
@@ -192,6 +244,8 @@ export default function Home() {
             </div>
           </div>
         </section>
+
+        <WomenComparison />
 
         <TopAnswer />
 
@@ -212,42 +266,6 @@ export default function Home() {
                 </div>
               ))}
             </div>
-          </div>
-        </section>
-
-        {/* Gym Comparison */}
-        <section className="py-20 md:py-24 bg-white" id="comparison">
-          <div className="max-w-5xl mx-auto px-6 lg:px-8">
-            <SectionHeading
-              en="Comparison"
-              title="人気の女性専用ジムを比較"
-              lead="主要な女性専用パーソナルジム4社を、特徴と料金の目安で一覧にしました。"
-            />
-            <div className="fade-up overflow-x-auto rounded-2xl border border-line shadow-[0_18px_40px_-30px_rgba(38,34,30,0.3)]">
-              <table className="w-full border-collapse text-sm bg-white min-w-[640px]">
-                <thead>
-                  <tr className="border-b-2 border-accent/30">
-                    <th className="px-5 py-4 text-left font-semibold text-ink whitespace-nowrap">ジム名</th>
-                    <th className="px-5 py-4 text-left font-semibold text-ink whitespace-nowrap">特徴</th>
-                    <th className="px-5 py-4 text-left font-semibold text-ink whitespace-nowrap">料金目安</th>
-                    <th className="px-5 py-4 text-center font-semibold text-ink whitespace-nowrap">タイプ</th>
-                  </tr>
-                </thead>
-                <tbody>
-                  {topGyms.map((gym, i) => (
-                    <tr key={i} className={`border-b border-line last:border-0 ${i % 2 === 1 ? 'bg-ivory/60' : 'bg-white'}`}>
-                      <td className="px-5 py-4 font-medium text-ink whitespace-nowrap">{gym.name}</td>
-                      <td className="px-5 py-4 text-ink-soft">{gym.feature}</td>
-                      <td className="px-5 py-4 text-ink-soft whitespace-nowrap">{gym.price}</td>
-                      <td className="px-5 py-4 text-center">
-                        <span className="inline-block bg-accent-tint text-accent-dark text-xs px-3 py-1 rounded-full whitespace-nowrap">{gym.badge}</span>
-                      </td>
-                    </tr>
-                  ))}
-                </tbody>
-              </table>
-            </div>
-            <p className="text-ink-faint text-xs mt-4 text-right">※料金は税込・目安です。最新情報は各公式サイトでご確認ください。</p>
           </div>
         </section>
 
