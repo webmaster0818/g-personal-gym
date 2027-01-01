@@ -9,6 +9,7 @@ import { RelatedAreas } from '@/components/RelatedAreas'
 import { AreaContext } from '@/components/AreaContext'
 import { WhyWomenOnly } from '@/components/WhyWomenOnly'
 import { pageUrlMeta } from '@/lib/seo'
+import { COST_MARKET_CHECKED, MARKET, yen } from '@/data/costMarket'
 import type { Metadata } from 'next'
 
 export const metadata: Metadata = {
@@ -93,7 +94,7 @@ const gyms = [
 
 const faqs = [
   { question: '池袋で女性専用のパーソナルジムはどこがおすすめですか？', answer: 'OUTLINE 池袋店、UNDEUX SUPERBODY 池袋スタジオ、ビーコンセプト 池袋店が池袋で人気の女性向けパーソナルジムです。それぞれ特徴が異なるので、体験レッスンで比較するのがおすすめです。' },
-  { question: '池袋のパーソナルジムの料金相場はいくらですか？', answer: '池袋エリアの女性向けパーソナルジムの2ヶ月コース料金は約15万〜22万円です。月額制ならエクササイズコーチ池袋の月4回14,960円（税込・平日10〜17時のデイプラン）から通えます。' },
+  { question: '池袋のパーソナルジムの料金相場はいくらですか？', answer: `掲載店では、16〜18回のコースはビーコンセプト 池袋店が2ヶ月18回179,685円、OUTLINEが16回184,800円（通常220,000円・公式の料金ページの表示で、池袋店は店舗へ問い合わせ）、Lastyle 池袋東口本店が16回211,200円（1回13,200円で計算）です。月額制はエクササイズコーチ 池袋西口店が月4回17,600円（1回20分・平日10〜17時のデイプランは14,960円）、UNDEUX SUPERBODY 池袋スタジオが月4回34,800円（平日9〜18時のDAY会員は30,300円）です（税込・2027年1月1日に各公式サイトで確認）。当サイトが公式料金を確認した女性専用${MARKET.womenCount}社（ビーコンセプト・OUTLINE・リボーンマイセルフ）の2ヶ月コースは、店舗やプランにより${yen(MARKET.womenMin)}〜${yen(MARKET.womenMax)}です（税込・${COST_MARKET_CHECKED}確認）。` },
   { question: '初心者でも大丈夫ですか？', answer: 'はい、全ジムで初心者歓迎です。パーソナルジムはマンツーマン指導なので、運動経験がなくても安心して始められます。' },
   { question: '体験レッスンは無料で受けられますか？', answer: 'ジムによって異なります。無料カウンセリングや無料体験を実施しているジムも多いので、まずはお気軽にお問い合わせください。' },
   { question: '食事指導はありますか？', answer: 'ほとんどのパーソナルジムで食事指導が含まれています。LINEでの日々のサポートが一般的です。' },
@@ -111,7 +112,7 @@ export default function IkebukuroPage() {
       <main data-reveal className="pt-16 bg-white">
         <section className="bg-gradient-to-br from-ivory via-ivory to-sand py-12 md:py-16">
           <div className="max-w-4xl mx-auto px-6 lg:px-8">
-            <p className="text-accent text-xs mb-2">更新日 2026年12月9日</p>
+            <p className="text-accent text-xs mb-2">更新日 2027年1月1日</p>
             <h1 className="text-2xl md:text-3xl lg:text-4xl font-bold text-brand-text mb-4">
               池袋の女性専用パーソナルジム<br className="hidden md:block" />おすすめ{gyms.length}選・料金比較
             </h1>
@@ -155,13 +156,13 @@ export default function IkebukuroPage() {
             <div className="grid grid-cols-1 md:grid-cols-2 gap-6">
               <div className="bg-white rounded-xl p-6 border border-line">
                 <h3 className="font-bold text-brand-text mb-3">2ヶ月集中コース</h3>
-                <p className="text-3xl font-bold text-accent mb-2">15万〜22万円</p>
-                <p className="text-sm text-brand-muted">16回（週2回×2ヶ月）の一般的なコース料金です。入会金は掲載店の公式で0円〜50,000円（税抜）です。ビーコンセプト0円（太ももダイエットプログラム）〜38,500円、エクササイズコーチ19,800円、Lastyle 50,000円（税抜・キャンペーンで25,000円）。OUTLINE池袋店は店舗へ問い合わせ（2026年11月16日確認）。</p>
+                <p className="text-3xl font-bold text-accent mb-2">179,685円〜220,000円</p>
+                <p className="text-sm text-brand-muted">ビーコンセプト 池袋店は18回179,685円、OUTLINEは公式の料金ページで16回184,800円（フルサポート）／通常220,000円、Lastyle 池袋東口本店は16回211,200円（1回13,200円で計算）です（税込・2027年1月1日確認）。入会金はビーコンセプトの太ももダイエットプログラムが0円、エクササイズコーチが19,800円→初回限定キャンペーンで0円、Lastyleが通常55,000円→キャンペーンで27,500円です。OUTLINE 池袋店の料金と入会金は店舗への問い合わせが必要です。当サイトが公式料金を確認した女性専用{MARKET.womenCount}社の2ヶ月コースは{yen(MARKET.womenMin)}〜{yen(MARKET.womenMax)}です（{COST_MARKET_CHECKED}確認）。内訳は<Link href="/cost/" className="text-accent underline underline-offset-2">料金相場ガイド</Link>に掲載しています。</p>
               </div>
               <div className="bg-white rounded-xl p-6 border border-line">
                 <h3 className="font-bold text-brand-text mb-3">月額制</h3>
-                <p className="text-3xl font-bold text-accent mb-2">1.2万〜3万円/月</p>
-                <p className="text-sm text-brand-muted">月4〜8回のプランです。継続しやすい料金設定です。</p>
+                <p className="text-3xl font-bold text-accent mb-2">月4回 17,600円〜</p>
+                <p className="text-sm text-brand-muted">エクササイズコーチ 池袋西口店（1回20分）は17,600円、平日10〜17時のデイプランは14,960円です。UNDEUX SUPERBODY（1回50分）は34,800円、平日9〜18時のDAY会員は30,300円です（税込・2027年1月1日確認）。</p>
               </div>
             </div>
           </div>

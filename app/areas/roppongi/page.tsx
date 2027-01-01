@@ -9,6 +9,7 @@ import { RelatedAreas } from '@/components/RelatedAreas'
 import { AreaContext } from '@/components/AreaContext'
 import { WhyWomenOnly } from '@/components/WhyWomenOnly'
 import { pageUrlMeta } from '@/lib/seo'
+import { COST_MARKET_CHECKED, MARKET, yen } from '@/data/costMarket'
 import type { Metadata } from 'next'
 
 export const metadata: Metadata = {
@@ -37,21 +38,21 @@ const gyms = [
     name: 'eviGym 六本木店',
     officialUrl: 'https://evigym.com/stores/roppongi/',
     price: '月2回 20,000円／月4回 38,000円（税込・入会金0円）',
-    trial: '初回体験60分 0円（公式の11月限定キャンペーン表記）',
-    features: ['入会金0円', '7:30から営業', '余った回数は繰り越し可'],
-    description: '30代女性の仕事帰り・仕事前の利用が多いと公式に案内している店舗です（女性専用の記載はありません）。7:30から22:00まで営業し、シャワー設備はありません。',
+    trial: '初回体験60分 0円（2027年1月31日までのキャンペーン）',
+    features: ['入会金0円', '8:00から営業', '余った回数は繰り越し可'],
+    description: '30代女性の仕事帰り・仕事前の利用が多いと公式に案内している店舗です（女性専用の記載はありません）。8:00から22:00まで営業し、シャワー設備はありません。',
     access: '六本木駅8番出口 徒歩4分／乃木坂駅 徒歩7分',
     address: '東京都港区赤坂9丁目6-19 A-Ninth BUILDING 1F',
     popularPlan: { name: '月4回プラン', description: '週1回ペースの定番プランです。余った回数は在籍中なら繰り越せます。', price: '月額38,000円（税込）' },
     options: ['ウェアは初回体験のみ無料レンタル（通常有料）', 'シューズ置き場', '無料ウォーターサーバー'],
     userProfile: { ageRange: '20代〜50代（公式記載）', genderRatio: '公式に女性専用の記載なし', purpose: ['ダイエット', 'ボディメイク', '姿勢改善'] },
-    basicInfo: { hours: '7:30〜22:00', closed: '年中無休（年末年始を除く）', facilities: ['更衣室（ウェットシートあり）', 'シャワーなし（公式）'] },
+    basicInfo: { hours: '8:00〜22:00', closed: '年中無休（年末年始を除く）', facilities: ['更衣室（ウェットシートあり）', 'シャワーなし（公式）'] },
   }
 ]
 
 const faqs = [
   { question: '六本木で女性専用のパーソナルジムはどこがおすすめですか？', answer: '掲載しているBEYOND 六本木店・eviGym 六本木店は、どちらも公式に女性専用の記載はありません（BEYONDは会員の6〜7割が女性、eviGym 六本木店は会員の女性66%と公式に記載）。女性専用・女性トレーナーにこだわる場合は、銀座エリアの掲載店（UNDEUX 銀座スタジオ＝女性トレーナー在籍、リボーンマイセルフ 東京店＝女性トレーナーのみ）もご覧ください（各公式サイト・2026年11月15日確認）。' },
-  { question: '六本木のパーソナルジムの料金相場はいくらですか？', answer: '掲載2店の公式料金（税込）では、eviGym 六本木店が月1回11,000円・月2回20,000円・月4回38,000円、BEYOND 六本木店が回数券10回102,300円・2ヶ月16回の食事管理付きコース290,400円です。どちらも入会金は0円です（各公式サイト・2026年11月15日確認）。' },
+  { question: '六本木のパーソナルジムの料金相場はいくらですか？', answer: '掲載2店の公式料金（税込）では、eviGym 六本木店が月1回11,000円・月2回20,000円・月4回38,000円、BEYOND 六本木店が回数券10回102,300円・2ヶ月16回の食事管理付きコース290,400円です。どちらも入会金は0円です（各公式サイト・2027年1月1日確認）。' },
   { question: '初心者でも大丈夫ですか？', answer: 'はい、全ジムで初心者歓迎です。パーソナルジムはマンツーマン指導なので、運動経験がなくても安心して始められます。' },
   { question: '体験レッスンは無料で受けられますか？', answer: 'ジムによって異なります。無料カウンセリングや無料体験を実施しているジムも多いので、まずはお気軽にお問い合わせください。' },
   { question: '食事指導はありますか？', answer: 'ほとんどのパーソナルジムで食事指導が含まれています。LINEでの日々のサポートが一般的です。' },
@@ -68,7 +69,7 @@ export default function RoppongiPage() {
       <main data-reveal className="pt-16 bg-white">
         <section className="bg-gradient-to-br from-ivory via-ivory to-sand py-12 md:py-16">
           <div className="max-w-4xl mx-auto px-6 lg:px-8">
-            <p className="text-accent text-xs mb-2">更新日 2026年11月15日</p>
+            <p className="text-accent text-xs mb-2">更新日 2027年1月1日</p>
             <h1 className="text-2xl md:text-3xl lg:text-4xl font-bold text-brand-text mb-4">
               六本木の女性向けパーソナルジム<br className="hidden md:block" />おすすめ{gyms.length}選・料金比較
             </h1>
@@ -112,13 +113,13 @@ export default function RoppongiPage() {
             <div className="grid grid-cols-1 md:grid-cols-2 gap-6">
               <div className="bg-white rounded-xl p-6 border border-line">
                 <h3 className="font-bold text-brand-text mb-3">2ヶ月集中コース</h3>
-                <p className="text-3xl font-bold text-accent mb-2">15万〜22万円</p>
-                <p className="text-sm text-brand-muted">16回（週2回×2ヶ月）の一般的なコース料金です。入会金は掲載2店（BEYOND・eviGym）とも公式で0円です（2026年11月16日確認）。</p>
+                <p className="text-3xl font-bold text-accent mb-2">290,400円</p>
+                <p className="text-sm text-brand-muted">BEYOND 六本木店の16回コース（ライフプランニング16・食事管理付き）です。入会金は掲載2店とも0円です（税込・2027年1月1日確認）。当サイトが公式料金を確認した女性専用{MARKET.womenCount}社の2ヶ月コースは{yen(MARKET.womenMin)}〜{yen(MARKET.womenMax)}です（{COST_MARKET_CHECKED}確認）。内訳は<Link href="/cost/" className="text-accent underline underline-offset-2">料金相場ガイド</Link>に掲載しています。</p>
               </div>
               <div className="bg-white rounded-xl p-6 border border-line">
                 <h3 className="font-bold text-brand-text mb-3">月額制</h3>
-                <p className="text-3xl font-bold text-accent mb-2">1.2万〜3万円/月</p>
-                <p className="text-sm text-brand-muted">月4〜8回のプランです。継続しやすい料金設定です。</p>
+                <p className="text-3xl font-bold text-accent mb-2">月4回 38,000円</p>
+                <p className="text-sm text-brand-muted">eviGym 六本木店（1回60分）の料金です。月2回は20,000円、月8回は66,000円です（税込・2027年1月1日確認）。</p>
               </div>
             </div>
           </div>

@@ -9,6 +9,7 @@ import { RelatedAreas } from '@/components/RelatedAreas'
 import { AreaContext } from '@/components/AreaContext'
 import { WhyWomenOnly } from '@/components/WhyWomenOnly'
 import { pageUrlMeta } from '@/lib/seo'
+import { COST_MARKET_CHECKED, MARKET, yen } from '@/data/costMarket'
 import type { Metadata } from 'next'
 
 export const metadata: Metadata = {
@@ -50,13 +51,13 @@ const gyms = [
   {
     name: 'リボーンマイセルフ 横浜店',
     officialUrl: 'https://www.shapes-international.co.jp/store/yokohama/',
-    price: '入会金22,000円＋コース料金',
+    price: 'ショートコース2ヶ月16回 202,400円（税込）',
     trial: '無料カウンセリング',
     features: ['女性専用', '女性トレーナーのみ', '10年以上の実績'],
     description: '女性トレーナーのみ在籍の老舗女性専用ジムです。横浜駅から好アクセスです。',
     access: 'JR「横浜駅」西口 徒歩7分',
     address: '神奈川県横浜市西区岡野1-13-5 横浜西口サンエースビル5階',
-    popularPlan: { name: '人気プラン', description: '女性トレーナーのみ在籍の老舗女性専用ジムです。横浜駅から好アクセスです。', price: '入会金22,000円＋コース料金' },
+    popularPlan: { name: '人気プラン', description: '女性トレーナーのみ在籍の老舗女性専用ジムです。横浜駅から好アクセスです。', price: '2ヶ月16回 202,400円／3ヶ月24回 277,200円（税込）。入会金22,000円は初回限定キャンペーンで0円' },
     options: ['ウェアレンタル無料', 'タオル完備', '食事指導あり'],
     userProfile: { ageRange: '20代〜40代が中心', genderRatio: '女性100%', purpose: ['ダイエット', 'ボディメイク', '姿勢改善'] },
     basicInfo: { hours: '平日10:00〜22:00／土祝9:00〜20:00', closed: '日曜', facilities: ['完全個室', 'シャワー', 'ロッカー'] },
@@ -79,7 +80,7 @@ const gyms = [
 
 const faqs = [
   { question: '横浜で女性専用のパーソナルジムはどこがおすすめですか？', answer: 'OUTLINE 横浜店、UNDEUX SUPERBODY 横浜スタジオが横浜で人気の女性向けパーソナルジムです。それぞれ特徴が異なるので、体験レッスンで比較するのがおすすめです。' },
-  { question: '横浜のパーソナルジムの料金相場はいくらですか？', answer: '横浜エリアの女性向けパーソナルジムの2ヶ月コース料金は約15万〜22万円です。月額制ならエクササイズコーチ横浜店の月4回14,960円（税込・平日日中のデイプラン）から通えます。' },
+  { question: '横浜のパーソナルジムの料金相場はいくらですか？', answer: `掲載店では、2ヶ月コースはOUTLINEが16回184,800円（通常220,000円・公式の料金表）、リボーンマイセルフ 横浜店が16回202,400円です。月額制はエクササイズコーチ 横浜店が月4回17,600円（1回20分・平日日中のデイプランは14,960円）、UNDEUX SUPERBODY 横浜スタジオが月4回34,800円（平日9〜18時のDAY会員は30,300円）です（税込・2027年1月1日に各公式サイトで確認）。当サイトが公式料金を確認した女性専用${MARKET.womenCount}社（ビーコンセプト・OUTLINE・リボーンマイセルフ）の2ヶ月コースは、店舗やプランにより${yen(MARKET.womenMin)}〜${yen(MARKET.womenMax)}です（税込・${COST_MARKET_CHECKED}確認）。` },
   { question: '初心者でも大丈夫ですか？', answer: 'はい、全ジムで初心者歓迎です。パーソナルジムはマンツーマン指導なので、運動経験がなくても安心して始められます。' },
   { question: '体験レッスンは無料で受けられますか？', answer: 'ジムによって異なります。無料カウンセリングや無料体験を実施しているジムも多いので、まずはお気軽にお問い合わせください。' },
   { question: '食事指導はありますか？', answer: 'ほとんどのパーソナルジムで食事指導が含まれています。LINEでの日々のサポートが一般的です。' },
@@ -97,7 +98,7 @@ export default function YokohamaPage() {
       <main data-reveal className="pt-16 bg-white">
         <section className="bg-gradient-to-br from-ivory via-ivory to-sand py-12 md:py-16">
           <div className="max-w-4xl mx-auto px-6 lg:px-8">
-            <p className="text-accent text-xs mb-2">更新日 2026年11月28日</p>
+            <p className="text-accent text-xs mb-2">更新日 2027年1月1日</p>
             <h1 className="text-2xl md:text-3xl lg:text-4xl font-bold text-brand-text mb-4">
               横浜の女性専用パーソナルジム<br className="hidden md:block" />おすすめ{gyms.length}選・料金比較
             </h1>
@@ -141,13 +142,13 @@ export default function YokohamaPage() {
             <div className="grid grid-cols-1 md:grid-cols-2 gap-6">
               <div className="bg-white rounded-xl p-6 border border-line">
                 <h3 className="font-bold text-brand-text mb-3">2ヶ月集中コース</h3>
-                <p className="text-3xl font-bold text-accent mb-2">15万〜22万円</p>
-                <p className="text-sm text-brand-muted">16回（週2回×2ヶ月）の一般的なコース料金です。入会金は掲載店の公式で0円〜22,000円です。OUTLINE 0円、エクササイズコーチ19,800円、リボーンマイセルフ22,000円（2026年11月16日確認）。</p>
+                <p className="text-3xl font-bold text-accent mb-2">184,800円〜220,000円</p>
+                <p className="text-sm text-brand-muted">OUTLINEは16回184,800円（フルサポート。終了後に月2回以上・最低3ヶ月の継続が必要）／通常220,000円、リボーンマイセルフ 横浜店は16回202,400円です（税込・2027年1月1日確認）。入会金はOUTLINEが0円、エクササイズコーチ19,800円・リボーンマイセルフ22,000円は、どちらも初回限定キャンペーンで0円です。当サイトが公式料金を確認した女性専用{MARKET.womenCount}社の2ヶ月コースは{yen(MARKET.womenMin)}〜{yen(MARKET.womenMax)}です（{COST_MARKET_CHECKED}確認）。内訳は<Link href="/cost/" className="text-accent underline underline-offset-2">料金相場ガイド</Link>に掲載しています。</p>
               </div>
               <div className="bg-white rounded-xl p-6 border border-line">
                 <h3 className="font-bold text-brand-text mb-3">月額制</h3>
-                <p className="text-3xl font-bold text-accent mb-2">1.2万〜3万円/月</p>
-                <p className="text-sm text-brand-muted">月4〜8回のプランです。継続しやすい料金設定です。</p>
+                <p className="text-3xl font-bold text-accent mb-2">月4回 17,600円〜</p>
+                <p className="text-sm text-brand-muted">エクササイズコーチ 横浜店（1回20分）は17,600円、平日日中のデイプランは14,960円です。UNDEUX SUPERBODY（1回50分）は34,800円、平日9〜18時のDAY会員は30,300円です（税込・2027年1月1日確認）。</p>
               </div>
             </div>
           </div>
