@@ -9,6 +9,7 @@ import { RelatedAreas } from '@/components/RelatedAreas'
 import { AreaContext } from '@/components/AreaContext'
 import { WhyWomenOnly } from '@/components/WhyWomenOnly'
 import { pageUrlMeta } from '@/lib/seo'
+import { COST_MARKET_CHECKED, MARKET, yen } from '@/data/costMarket'
 import type { Metadata } from 'next'
 
 export const metadata: Metadata = {
@@ -36,13 +37,13 @@ const gyms = [
   {
     name: 'リボーンマイセルフ 自由が丘店',
     officialUrl: 'https://www.shapes-international.co.jp/store/jiyugaoka/',
-    price: '入会金22,000円＋コース料金',
+    price: 'ショートコース2ヶ月16回 220,000円（税込）',
     trial: '無料カウンセリング',
     features: ['女性専用', '女性トレーナーのみ', '託児所と提携', '産後ダイエット', '自由が丘駅近'],
     description: '女性専用のダイエットジムです。トレーナーも全員女性で、公式の店舗ページに「託児所と提携」と記載があります（2026年11月20日確認）。産後ママも安心して通える環境です。自由が丘駅から徒歩4分です。',
     access: '東急「自由が丘駅」南口 徒歩4分',
     address: '東京都世田谷区奥沢6-33-14 第一大塚ビル1階',
-    popularPlan: { name: 'ダイエットコース', description: '女性トレーナーによるマンツーマン指導します。', price: '入会金22,000円＋コース料金' },
+    popularPlan: { name: 'ダイエットコース', description: '女性トレーナーによるマンツーマン指導します。', price: '2ヶ月16回 220,000円／3ヶ月24回 303,600円（税込）。入会金22,000円は初回限定キャンペーンで0円' },
     options: ['ウェアレンタル無料', '託児所と提携（公式店舗ページ）'],
     userProfile: { ageRange: '20代〜50代', genderRatio: '女性100%', purpose: ['ダイエット', '産後ダイエット', 'ブライダル', '部分痩せ'] },
     basicInfo: { hours: '平日10:00〜22:00／土日祝9:00〜20:00', closed: '公式サイトでご確認ください', facilities: ['ロッカー', 'シャワールーム・個室のパウダールーム', 'ウェアレンタル'] },
@@ -62,26 +63,26 @@ const gyms = [
   },
   {
     name: 'エクササイズコーチ 自由が丘',
-    officialUrl: 'https://exercisecoach.co.jp/',
-    price: '月額制（プラン・店舗により異なる）',
+    officialUrl: 'https://exercisecoach.co.jp/store/jiyugaoka/',
+    price: '月4回 17,600円（1回20分・税込）／平日10〜17時のデイプランは14,960円',
     trial: '無料体験あり',
     features: ['1回約20分', '月額制', 'AIマシン活用', '女性利用者が多い', '続けやすい'],
     description: '米国発のAIパーソナルジムです。1回約20分・月額制で、AIマシンが一人ひとりに最適な負荷を算出します。短時間で続けやすく、女性の利用者も多いのが特徴です。',
-    access: '「自由が丘」駅周辺',
-    address: '自由が丘エリア（最寄り店舗は公式サイトでご確認ください）',
-    popularPlan: { name: '月額トレーニングプラン', description: 'AIマシンを活用した1回約20分のマンツーマントレーニングです。月額制のため、無理なく続けやすい料金体系です。', price: '月額制（プラン・店舗により異なる）' },
+    access: '東急「自由が丘駅」正面口 徒歩3分',
+    address: '東京都目黒区自由が丘2-9-6 Luz自由が丘4階',
+    popularPlan: { name: '月額トレーニングプラン', description: 'AIマシンを活用した1回約20分のマンツーマントレーニングです。月額制のため、無理なく続けやすい料金体系です。', price: '月4回17,600円／月6回25,080円／月8回31,680円（税込）。入会金19,800円は初回限定キャンペーンで0円' },
     options: ['ウェアレンタル', '手ぶらで通える', '女性スタッフ在籍店舗あり', '無料体験'],
     userProfile: { ageRange: '20代〜40代が中心', genderRatio: '女性が多数', purpose: ['ダイエット', 'ボディメイク', '運動習慣', '健康管理'] },
-    basicInfo: { hours: '店舗により異なる', closed: '店舗により異なる', facilities: ['AIマシン', '個別ブース', 'ロッカー'] },
+    basicInfo: { hours: '平日10:00〜21:00／土日祝10:00〜19:00', closed: '年中無休', facilities: ['AIマシン', '個別ブース', 'ロッカー'] },
   },
 ]
 
 const faqs = [
   { question: '自由が丘で女性専用のパーソナルジムはどこがおすすめですか？', answer: 'UNDEUX SUPERBODY、リボーンマイセルフが自由が丘で人気の女性専用パーソナルジムです。駅近ならUNDEUX（徒歩1分）、産後ママならリボーンマイセルフ（託児所と提携・公式店舗ページ）がおすすめです。' },
-  { question: '自由が丘のパーソナルジムの料金相場はいくらですか？', answer: '自由が丘の女性向けパーソナルジムの2ヶ月コースは約18万〜22万円です。月額制ならNICOの月4回35,200円〜も人気です。' },
-  { question: '自由が丘駅から最も近いジムはどこですか？', answer: 'UNDEUX SUPERBODY自由が丘スタジオが徒歩1分で最も駅近です。NICO自由が丘は徒歩3分、リボーンマイセルフは徒歩4分です。' },
+  { question: '自由が丘のパーソナルジムの料金相場はいくらですか？', answer: `自由が丘の掲載店では、2ヶ月コースはリボーンマイセルフ 自由が丘店が16回220,000円、月額制はエクササイズコーチが月4回17,600円（1回20分）、UNDEUX SUPERBODYが月4回34,800円（平日9〜18時のDAY会員は30,300円）です（税込・2027年1月1日に各公式サイトで確認）。当サイトが公式料金を確認した女性専用${MARKET.womenCount}社（ビーコンセプト・OUTLINE・リボーンマイセルフ）の2ヶ月コースは、店舗やプランにより${yen(MARKET.womenMin)}〜${yen(MARKET.womenMax)}です（税込・${COST_MARKET_CHECKED}確認）。` },
+  { question: '自由が丘駅から最も近いジムはどこですか？', answer: 'UNDEUX SUPERBODY自由が丘スタジオが徒歩1分で最も駅近です。エクササイズコーチは正面口から徒歩3分、NICO自由が丘は徒歩3分、リボーンマイセルフは徒歩4分です。' },
   { question: '子連れで通えるジムはどこですか？', answer: 'リボーンマイセルフ自由が丘店は託児所と提携していると公式の店舗ページに記載があります（2026年11月20日確認・店内のキッズスペースの記載はありません）。NICOもお子様連れで利用できます。自由が丘は子連れ対応のジムが充実しています。' },
-  { question: '体験レッスンは無料で受けられますか？', answer: 'UNDEUX SUPERBODYは体験レッスン0円です。リボーンマイセルフ、エクササイズコーチは無料カウンセリングを実施しています。NICOも体験レッスンがあります。' },
+  { question: '体験レッスンは無料で受けられますか？', answer: 'UNDEUX SUPERBODYは体験レッスン0円です。リボーンマイセルフはカウンセリング・体験トレーニングとも0円、エクササイズコーチは無料体験を実施しています。NICOも体験レッスンがあります。' },
   { question: '初心者でも大丈夫ですか？', answer: 'はい、全ジムで初心者歓迎です。マンツーマン指導なので、運動経験がなくても安心です。自由が丘にはアットホームな雰囲気のジムが多く、初めての方も通いやすい環境です。' },
   { question: '自由が丘はどんな雰囲気のエリアですか？', answer: '自由が丘はおしゃれなカフェやスイーツ店が並ぶ落ち着いた街です。30〜40代の女性に人気のエリアで、トレーニング前後にカフェでリフレッシュするのもおすすめです。' },
   { question: '食事指導が充実しているジムはどこですか？', answer: 'UNDEUX SUPERBODYは栄養士による食事管理があり、コミットプランでは初月に宅配食30食が無料です。エクササイズコーチは糖質制限なしの「食べて痩せる」メソッドです。リボーンマイセルフも食事指導が充実しています。' },
@@ -97,7 +98,7 @@ export default function JiyugaokaPage() {
       <main data-reveal className="pt-16 bg-white">
         <section className="bg-gradient-to-br from-ivory via-ivory to-sand py-12 md:py-16">
           <div className="max-w-4xl mx-auto px-6 lg:px-8">
-            <p className="text-accent text-xs mb-2">更新日 2026年11月29日</p>
+            <p className="text-accent text-xs mb-2">更新日 2027年1月1日</p>
             <h1 className="text-2xl md:text-3xl lg:text-4xl font-bold text-brand-text mb-4">
               自由が丘の女性専用パーソナルジム<br className="hidden md:block" />おすすめ{gyms.length}選・料金比較
             </h1>
@@ -149,7 +150,7 @@ export default function JiyugaokaPage() {
             <div className="grid grid-cols-1 md:grid-cols-3 gap-8">
               <div className="border border-line rounded-xl p-6 hover:shadow-lg transition">
                 <h3 className="text-xl font-bold text-brand-text mb-4">コスパ重視</h3>
-                <ul className="space-y-2 text-sm"><li className="text-brand-muted">・NICO（月4回 35,200円〜）</li></ul>
+                <ul className="space-y-2 text-sm"><li className="text-brand-muted">・エクササイズコーチ（1回20分・月4回 17,600円）</li></ul>
               </div>
               <div className="border border-line rounded-xl p-6 hover:shadow-lg transition">
                 <h3 className="text-xl font-bold text-brand-text mb-4">子連れ対応</h3>
@@ -169,13 +170,13 @@ export default function JiyugaokaPage() {
             <div className="grid grid-cols-1 md:grid-cols-2 gap-6">
               <div className="bg-white rounded-xl p-6 border border-line">
                 <h3 className="font-bold text-brand-text mb-3">2ヶ月集中コース</h3>
-                <p className="text-3xl font-bold text-accent mb-2">18万〜22万円</p>
-                <p className="text-sm text-brand-muted">UNDEUXは月額制で、スタンダードプラン月2回 21,300円〜（税込）です。</p>
+                <p className="text-3xl font-bold text-accent mb-2">220,000円</p>
+                <p className="text-sm text-brand-muted">リボーンマイセルフ 自由が丘店の16回コースです（税込・2027年1月1日確認）。当サイトが公式料金を確認した女性専用{MARKET.womenCount}社の2ヶ月コースは{yen(MARKET.womenMin)}〜{yen(MARKET.womenMax)}です（{COST_MARKET_CHECKED}確認）。内訳は<Link href="/cost/" className="text-accent underline underline-offset-2">料金相場ガイド</Link>に掲載しています。</p>
               </div>
               <div className="bg-white rounded-xl p-6 border border-line">
                 <h3 className="font-bold text-brand-text mb-3">月額制</h3>
-                <p className="text-3xl font-bold text-accent mb-2">3.5万円〜/月</p>
-                <p className="text-sm text-brand-muted">NICO 月4回35,200円〜です。継続しやすい月額プランも充実しています。</p>
+                <p className="text-3xl font-bold text-accent mb-2">月4回 17,600円〜</p>
+                <p className="text-sm text-brand-muted">エクササイズコーチ（1回20分）は17,600円、UNDEUX SUPERBODY（1回50分）は34,800円、平日9〜18時のDAY会員は30,300円です（税込・2027年1月1日確認）。</p>
               </div>
             </div>
           </div>

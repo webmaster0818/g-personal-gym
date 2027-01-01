@@ -5,6 +5,7 @@ import { IntentGuideLinks } from '@/components/IntentGuideLinks'
 import { SurveyHighlight } from '@/components/SurveyHighlight'
 import { FAQSchema } from '@/components/FAQSchema'
 import { BreadcrumbSchema } from '@/components/BreadcrumbSchema'
+import { WomenComparison } from '@/components/WomenComparison'
 import { pageUrlMeta } from '@/lib/seo'
 import type { Metadata } from 'next'
 
@@ -28,8 +29,8 @@ const rankings = [
     name: 'OUTLINE（アウトライン）',
     tagline: '女性専用・完全個室・生涯サポート',
     price: '16回 184,800円〜（税込）',
-    features: ['女性専用', '完全個室', '生涯アフターサポート無料', 'お子さま連れOK', '女性特化マシン'],
-    description: '2年連続「女性に選ばれているパーソナルジム第1位」を獲得しています。関東を中心に展開する女性専用パーソナルジムです（公式の店舗一覧は2026年10月時点で10店舗）。卒業後の「生涯サポート」は無料で、コース修了後もLINEで相談できます（2026年11月12日に公式で確認）。完全個室・女性専用マシン・ベビーサークル完備と、女性のための環境が整っています。',
+    features: ['女性専用', '完全個室', '生涯アフターサポート無料', 'お子さま連れOK'],
+    description: '公式サイトは「2023・2024年『女性に選ばれるパーソナルジム 第1位』」と掲載しています。関東を中心に展開する女性専用パーソナルジムです（公式の店舗一覧は2027年1月時点で10店舗）。卒業後の「生涯サポート」は無料で、コース修了後もLINEで相談できます（2026年11月12日に公式で確認）。完全個室で、ベビーサークルを備えています。',
     points: ['コストパフォーマンスが高い', 'リバウンドが心配な方に最適', '子連れOK'],
   },
   {
@@ -54,7 +55,7 @@ const rankings = [
     rank: 4,
     name: 'リボーンマイセルフ（Reborn Myself）',
     tagline: '女性トレーナーのみ在籍の老舗ジム',
-    price: '入会金22,000円＋コース料金',
+    price: '2ヶ月16回 184,800円〜220,000円（税込・店舗により異なる）',
     features: ['女性専用', '女性トレーナーのみ'],
     description: '女性専用のダイエット・パーソナルジムです。トレーナーも全員女性で、男性の目を気にせずトレーニングに集中できます。運営会社の公式サイトは「全国30箇所以上で…実践し続けて10年以上」、独自メソッドは「10年の歴史と2万人以上の豊富な会員データをもとに」体系化したと案内しています（2026年11月3日 shapes-international.co.jp で確認）。',
     points: ['男性トレーナーに抵抗がある方に', '実績と信頼のある大手を選びたい方に', '全国30店舗以上'],
@@ -132,7 +133,7 @@ export default function RankingPage() {
             <p className="text-ink-soft text-sm md:text-base leading-relaxed">
               女性専用パーソナルジムを「環境・料金・サポート・通いやすさ・実績」の5軸で総合評価し、おすすめ順に掲載しています。目的に合ったジムを比較する際の参考にしてください。
             </p>
-            <p className="text-ink-faint text-xs mt-3">更新日 2026年4月13日</p>
+            <p className="text-ink-faint text-xs mt-3">更新日 2027年1月1日</p>
           </div>
         </section>
 
@@ -180,6 +181,8 @@ export default function RankingPage() {
             <p className="text-ink-faint text-xs mt-3">※詳細は各社の無料カウンセリングでご確認ください。以下で全8社を詳しく解説します。</p>
           </div>
         </section>
+
+        <WomenComparison />
 
         <section className="py-4 pb-12">
           <div className="max-w-4xl mx-auto px-6 lg:px-8">

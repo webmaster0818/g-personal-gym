@@ -350,7 +350,7 @@
    "areaSlug": "jiyugaoka",
    "areaName": "自由が丘",
    "officialUrl": "https://www.shapes-international.co.jp/store/jiyugaoka/",
-   "price": "入会金22,000円＋コース料金",
+   "price": "ショートコース2ヶ月16回 220,000円（税込）",
    "trial": "無料カウンセリング",
    "access": "東急「自由が丘駅」南口 徒歩4分",
    "address": "東京都世田谷区奥沢6-33-14 第一大塚ビル1階",
@@ -447,7 +447,7 @@
    "areaSlug": "kichijoji",
    "areaName": "吉祥寺",
    "officialUrl": "https://www.shapes-international.co.jp/store/kichijoji/",
-   "price": "入会金22,000円＋コース料金",
+   "price": "ショートコース2ヶ月16回 220,000円（税込）",
    "trial": "無料カウンセリング",
    "access": "JR「吉祥寺駅」北口 徒歩5分",
    "address": "東京都武蔵野市吉祥寺本町2-10-5 三慶ビル3F",
@@ -480,7 +480,7 @@
    "areaSlug": "machida",
    "areaName": "町田",
    "officialUrl": "https://www.shapes-international.co.jp/store/machida/",
-   "price": "入会金22,000円＋コース料金",
+   "price": "ショートコース2ヶ月16回 202,400円（税込）",
    "trial": "無料カウンセリング",
    "access": "JR・小田急「町田駅」徒歩4分",
    "address": "東京都町田市原町田6-21-17 Fビル3階",
@@ -792,7 +792,7 @@
     "完全個室",
     "生涯サポート無料",
     "ベビーサークル完備",
-    "女性特化マシン"
+    "お子さま連れOK"
    ]
   },
   {
@@ -1130,7 +1130,7 @@
    "areaName": "町田",
    "officialUrl": "https://www.diet-undeux.jp/studio/machida/",
    "price": "スタンダードプラン月2回 20,500円〜（税込）",
-   "trial": "体験レッスンあり",
+   "trial": "体験レッスン0円",
    "access": "「町田駅」より徒歩2分",
    "address": "東京都町田市原町田6丁目13番21号 町田アミックスビル4階",
    "features": [
@@ -1753,7 +1753,7 @@
    "areaName": "大宮",
    "officialUrl": "https://b-concept.tokyo/clublist/omiya/",
    "price": "2ヶ月18回 179,685円〜（税込）",
-   "trial": "新規会員様募集停止中（公式の店舗一覧・店舗ページ／2026年11月23日確認）",
+   "trial": "新規会員様募集停止中（公式の店舗一覧・店舗ページ／2027年1月1日確認）",
    "access": "JR「大宮駅」東口徒歩6分",
    "address": "埼玉県さいたま市大宮区宮町2-141 コスモプレイス一の宮503",
    "features": [
@@ -1882,11 +1882,11 @@
    "name": "エクササイズコーチ 自由が丘",
    "areaSlug": "jiyugaoka",
    "areaName": "自由が丘",
-   "officialUrl": "https://exercisecoach.co.jp/",
-   "price": "月額制（プラン・店舗により異なる）",
+   "officialUrl": "https://exercisecoach.co.jp/store/jiyugaoka/",
+   "price": "月4回 17,600円（1回20分・税込）／平日10〜17時のデイプランは14,960円",
    "trial": "無料体験あり",
-   "access": "「自由が丘」駅周辺",
-   "address": "自由が丘エリア（最寄り店舗は公式サイトでご確認ください）",
+   "access": "東急「自由が丘駅」正面口 徒歩3分",
+   "address": "東京都目黒区自由が丘2-9-6 Luz自由が丘4階",
    "features": [
     "1回約20分",
     "月額制",
@@ -1918,7 +1918,7 @@
    "areaName": "町田",
    "officialUrl": "https://exercisecoach.co.jp/",
    "price": "月額制（プラン・店舗により異なる）",
-   "trial": "無料体験あり",
+   "trial": "公式の店舗一覧に町田店の掲載なし（2027年1月1日確認）",
    "access": "小田急線「町田駅」北口 徒歩1分／JR「町田駅」北口 徒歩3分",
    "address": "東京都町田市森野1-39-1 グランドゥールビル7階",
    "features": [

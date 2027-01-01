@@ -9,6 +9,7 @@ import { RelatedAreas } from '@/components/RelatedAreas'
 import { AreaContext } from '@/components/AreaContext'
 import { WhyWomenOnly } from '@/components/WhyWomenOnly'
 import { pageUrlMeta } from '@/lib/seo'
+import { COST_MARKET_CHECKED, MARKET, yen } from '@/data/costMarket'
 import type { Metadata } from 'next'
 
 export const metadata: Metadata = {
@@ -50,13 +51,13 @@ const gyms = [
   {
     name: 'リボーンマイセルフ 吉祥寺店',
     officialUrl: 'https://www.shapes-international.co.jp/store/kichijoji/',
-    price: '入会金22,000円＋コース料金',
+    price: 'ショートコース2ヶ月16回 220,000円（税込）',
     trial: '無料カウンセリング',
     features: ['女性専用', '女性トレーナーのみ', '10年以上の実績', '産後ダイエット対応', '吉祥寺駅近'],
     description: '女性専用のダイエットジムです。トレーナーも全員女性です。公式サイトによると、10年の歴史と2万人以上の会員データをもとにしたオリジナルメソッドです。吉祥寺の穏やかな環境でトレーニングです。',
     access: 'JR「吉祥寺駅」北口 徒歩5分',
     address: '東京都武蔵野市吉祥寺本町2-10-5 三慶ビル3F',
-    popularPlan: { name: 'ダイエットコース', description: '女性トレーナーによるマンツーマン指導します。', price: '入会金22,000円＋コース料金' },
+    popularPlan: { name: 'ダイエットコース', description: '女性トレーナーによるマンツーマン指導します。', price: '2ヶ月16回 220,000円／3ヶ月24回 303,600円（税込）。入会金22,000円は初回限定キャンペーンで0円' },
     options: ['ウェアレンタル無料'],
     userProfile: { ageRange: '20代〜50代', genderRatio: '女性100%', purpose: ['ダイエット', '産後ダイエット', 'ブライダル', '部分痩せ'] },
     basicInfo: { hours: '平日10:00〜22:00／土日祝9:00〜19:00', closed: '公式サイトでご確認ください', facilities: ['ロッカー', 'ウェアレンタル'] },
@@ -65,12 +66,12 @@ const gyms = [
 
 const faqs = [
   { question: '吉祥寺で女性専用のパーソナルジムはどこがおすすめですか？', answer: 'ビーコンセプト、UNDEUX SUPERBODY、リボーンマイセルフが吉祥寺で人気の女性専用パーソナルジムです。駅近ならビーコンセプト（徒歩1分）、食事管理ならUNDEUXがおすすめです。' },
-  { question: '吉祥寺のパーソナルジムの料金相場はいくらですか？', answer: '吉祥寺の女性向けパーソナルジムの2ヶ月コースは約18万〜22万円です。ビーコンセプトが179,685円〜と最安です。都心部より若干リーズナブルな傾向があります。' },
+  { question: '吉祥寺のパーソナルジムの料金相場はいくらですか？', answer: `吉祥寺の掲載店では、2ヶ月コースはビーコンセプト 吉祥寺店が18回179,685円、リボーンマイセルフ 吉祥寺店が16回220,000円です。月額制のUNDEUX SUPERBODYは月4回34,800円（平日9〜18時のDAY会員は30,300円）です（税込・2027年1月1日に各公式サイトで確認）。当サイトが公式料金を確認した女性専用${MARKET.womenCount}社（ビーコンセプト・OUTLINE・リボーンマイセルフ）の2ヶ月コースは、店舗やプランにより${yen(MARKET.womenMin)}〜${yen(MARKET.womenMax)}です（税込・${COST_MARKET_CHECKED}確認）。` },
   { question: '吉祥寺駅から最も近いジムはどこですか？', answer: 'ビーコンセプト吉祥寺店が徒歩1分で最も駅近です。UNDEUX SUPERBODYは徒歩3分、リボーンマイセルフは徒歩5分です。' },
   { question: '子連れで通えるジムはどこですか？', answer: 'ビーコンセプトは託児所費用を最大1,000円/回補助してくれます。' },
-  { question: '体験は無料ですか？', answer: 'UNDEUX SUPERBODYは体験レッスン0円です。ビーコンセプト、リボーンマイセルフは無料カウンセリングを実施しています。' },
+  { question: '体験は無料ですか？', answer: 'UNDEUX SUPERBODYは体験レッスン0円です。リボーンマイセルフはカウンセリングと体験トレーニングが0円、ビーコンセプトは無料カウンセリングを実施しています。' },
   { question: '初心者でも大丈夫ですか？', answer: 'はい、全ジムで初心者歓迎です。マンツーマン指導なので運動経験がなくても安心です。吉祥寺には、アットホームな雰囲気のジムが多くあります。' },
-  { question: '吉祥寺は都心のジムと比べてどうですか？', answer: '吉祥寺は都心に比べてやや落ち着いた雰囲気です。料金は都心とほぼ同等ですが、混雑が少なく予約が取りやすい傾向があります。JR中央線で新宿から約15分と好アクセスです。' },
+  { question: '吉祥寺は都心のジムと比べてどうですか？', answer: '吉祥寺は都心に比べてやや落ち着いた雰囲気です。UNDEUX SUPERBODYの月額とリボーンマイセルフの2ヶ月16回コースは、自由が丘の店舗と同額です（2027年1月1日に各公式サイトで確認）。JR中央線で新宿から約15分と好アクセスです。' },
   { question: '食事指導が充実しているジムはどこですか？', answer: 'UNDEUX SUPERBODYは栄養士による食事管理があり、コミットプランでは初月に宅配食30食が無料です。吉祥寺はグルメの街なので食事指導重視がおすすめです。' },
   { question: '仕事帰りでも通えますか？', answer: 'ほとんどのジムが22:00まで営業しています。ウェアレンタルやシャワー完備のジムが多いので、仕事帰りでも手ぶらで通えます。' },
 ]
@@ -83,7 +84,7 @@ export default function KichijojiPage() {
       <main data-reveal className="pt-16 bg-white">
         <section className="bg-gradient-to-br from-ivory via-ivory to-sand py-12 md:py-16">
           <div className="max-w-4xl mx-auto px-6 lg:px-8">
-            <p className="text-accent text-xs mb-2">更新日 2026年11月29日</p>
+            <p className="text-accent text-xs mb-2">更新日 2027年1月1日</p>
             <h1 className="text-2xl md:text-3xl lg:text-4xl font-bold text-brand-text mb-4">
               吉祥寺の女性専用パーソナルジム<br className="hidden md:block" />おすすめ{gyms.length}選・料金比較
             </h1>
@@ -155,13 +156,13 @@ export default function KichijojiPage() {
             <div className="grid grid-cols-1 md:grid-cols-2 gap-6">
               <div className="bg-white rounded-xl p-6 border border-line">
                 <h3 className="font-bold text-brand-text mb-3">2ヶ月集中コース</h3>
-                <p className="text-3xl font-bold text-accent mb-2">18万〜22万円</p>
-                <p className="text-sm text-brand-muted">ビーコンセプト179,685円〜が最安です。UNDEUXは月額制で、スタンダードプラン月2回 21,300円〜（税込）です。</p>
+                <p className="text-3xl font-bold text-accent mb-2">179,685円〜220,000円</p>
+                <p className="text-sm text-brand-muted">ビーコンセプト 吉祥寺店（18回）が179,685円、リボーンマイセルフ 吉祥寺店（16回）が220,000円です（税込・2027年1月1日確認）。当サイトが公式料金を確認した女性専用{MARKET.womenCount}社の2ヶ月コースは{yen(MARKET.womenMin)}〜{yen(MARKET.womenMax)}です（{COST_MARKET_CHECKED}確認）。内訳は<Link href="/cost/" className="text-accent underline underline-offset-2">料金相場ガイド</Link>に掲載しています。</p>
               </div>
               <div className="bg-white rounded-xl p-6 border border-line">
-                <h3 className="font-bold text-brand-text mb-3">入会金</h3>
-                <p className="text-3xl font-bold text-accent mb-2">0〜5万円</p>
-                <p className="text-sm text-brand-muted">キャンペーンで入会金無料のジムもあります。体験時にご確認ください。</p>
+                <h3 className="font-bold text-brand-text mb-3">月額制（月4回）</h3>
+                <p className="text-3xl font-bold text-accent mb-2">34,800円</p>
+                <p className="text-sm text-brand-muted">UNDEUX SUPERBODY 吉祥寺スタジオの料金です。平日9〜18時のDAY会員は30,300円、月2回は21,300円です（税込・2027年1月1日確認）。</p>
               </div>
             </div>
           </div>

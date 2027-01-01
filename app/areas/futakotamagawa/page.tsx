@@ -9,6 +9,7 @@ import { RelatedAreas } from '@/components/RelatedAreas'
 import { AreaContext } from '@/components/AreaContext'
 import { WhyWomenOnly } from '@/components/WhyWomenOnly'
 import { pageUrlMeta } from '@/lib/seo'
+import { COST_MARKET_CHECKED, MARKET, yen } from '@/data/costMarket'
 import type { Metadata } from 'next'
 
 export const metadata: Metadata = {
@@ -37,7 +38,7 @@ const gyms = [
 
 const faqs = [
   { question: '二子玉川で女性専用のパーソナルジムはどこがおすすめですか？', answer: '当サイトでは二子玉川エリアのジムとしてUNDEUX SUPERBODYを掲載しています。食事管理を重視する方の候補です。' },
-  { question: '二子玉川のパーソナルジムの料金相場はいくらですか？', answer: '2ヶ月コースは約18万〜22万円です。都心部と同等かやや割安な傾向があります。' },
+  { question: '二子玉川のパーソナルジムの料金相場はいくらですか？', answer: `二子玉川の掲載店UNDEUX SUPERBODYは月額制で、月2回21,300円・月4回34,800円（平日9〜18時のDAY会員は30,300円）・月8回69,600円、コミットプラン（月6回）79,200円です（税込・2027年1月1日に公式サイトで確認）。当サイトが公式料金を確認した女性専用${MARKET.womenCount}社（ビーコンセプト・OUTLINE・リボーンマイセルフ）の2ヶ月コースは、店舗やプランにより${yen(MARKET.womenMin)}〜${yen(MARKET.womenMax)}です（税込・${COST_MARKET_CHECKED}確認）。` },
   { question: '二子玉川駅から最も近いジムはどこですか？', answer: 'UNDEUX SUPERBODYが徒歩3分です。' },
   { question: '体験は無料ですか？', answer: 'UNDEUX SUPERBODYは体験レッスン0円です。' },
   { question: '初心者でも大丈夫ですか？', answer: 'はい。マンツーマン指導のため、運動経験がない方でも始めやすいです。' },
@@ -53,7 +54,7 @@ export default function FutakotamagawaPage() {
       <main data-reveal className="pt-16 bg-white">
         <section className="bg-gradient-to-br from-ivory via-ivory to-sand py-12 md:py-16">
           <div className="max-w-4xl mx-auto px-6 lg:px-8">
-            <p className="text-accent text-xs mb-2">更新日 2026年11月29日</p>
+            <p className="text-accent text-xs mb-2">更新日 2027年1月1日</p>
             <h1 className="text-2xl md:text-3xl lg:text-4xl font-bold text-brand-text mb-4">
               二子玉川の女性専用パーソナルジム<br className="hidden md:block" />おすすめ{gyms.length}選・料金比較
             </h1>
@@ -110,14 +111,14 @@ export default function FutakotamagawaPage() {
             <h2 className="text-2xl md:text-3xl font-bold text-brand-text mb-8 text-center">二子玉川の料金相場</h2>
             <div className="grid grid-cols-1 md:grid-cols-2 gap-6">
               <div className="bg-white rounded-xl p-6 border border-line">
-                <h3 className="font-bold text-brand-text mb-3">2ヶ月集中コース</h3>
-                <p className="text-3xl font-bold text-accent mb-2">18万〜22万円</p>
-                <p className="text-sm text-brand-muted">世田谷エリアの中では標準的な価格帯です。</p>
+                <h3 className="font-bold text-brand-text mb-3">月額制（月4回）</h3>
+                <p className="text-3xl font-bold text-accent mb-2">34,800円</p>
+                <p className="text-sm text-brand-muted">UNDEUX SUPERBODY 二子玉川スタジオの料金です。平日9〜18時のDAY会員は30,300円です（税込・2027年1月1日確認）。</p>
               </div>
               <div className="bg-white rounded-xl p-6 border border-line">
-                <h3 className="font-bold text-brand-text mb-3">入会金</h3>
-                <p className="text-3xl font-bold text-accent mb-2">0〜5万円</p>
-                <p className="text-sm text-brand-muted">キャンペーンで入会金無料のジムもあります。詳細は体験時にご確認ください。</p>
+                <h3 className="font-bold text-brand-text mb-3">2ヶ月コース（参考）</h3>
+                <p className="text-3xl font-bold text-accent mb-2">{yen(MARKET.womenMin)}〜{yen(MARKET.womenMax)}</p>
+                <p className="text-sm text-brand-muted">二子玉川以外の店舗を含む、当サイトが公式料金を確認した女性専用{MARKET.womenCount}社の幅です（税込・{COST_MARKET_CHECKED}確認）。内訳は<Link href="/cost/" className="text-accent underline underline-offset-2">料金相場ガイド</Link>に掲載しています。</p>
               </div>
             </div>
           </div>
