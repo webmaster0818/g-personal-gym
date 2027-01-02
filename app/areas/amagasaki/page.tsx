@@ -64,7 +64,7 @@ export default function AmagasakiPage() {
       <main data-reveal className="pt-16 bg-white">
         <section className="bg-gradient-to-br from-ivory via-ivory to-sand py-12 md:py-16">
           <div className="max-w-4xl mx-auto px-6 lg:px-8">
-            <p className="text-accent text-xs mb-2">更新日 2026年12月08日</p>
+            <p className="text-accent text-xs mb-2">更新日 2027年1月2日</p>
             <h1 className="text-2xl md:text-3xl lg:text-4xl font-bold text-brand-text mb-4">
               尼崎の女性向けパーソナルジム<br className="hidden md:block" />おすすめ{gyms.length}選・料金比較
             </h1>
@@ -84,6 +84,7 @@ export default function AmagasakiPage() {
           <div className="max-w-4xl mx-auto px-6 lg:px-8">
             <p className="text-brand-muted leading-relaxed mb-6">本ページはG-PersonalGym編集部が作成しています。</p>
             <p className="text-brand-muted leading-relaxed mb-6">「尼崎で女性が通いやすいパーソナルジムを探している」「駅近で通いやすいジムが知りたい」という方のために、尼崎エリアの女性向けパーソナルジム{gyms.length}選をまとめました。掲載情報はすべて各ジムの公式サイトで確認したものです（2026年12月8日時点）。</p>
+            <p className="text-brand-muted leading-relaxed mb-6">料金の目安：女性専用はAmazones 阪神尼崎店で、月額9,900円（24時間ジム）、パーソナル月4回付きは月額22,000円です（2026年12月8日確認）。マンツーマンで通うなら、阪神尼崎駅北口から徒歩1分のパーソナルジムLiFT（男女共用）が60分・月4回26,000円、月6回37,500円、月8回48,000円です（税込・2027年1月2日 公式サイトで確認）。</p>
             <div className="bg-ivory border-l-4 border-accent p-6 mb-8">
               <h2 className="text-lg font-bold text-brand-text mb-4">こんな人におすすめ</h2>
               <ul className="space-y-2 text-brand-muted">

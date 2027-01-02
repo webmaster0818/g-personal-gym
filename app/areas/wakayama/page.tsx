@@ -37,12 +37,12 @@ const gyms = [
     officialUrl: 'https://movelab.wakayama.jp/',
     price: 'ダイエットベーシック3ヶ月12回 158,400円／ファーストクラス6ヶ月24回 264,000円（税込）',
     trial: '体験90分 5,500円（カウンセリング・体質分析・姿勢分析込み）',
-    features: ['女性専用', '女性トレーナー専属', 'マット&マシンピラティス', '美容整体併用'],
-    description: '女性専用のピラティス×美容整体×ダイエット専門スタジオです。女性トレーナーが専属で担当し、週1回の食事指導が付いています。体験は体質分析・姿勢分析込みの90分です。',
+    features: ['女性専用', '女性トレーナー専属', 'マット&マシンピラティス', '理学療法士・作業療法士の資格'],
+    description: '女性専用のパーソナルピラティスと体質改善ダイエットのスタジオです。理学療法士・作業療法士とBASIピラティスの資格を持つ女性インストラクターがマンツーマンで担当し、ダイエットコースには週1回の食事指導が付いています。体験は体質分析・姿勢分析込みの90分です。',
     access: '和歌山城の近く・関西電力和歌山支店向かい（最寄り駅・徒歩分数は公式に記載なし）',
     address: '和歌山市屋形町4丁目14-1 グランセオ屋形',
     userProfile: { ageRange: '公式サイトでご確認ください', genderRatio: '女性100%（女性専用）', purpose: ['ダイエット', 'ピラティス', '姿勢改善'] },
-    basicInfo: { hours: '9:00〜20:00（完全予約制）', closed: '年末年始', facilities: ['完全個室', '隣にコインパーキング', 'お子様連れ可（公式FAQ）'] },
+    basicInfo: { hours: '9:00〜20:00（完全予約制）', closed: '不定休・年末年始', facilities: ['完全個室', '隣にコインパーキング', 'お子様連れ可（公式FAQ）'] },
   },
   {
     name: 'BEYOND 和歌山店',
@@ -55,7 +55,7 @@ const gyms = [
     address: '和歌山市西高松1丁目5-40 MKビル1階（高松バス停から徒歩1分）',
     options: ['コース終了後の継続プラン：マンスリー月2回17,600円（税込）'],
     userProfile: { ageRange: '公式サイトでご確認ください', genderRatio: '男女共用（女性6〜7割と公式明記）', purpose: ['ボディメイク', 'ダイエット'] },
-    basicInfo: { hours: '10:00〜21:00', closed: '年中無休', facilities: ['シャワールーム', 'ロッカースペース', '駐車場あり', 'レンタルウェア・シューズ'] },
+    basicInfo: { hours: '10:00〜22:00', closed: '年中無休', facilities: ['シャワールーム', 'ロッカースペース', '駐車場あり', 'レンタルウェア・シューズ'] },
   },
 ]
 
@@ -75,7 +75,7 @@ export default function WakayamaPage() {
       <main data-reveal className="pt-16 bg-white">
         <section className="bg-gradient-to-br from-ivory via-ivory to-sand py-12 md:py-16">
           <div className="max-w-4xl mx-auto px-6 lg:px-8">
-            <p className="text-accent text-xs mb-2">更新日 2026年11月15日</p>
+            <p className="text-accent text-xs mb-2">更新日 2027年1月2日</p>
             <h1 className="text-2xl md:text-3xl lg:text-4xl font-bold text-brand-text mb-4">
               和歌山の女性向けパーソナルジム<br className="hidden md:block" />おすすめ{gyms.length}選・料金比較
             </h1>

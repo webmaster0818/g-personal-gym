@@ -29,7 +29,7 @@ const fmt = (n: number) => n.toLocaleString()
 const target = perDay(KG, 1)
 const months = [1, 2, 3, 5, 6]
 const eer = [
-  { age: '18〜29歳', mid: 2000 },
+  { age: '18〜29歳', mid: 1950 },
   { age: '30〜49歳', mid: 2050 },
   { age: '50〜64歳', mid: 1950 },
 ]
@@ -158,7 +158,7 @@ export default function Page() {
       </p>
 
       <h2>食事だけで減らした場合の摂取量（当サイト計算）</h2>
-      <p>日本人の食事摂取基準（2020年版）の推定エネルギー必要量（女性・身体活動レベル「ふつう」）から、1日{fmt(target)}kcalを差し引きました。</p>
+      <p>日本人の食事摂取基準（2025年版）の推定エネルギー必要量（女性・身体活動レベル「ふつう」）から、1日{fmt(target)}kcalを差し引きました。</p>
       <table>
         <thead>
           <tr>
@@ -239,7 +239,8 @@ export default function Page() {
       <ul>
         <li><a href="https://www.mhlw.go.jp/content/001194020.pdf" target="_blank" rel="noopener noreferrer">厚生労働省「健康づくりのための身体活動・運動ガイド2023」</a>（INFORMATION 8・生活活動のメッツ表）</li>
         <li><a href="https://www.mhlw.go.jp/bunya/kenkou/seikatsu/pdf/03-c-07.pdf" target="_blank" rel="noopener noreferrer">厚生労働省 標準的な健診・保健指導プログラム 学習教材C-7「無理なく内臓脂肪を減らすために」</a></li>
-        <li><a href="https://www.mhlw.go.jp/content/10904750/000586553.pdf" target="_blank" rel="noopener noreferrer">厚生労働省「日本人の食事摂取基準（2020年版）」策定検討会報告書</a>（参考表2・3-3-3 減量や肥満の是正への考え方・3-3-4 エネルギー摂取制限と体重減少との関係）</li>
+        <li><a href="https://www.mhlw.go.jp/content/10904750/001734207.pdf" target="_blank" rel="noopener noreferrer">厚生労働省「日本人の食事摂取基準（2025年版）の策定ポイント」</a>（参考表2 推定エネルギー必要量・2027年1月2日確認）</li>
+        <li><a href="https://www.mhlw.go.jp/content/10904750/000586553.pdf" target="_blank" rel="noopener noreferrer">厚生労働省「日本人の食事摂取基準（2020年版）」策定検討会報告書</a>（3-3-3 減量や肥満の是正への考え方・3-3-4 エネルギー摂取制限と体重減少との関係）</li>
         <li><a href="https://kennet.mhlw.go.jp/information/information/food/e-07-002.html" target="_blank" rel="noopener noreferrer">e-ヘルスネット「加齢とエネルギー代謝」</a>（参照体重）</li>
         <li><a href="https://www.pref.kanagawa.jp/docs/mv4/kenken/contents12.html" target="_blank" rel="noopener noreferrer">神奈川県「ダイエットで筋肉まで落とすと、太りやすくなる」</a></li>
       </ul>
