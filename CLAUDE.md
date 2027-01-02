@@ -1110,5 +1110,5 @@ goレイヤー（ブランド指名クエリ）の受け皿をゼロから構築
 - ビーコンセプト 錦糸町店：料金・時間・住所は一致。トライアルプラン・シャワー・子連れ可を追加。コース内容は店舗ページ「1回60分×16回」と /course/「75分・16→18回」で公式内の表記が違う（既存どおり60分・18回）。
 - `data/areaQuickPrices.ts` に kinshicho の早見表を新設。FAQ 4→5問。title・h1 の「女性専用…おすすめ2選」は、女性専用が1店だけのため判断待ち（未変更・本文に明記）。
 - aggregate-brands.py の再実行で、1/1 に直した新宿のリボーンマイセルフの値が /brands/reborn-myself/ に反映。
-- 🔁 2/1：Apple GYM の入会金キャンペーン（1/31 まで）。kinshicho・ogikubo のカードと areaQuickPrices.ts。中目黒・北千住の Apple GYM も同じ旧値の可能性（未照合）。
+- 🔁 2/1：Apple GYM の入会金キャンペーン（1/31 まで）。kinshicho・ogikubo のカードと areaQuickPrices.ts。kitasenju・nakameguro の Apple GYM も同じ旧値だったため、同日に店舗ページで照合して差し替え（ほかの掲載店は未照合・表示の更新日は 4/29 のまま）。
 - deploy は index.txt（RSC）を消さずに rsync する（古い手順の「.txt 削除」は使わない）。
